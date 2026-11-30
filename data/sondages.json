@@ -1,10 +1,10 @@
 {
- "mis_a_jour": "2026-11-26T22:19:11+00:00",
+ "mis_a_jour": "2026-11-30T15:21:33+00:00",
  "source": {
   "nom": "Wikipédia — Liste de sondages sur l'élection présidentielle française de 2027",
   "url": "https://fr.wikipedia.org/wiki/Liste_de_sondages_sur_l%27%C3%A9lection_pr%C3%A9sidentielle_fran%C3%A7aise_de_2027",
-  "revision": 241704906,
-  "revision_date": "2026-11-26T19:44:19Z",
+  "revision": 241809903,
+  "revision_date": "2026-11-30T14:50:01Z",
   "licence": "CC BY-SA 4.0"
  },
  "election": {
@@ -34,6 +34,80 @@
      "dupont-aignan": 2.0,
      "le-pen": 33.0,
      "zemmour": 3.0
+    }
+   ]
+  },
+  {
+   "id": "2026-11-26-cluster17-1534",
+   "institut": "Cluster17",
+   "debut": "2026-11-24",
+   "fin": "2026-11-26",
+   "echantillon": 1534,
+   "notice": "https://cluster17.com/wp-content/uploads/2026/11/Sondage_Cluster17_ITV_P2027-_Politico_Novembre.pdf",
+   "hypotheses": [
+    {
+     "arthaud": 0.5,
+     "melenchon": 22.0,
+     "roussel": 2.5,
+     "tondelier": 2.5,
+     "glucksmann": 13.0,
+     "philippe": 15.5,
+     "dupont-aignan": 3.5,
+     "le-pen": 35.0,
+     "zemmour": 5.5
+    },
+    {
+     "arthaud": 1.0,
+     "melenchon": 22.0,
+     "roussel": 2.5,
+     "tondelier": 2.5,
+     "glucksmann": 15.0,
+     "lisnard": 18.0,
+     "dupont-aignan": 3.0,
+     "le-pen": 33.0,
+     "zemmour": 3.0
+    },
+    {
+     "arthaud": 0.5,
+     "melenchon": 21.0,
+     "roussel": 2.0,
+     "tondelier": 2.5,
+     "glucksmann": 11.0,
+     "philippe": 12.0,
+     "lisnard": 14.0,
+     "dupont-aignan": 3.0,
+     "le-pen": 31.0,
+     "zemmour": 3.0
+    },
+    {
+     "arthaud": 0.5,
+     "melenchon": 21.0,
+     "roussel": 2.0,
+     "tondelier": 2.0,
+     "glucksmann": 10.0,
+     "attal": 2.5,
+     "philippe": 8.5,
+     "villepin": 3.0,
+     "retailleau": 5.5,
+     "lisnard": 11.0,
+     "dupont-aignan": 2.5,
+     "le-pen": 29.0,
+     "zemmour": 2.5
+    },
+    {
+     "arthaud": 0.5,
+     "melenchon": 20.0,
+     "roussel": 2.0,
+     "tondelier": 2.0,
+     "glucksmann": 9.0,
+     "attal": 2.5,
+     "philippe": 8.0,
+     "villepin": 3.0,
+     "retailleau": 5.0,
+     "lisnard": 10.0,
+     "dupont-aignan": 2.0,
+     "le-pen": 28.5,
+     "zemmour": 2.0
     }
    ]
   },
