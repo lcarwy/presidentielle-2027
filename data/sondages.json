@@ -1,10 +1,10 @@
 {
- "mis_a_jour": "2026-11-30T15:21:33+00:00",
+ "mis_a_jour": "2026-12-01T06:50:53+00:00",
  "source": {
   "nom": "Wikipédia — Liste de sondages sur l'élection présidentielle française de 2027",
   "url": "https://fr.wikipedia.org/wiki/Liste_de_sondages_sur_l%27%C3%A9lection_pr%C3%A9sidentielle_fran%C3%A7aise_de_2027",
-  "revision": 241809903,
-  "revision_date": "2026-11-30T14:50:01Z",
+  "revision": 241817793,
+  "revision_date": "2026-11-30T19:48:16Z",
   "licence": "CC BY-SA 4.0"
  },
  "election": {
@@ -165,11 +165,11 @@
    ]
   },
   {
-   "id": "2026-11-17-yougov-952",
+   "id": "2026-11-17-yougov-626",
    "institut": "YouGov",
    "debut": "2026-11-12",
    "fin": "2026-11-17",
-   "echantillon": 952,
+   "echantillon": 626,
    "notice": "http://www.commission-des-sondages.fr/notices/files/notices/2026/novembre/10382-pres-iv-yougov-le-huffpost-19-novembre.pdf",
    "hypotheses": [
     {
@@ -185,7 +185,17 @@
      "dupont-aignan": 2.0,
      "le-pen": 32.0,
      "zemmour": 3.0
-    },
+    }
+   ]
+  },
+  {
+   "id": "2026-11-17-yougov-630",
+   "institut": "YouGov",
+   "debut": "2026-11-12",
+   "fin": "2026-11-17",
+   "echantillon": 630,
+   "notice": "http://www.commission-des-sondages.fr/notices/files/notices/2026/novembre/10382-pres-iv-yougov-le-huffpost-19-novembre.pdf",
+   "hypotheses": [
     {
      "arthaud": 1.0,
      "melenchon": 19.0,
@@ -198,7 +208,17 @@
      "dupont-aignan": 1.0,
      "le-pen": 34.0,
      "zemmour": 3.0
-    },
+    }
+   ]
+  },
+  {
+   "id": "2026-11-17-yougov-640",
+   "institut": "YouGov",
+   "debut": "2026-11-12",
+   "fin": "2026-11-17",
+   "echantillon": 640,
+   "notice": "http://www.commission-des-sondages.fr/notices/files/notices/2026/novembre/10382-pres-iv-yougov-le-huffpost-19-novembre.pdf",
+   "hypotheses": [
     {
      "arthaud": 1.0,
      "melenchon": 19.0,
@@ -211,7 +231,17 @@
      "dupont-aignan": 2.0,
      "le-pen": 33.0,
      "zemmour": 3.0
-    },
+    }
+   ]
+  },
+  {
+   "id": "2026-11-17-yougov-590",
+   "institut": "YouGov",
+   "debut": "2026-11-12",
+   "fin": "2026-11-17",
+   "echantillon": 590,
+   "notice": "http://www.commission-des-sondages.fr/notices/files/notices/2026/novembre/10382-pres-iv-yougov-le-huffpost-19-novembre.pdf",
+   "hypotheses": [
     {
      "arthaud": 1.0,
      "melenchon": 22.0,
@@ -221,7 +251,17 @@
      "dupont-aignan": 2.0,
      "le-pen": 40.0,
      "zemmour": 4.0
-    },
+    }
+   ]
+  },
+  {
+   "id": "2026-11-17-yougov-644",
+   "institut": "YouGov",
+   "debut": "2026-11-12",
+   "fin": "2026-11-17",
+   "echantillon": 644,
+   "notice": "http://www.commission-des-sondages.fr/notices/files/notices/2026/novembre/10382-pres-iv-yougov-le-huffpost-19-novembre.pdf",
+   "hypotheses": [
     {
      "arthaud": 1.0,
      "melenchon": 17.0,
@@ -329,11 +369,11 @@
    ]
   },
   {
-   "id": "2026-11-13-elabe-1500",
+   "id": "2026-11-13-elabe-1050",
    "institut": "Elabe",
    "debut": "2026-11-12",
    "fin": "2026-11-13",
-   "echantillon": 1500,
+   "echantillon": 1050,
    "notice": "https://www.commission-des-sondages.fr/notices/files/notices/2026/novembre/10375-pres-iv-elabe-14-novembre.pdf",
    "hypotheses": [
     {
@@ -348,7 +388,17 @@
      "dupont-aignan": 3.0,
      "le-pen": 33.0,
      "zemmour": 4.5
-    },
+    }
+   ]
+  },
+  {
+   "id": "2026-11-13-elabe-1028",
+   "institut": "Elabe",
+   "debut": "2026-11-12",
+   "fin": "2026-11-13",
+   "echantillon": 1028,
+   "notice": "https://www.commission-des-sondages.fr/notices/files/notices/2026/novembre/10375-pres-iv-elabe-14-novembre.pdf",
+   "hypotheses": [
     {
      "arthaud": 1.0,
      "melenchon": 17.5,
@@ -361,7 +411,17 @@
      "dupont-aignan": 2.5,
      "le-pen": 33.0,
      "zemmour": 4.5
-    },
+    }
+   ]
+  },
+  {
+   "id": "2026-11-13-elabe-1046",
+   "institut": "Elabe",
+   "debut": "2026-11-12",
+   "fin": "2026-11-13",
+   "echantillon": 1046,
+   "notice": "https://www.commission-des-sondages.fr/notices/files/notices/2026/novembre/10375-pres-iv-elabe-14-novembre.pdf",
+   "hypotheses": [
     {
      "arthaud": 0.5,
      "melenchon": 17.5,
@@ -386,7 +446,17 @@
      "dupont-aignan": 2.5,
      "le-pen": 32.0,
      "zemmour": 4.0
-    },
+    }
+   ]
+  },
+  {
+   "id": "2026-11-13-elabe-1048",
+   "institut": "Elabe",
+   "debut": "2026-11-12",
+   "fin": "2026-11-13",
+   "echantillon": 1048,
+   "notice": "https://www.commission-des-sondages.fr/notices/files/notices/2026/novembre/10375-pres-iv-elabe-14-novembre.pdf",
+   "hypotheses": [
     {
      "arthaud": 0.5,
      "melenchon": 18.5,
@@ -398,7 +468,17 @@
      "dupont-aignan": 3.0,
      "le-pen": 32.5,
      "zemmour": 3.5
-    },
+    }
+   ]
+  },
+  {
+   "id": "2026-11-13-elabe-1076",
+   "institut": "Elabe",
+   "debut": "2026-11-12",
+   "fin": "2026-11-13",
+   "echantillon": 1076,
+   "notice": "https://www.commission-des-sondages.fr/notices/files/notices/2026/novembre/10375-pres-iv-elabe-14-novembre.pdf",
+   "hypotheses": [
     {
      "arthaud": 0.5,
      "melenchon": 17.0,
@@ -5396,21 +5476,21 @@
      "b": 41.0
     },
     {
-     "id": "2026-11-17-yougov-952",
+     "id": "2026-11-17-yougov-552",
      "institut": "YouGov",
      "debut": "2026-11-12",
      "fin": "2026-11-17",
-     "echantillon": 952,
+     "echantillon": 552,
      "notice": "https://www.commission-des-sondages.fr/notices/files/notices/2026/novembre/10382-pres-iv-yougov-le-huffpost-19-novembre.pdf",
      "a": 54.0,
      "b": 46.0
     },
     {
-     "id": "2026-11-13-elabe-1500",
+     "id": "2026-11-13-elabe-918",
      "institut": "Elabe",
      "debut": "2026-11-12",
      "fin": "2026-11-13",
-     "echantillon": 1500,
+     "echantillon": 918,
      "notice": "https://www.commission-des-sondages.fr/notices/files/notices/2026/novembre/10375-pres-iv-elabe-14-novembre.pdf",
      "a": 55.0,
      "b": 45.0
@@ -5712,31 +5792,31 @@
      "b": 31.0
     },
     {
-     "id": "2026-11-19-harris-interactive-2088",
+     "id": "2026-11-19-harris-interactive-1208",
      "institut": "Harris Interactive",
      "debut": "2026-11-18",
      "fin": "2026-11-19",
-     "echantillon": 2088,
+     "echantillon": 1208,
      "notice": "https://www.commission-des-sondages.fr/notices/files/notices/2026/novembre/10393-pres-iv-vague-10-toluna-harris-interactive-23-novembre.pdf",
      "a": 65.0,
      "b": 35.0
     },
     {
-     "id": "2026-11-17-yougov-952",
+     "id": "2026-11-17-yougov-516",
      "institut": "YouGov",
      "debut": "2026-11-12",
      "fin": "2026-11-17",
-     "echantillon": 952,
+     "echantillon": 516,
      "notice": "https://www.commission-des-sondages.fr/notices/files/notices/2026/novembre/10382-pres-iv-yougov-le-huffpost-19-novembre.pdf",
      "a": 63.0,
      "b": 37.0
     },
     {
-     "id": "2026-11-13-elabe-1500",
+     "id": "2026-11-13-elabe-847",
      "institut": "Elabe",
      "debut": "2026-11-12",
      "fin": "2026-11-13",
-     "echantillon": 1500,
+     "echantillon": 847,
      "notice": "https://www.commission-des-sondages.fr/notices/files/notices/2026/novembre/10375-pres-iv-elabe-14-novembre.pdf",
      "a": 68.5,
      "b": 31.5
@@ -5998,11 +6078,11 @@
    "b": "le-pen",
    "sondages": [
     {
-     "id": "2026-11-17-yougov-952",
+     "id": "2026-11-17-yougov-542",
      "institut": "YouGov",
      "debut": "2026-11-12",
      "fin": "2026-11-17",
-     "echantillon": 952,
+     "echantillon": 542,
      "notice": "https://www.commission-des-sondages.fr/notices/files/notices/2026/novembre/10382-pres-iv-yougov-le-huffpost-19-novembre.pdf",
      "a": 45.0,
      "b": 55.0
@@ -6184,21 +6264,21 @@
      "b": 58.0
     },
     {
-     "id": "2026-11-17-yougov-952",
+     "id": "2026-11-17-yougov-569",
      "institut": "YouGov",
      "debut": "2026-11-12",
      "fin": "2026-11-17",
-     "echantillon": 952,
+     "echantillon": 569,
      "notice": "https://www.commission-des-sondages.fr/notices/files/notices/2026/novembre/10382-pres-iv-yougov-le-huffpost-19-novembre.pdf",
      "a": 42.0,
      "b": 58.0
     },
     {
-     "id": "2026-11-13-elabe-1500",
+     "id": "2026-11-13-elabe-952",
      "institut": "Elabe",
      "debut": "2026-11-12",
      "fin": "2026-11-13",
-     "echantillon": 1500,
+     "echantillon": 952,
      "notice": "https://www.commission-des-sondages.fr/notices/files/notices/2026/novembre/10375-pres-iv-elabe-14-novembre.pdf",
      "a": 45.0,
      "b": 55.0
@@ -6600,11 +6680,11 @@
    "b": "philippe",
    "sondages": [
     {
-     "id": "2026-11-17-yougov-952",
+     "id": "2026-11-17-yougov-395",
      "institut": "YouGov",
      "debut": "2026-11-12",
      "fin": "2026-11-17",
-     "echantillon": 952,
+     "echantillon": 395,
      "notice": "https://www.commission-des-sondages.fr/notices/files/notices/2026/novembre/10382-pres-iv-yougov-le-huffpost-19-novembre.pdf",
      "a": 39.0,
      "b": 61.0
