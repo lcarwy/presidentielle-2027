@@ -1,10 +1,10 @@
 {
- "mis_a_jour": "2026-12-03T04:57:41+00:00",
+ "mis_a_jour": "2026-12-04T22:29:20+00:00",
  "source": {
   "nom": "Wikipédia — Liste de sondages sur l'élection présidentielle française de 2027",
   "url": "https://fr.wikipedia.org/wiki/Liste_de_sondages_sur_l%27%C3%A9lection_pr%C3%A9sidentielle_fran%C3%A7aise_de_2027",
-  "revision": 241888037,
-  "revision_date": "2026-12-02T21:16:56Z",
+  "revision": 241955474,
+  "revision_date": "2026-12-04T22:24:56Z",
   "licence": "CC BY-SA 4.0"
  },
  "election": {
@@ -6911,15 +6911,15 @@
   },
   "borne": {
    "nom": "Élisabeth Borne",
-   "parti": "ENS"
+   "parti": "EPR"
   },
   "braun-pivet": {
    "nom": "Yaël Braun-Pivet",
-   "parti": "ENS"
+   "parti": "EPR"
   },
   "castex": {
    "nom": "Jean Castex",
-   "parti": "ENS"
+   "parti": "EPR"
   },
   "cazeneuve": {
    "nom": "Bernard Cazeneuve",
@@ -6955,7 +6955,7 @@
   },
   "jadot": {
    "nom": "Yannick Jadot",
-   "parti": "EELV"
+   "parti": "LE"
   },
   "knafo": {
    "nom": "Sarah Knafo",
