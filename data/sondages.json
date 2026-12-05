@@ -1,10 +1,10 @@
 {
- "mis_a_jour": "2026-12-04T22:29:20+00:00",
+ "mis_a_jour": "2026-12-05T22:17:44+00:00",
  "source": {
   "nom": "Wikipédia — Liste de sondages sur l'élection présidentielle française de 2027",
   "url": "https://fr.wikipedia.org/wiki/Liste_de_sondages_sur_l%27%C3%A9lection_pr%C3%A9sidentielle_fran%C3%A7aise_de_2027",
-  "revision": 241955474,
-  "revision_date": "2026-12-04T22:24:56Z",
+  "revision": 241979181,
+  "revision_date": "2026-12-05T17:14:18Z",
   "licence": "CC BY-SA 4.0"
  },
  "election": {
@@ -12,6 +12,99 @@
   "second_tour": "2027-05-02"
  },
  "sondages": [
+  {
+   "id": "2026-12-03-harris-interactive-2103",
+   "institut": "Harris Interactive",
+   "debut": "2026-12-02",
+   "fin": "2026-12-03",
+   "echantillon": 2103,
+   "notice": "https://tolunacorporate.com/wp-content/uploads/2026/12/Rapport-Toluna-Harris-Interactive-Barometre-Presidentielle-2027-Vague-11-M6-RTL-LExpress-7-decembre-2026-1.pdf",
+   "hypotheses": [
+    {
+     "arthaud": 1.0,
+     "melenchon": 17.0,
+     "roussel": 1.0,
+     "tondelier": 1.0,
+     "glucksmann": 9.0,
+     "attal": 5.0,
+     "philippe": 6.0,
+     "villepin": 2.0,
+     "retailleau": 4.0,
+     "lisnard": 16.0,
+     "dupont-aignan": 1.0,
+     "le-pen": 31.0,
+     "zemmour": 5.0
+    },
+    {
+     "arthaud": 1.0,
+     "melenchon": 17.0,
+     "roussel": 1.0,
+     "glucksmann": 10.0,
+     "attal": 5.0,
+     "philippe": 6.0,
+     "villepin": 2.0,
+     "retailleau": 4.0,
+     "lisnard": 16.0,
+     "dupont-aignan": 1.0,
+     "le-pen": 31.0,
+     "zemmour": 5.0
+    },
+    {
+     "arthaud": 1.0,
+     "melenchon": 18.0,
+     "roussel": 1.0,
+     "tondelier": 1.0,
+     "glucksmann": 10.0,
+     "philippe": 8.0,
+     "villepin": 2.0,
+     "retailleau": 3.0,
+     "lisnard": 18.0,
+     "dupont-aignan": 1.0,
+     "le-pen": 32.0,
+     "zemmour": 4.0
+    },
+    {
+     "arthaud": 1.0,
+     "melenchon": 18.0,
+     "roussel": 2.0,
+     "glucksmann": 10.0,
+     "philippe": 8.0,
+     "villepin": 2.0,
+     "retailleau": 4.0,
+     "lisnard": 17.0,
+     "dupont-aignan": 1.0,
+     "le-pen": 32.0,
+     "zemmour": 4.0
+    },
+    {
+     "arthaud": 1.0,
+     "melenchon": 17.0,
+     "roussel": 2.0,
+     "tondelier": 1.0,
+     "glucksmann": 11.0,
+     "attal": 6.0,
+     "villepin": 2.0,
+     "retailleau": 5.0,
+     "lisnard": 16.0,
+     "dupont-aignan": 1.0,
+     "le-pen": 33.0,
+     "zemmour": 4.0
+    },
+    {
+     "arthaud": 1.0,
+     "melenchon": 18.0,
+     "roussel": 2.0,
+     "glucksmann": 11.0,
+     "attal": 6.0,
+     "villepin": 2.0,
+     "retailleau": 4.0,
+     "lisnard": 17.0,
+     "dupont-aignan": 1.0,
+     "le-pen": 33.0,
+     "zemmour": 4.0
+    }
+   ]
+  },
   {
    "id": "2026-11-30-ifop-1694",
    "institut": "Ifop",
@@ -5820,6 +5913,16 @@
    "b": "melenchon",
    "sondages": [
     {
+     "id": "2026-12-03-harris-interactive-2103",
+     "institut": "Harris Interactive",
+     "debut": "2026-12-02",
+     "fin": "2026-12-03",
+     "echantillon": 2103,
+     "notice": "https://tolunacorporate.com/wp-content/uploads/2026/12/Rapport-Toluna-Harris-Interactive-Barometre-Presidentielle-2027-Vague-11-M6-RTL-LExpress-7-decembre-2026-1.pdf",
+     "a": 69.0,
+     "b": 31.0
+    },
+    {
      "id": "2026-11-30-ifop-1694",
      "institut": "Ifop",
      "debut": "2026-11-27",
@@ -6754,6 +6857,42 @@
    ]
   },
   {
+   "a": "le-pen",
+   "b": "lisnard",
+   "sondages": [
+    {
+     "id": "2026-12-03-harris-interactive-2103",
+     "institut": "Harris Interactive",
+     "debut": "2026-12-02",
+     "fin": "2026-12-03",
+     "echantillon": 2103,
+     "notice": "https://tolunacorporate.com/wp-content/uploads/2026/12/Rapport-Toluna-Harris-Interactive-Barometre-Presidentielle-2027-Vague-11-M6-RTL-LExpress-7-decembre-2026-1.pdf",
+     "a": 50.0,
+     "b": 50.0
+    },
+    {
+     "id": "2026-11-30-ifop-1694",
+     "institut": "Ifop",
+     "debut": "2026-11-27",
+     "fin": "2026-11-30",
+     "echantillon": 1694,
+     "notice": "https://www.commission-des-sondages.fr/notices/files/notices/2026/decembre/10405-pres-iv-ifop-1er-decembre.pdf",
+     "a": 53.0,
+     "b": 47.0
+    },
+    {
+     "id": "2026-11-26-opinonway-912",
+     "institut": "OpinonWay",
+     "debut": "2026-11-25",
+     "fin": "2026-11-26",
+     "echantillon": 912,
+     "notice": "https://www.commission-des-sondages.fr/notices/files/notices/2026/novembre/10400-pres-iv-vague-5-opinionway-26-novembre.pdf",
+     "a": 55.0,
+     "b": 45.0
+    }
+   ]
+  },
+  {
    "a": "melenchon",
    "b": "philippe",
    "sondages": [
@@ -6786,32 +6925,6 @@
      "notice": "https://www.commission-des-sondages.fr/notices/files/notices/2026/septembre/10270-pres-iv-yougov-huffpost-23-septembre.pdf",
      "a": 39.0,
      "b": 61.0
-    }
-   ]
-  },
-  {
-   "a": "le-pen",
-   "b": "lisnard",
-   "sondages": [
-    {
-     "id": "2026-11-30-ifop-1694",
-     "institut": "Ifop",
-     "debut": "2026-11-27",
-     "fin": "2026-11-30",
-     "echantillon": 1694,
-     "notice": "https://www.commission-des-sondages.fr/notices/files/notices/2026/decembre/10405-pres-iv-ifop-1er-decembre.pdf",
-     "a": 53.0,
-     "b": 47.0
-    },
-    {
-     "id": "2026-11-26-opinonway-912",
-     "institut": "OpinonWay",
-     "debut": "2026-11-25",
-     "fin": "2026-11-26",
-     "echantillon": 912,
-     "notice": "https://www.commission-des-sondages.fr/notices/files/notices/2026/novembre/10400-pres-iv-vague-5-opinionway-26-novembre.pdf",
-     "a": 55.0,
-     "b": 45.0
     }
    ]
   },
