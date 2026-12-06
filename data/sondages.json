@@ -1,10 +1,10 @@
 {
- "mis_a_jour": "2026-12-06T13:24:44+00:00",
+ "mis_a_jour": "2026-12-06T21:49:57+00:00",
  "source": {
   "nom": "Wikipédia — Liste de sondages sur l'élection présidentielle française de 2027",
   "url": "https://fr.wikipedia.org/wiki/Liste_de_sondages_sur_l%27%C3%A9lection_pr%C3%A9sidentielle_fran%C3%A7aise_de_2027",
-  "revision": 241999152,
-  "revision_date": "2026-12-06T09:14:24Z",
+  "revision": 242012988,
+  "revision_date": "2026-12-06T17:32:14Z",
   "licence": "CC BY-SA 4.0"
  },
  "election": {
@@ -13,12 +13,89 @@
  },
  "sondages": [
   {
+   "id": "2026-12-03-ipsos-12490",
+   "institut": "Ipsos",
+   "debut": "2026-11-26",
+   "fin": "2026-12-03",
+   "echantillon": 12490,
+   "notice": "https://www.ipsos.com/sites/default/files/ct/news/documents/2026-12/enquete-electorale-francaise-2026-vague-4-rapport-complet-web.pdf",
+   "hypotheses": [
+    {
+     "arthaud": 0.5,
+     "melenchon": 17.5,
+     "roussel": 2.0,
+     "tondelier": 2.5,
+     "glucksmann": 11.0,
+     "attal": 3.0,
+     "philippe": 7.5,
+     "villepin": 2.5,
+     "retailleau": 3.0,
+     "lisnard": 13.5,
+     "dupont-aignan": 2.0,
+     "le-pen": 29.5,
+     "zemmour": 3.0
+    },
+    {
+     "arthaud": 0.5,
+     "melenchon": 17.5,
+     "roussel": 2.0,
+     "tondelier": 3.0,
+     "glucksmann": 12.0,
+     "philippe": 9.5,
+     "villepin": 3.0,
+     "lisnard": 15.5,
+     "dupont-aignan": 2.0,
+     "le-pen": 30.0,
+     "zemmour": 3.0
+    },
+    {
+     "arthaud": 0.5,
+     "melenchon": 17.5,
+     "roussel": 2.0,
+     "tondelier": 3.0,
+     "glucksmann": 13.0,
+     "attal": 6.0,
+     "villepin": 3.5,
+     "lisnard": 17.0,
+     "dupont-aignan": 2.0,
+     "le-pen": 30.5,
+     "zemmour": 3.0
+    },
+    {
+     "arthaud": 0.5,
+     "melenchon": 17.5,
+     "roussel": 2.0,
+     "tondelier": 3.0,
+     "glucksmann": 13.0,
+     "philippe": 12.0,
+     "villepin": 3.5,
+     "retailleau": 7.0,
+     "dupont-aignan": 2.0,
+     "le-pen": 33.5,
+     "zemmour": 3.5
+    },
+    {
+     "arthaud": 0.5,
+     "melenchon": 17.5,
+     "roussel": 2.0,
+     "tondelier": 3.0,
+     "glucksmann": 14.0,
+     "attal": 7.5,
+     "villepin": 4.0,
+     "retailleau": 9.0,
+     "dupont-aignan": 2.0,
+     "le-pen": 34.0,
+     "zemmour": 3.5
+    }
+   ]
+  },
+  {
    "id": "2026-12-03-harris-interactive-2103",
    "institut": "Harris Interactive",
    "debut": "2026-12-02",
    "fin": "2026-12-03",
    "echantillon": 2103,
-   "notice": "https://tolunacorporate.com/wp-content/uploads/2026/12/Rapport-Toluna-Harris-Interactive-Barometre-Presidentielle-2027-Vague-11-M6-RTL-LExpress-7-decembre-2026-1.pdf",
+   "notice": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10414-pres-iv-toluna-harris-interactive-rtl-6-decembre.pdf",
    "hypotheses": [
     {
      "arthaud": 1.0,
