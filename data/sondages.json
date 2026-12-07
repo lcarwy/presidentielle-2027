@@ -1,10 +1,10 @@
 {
- "mis_a_jour": "2026-12-06T21:49:57+00:00",
+ "mis_a_jour": "2026-12-07T15:11:47+00:00",
  "source": {
   "nom": "Wikipédia — Liste de sondages sur l'élection présidentielle française de 2027",
   "url": "https://fr.wikipedia.org/wiki/Liste_de_sondages_sur_l%27%C3%A9lection_pr%C3%A9sidentielle_fran%C3%A7aise_de_2027",
-  "revision": 242012988,
-  "revision_date": "2026-12-06T17:32:14Z",
+  "revision": 242040868,
+  "revision_date": "2026-12-07T14:37:56Z",
   "licence": "CC BY-SA 4.0"
  },
  "election": {
@@ -18,7 +18,7 @@
    "debut": "2026-11-26",
    "fin": "2026-12-03",
    "echantillon": 12490,
-   "notice": "https://www.ipsos.com/sites/default/files/ct/news/documents/2026-12/enquete-electorale-francaise-2026-vague-4-rapport-complet-web.pdf",
+   "notice": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10415-pres-enquete-electorale-v4-ipsos-bva-6-decembre.pdf",
    "hypotheses": [
     {
      "arthaud": 0.5,
