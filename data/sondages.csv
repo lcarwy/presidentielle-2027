@@ -1,4 +1,32 @@
 tour,sondage,institut,debut,fin,echantillon,hypothese,candidat,score
+1,2026-12-03-odoxa-1032,Odoxa,2026-12-02,2026-12-03,1032,1,arthaud,0.5
+1,2026-12-03-odoxa-1032,Odoxa,2026-12-02,2026-12-03,1032,1,melenchon,19.5
+1,2026-12-03-odoxa-1032,Odoxa,2026-12-02,2026-12-03,1032,1,roussel,1.0
+1,2026-12-03-odoxa-1032,Odoxa,2026-12-02,2026-12-03,1032,1,tondelier,2.0
+1,2026-12-03-odoxa-1032,Odoxa,2026-12-02,2026-12-03,1032,1,glucksmann,11.5
+1,2026-12-03-odoxa-1032,Odoxa,2026-12-02,2026-12-03,1032,1,philippe,9.0
+1,2026-12-03-odoxa-1032,Odoxa,2026-12-02,2026-12-03,1032,1,lisnard,17.5
+1,2026-12-03-odoxa-1032,Odoxa,2026-12-02,2026-12-03,1032,1,dupont-aignan,2.0
+1,2026-12-03-odoxa-1032,Odoxa,2026-12-02,2026-12-03,1032,1,le-pen,30.5
+1,2026-12-03-odoxa-1032,Odoxa,2026-12-02,2026-12-03,1032,1,zemmour,3.5
+1,2026-12-03-odoxa-1032,Odoxa,2026-12-02,2026-12-03,1032,2,arthaud,1.0
+1,2026-12-03-odoxa-1032,Odoxa,2026-12-02,2026-12-03,1032,2,melenchon,21.0
+1,2026-12-03-odoxa-1032,Odoxa,2026-12-02,2026-12-03,1032,2,roussel,1.0
+1,2026-12-03-odoxa-1032,Odoxa,2026-12-02,2026-12-03,1032,2,tondelier,1.5
+1,2026-12-03-odoxa-1032,Odoxa,2026-12-02,2026-12-03,1032,2,glucksmann,13.0
+1,2026-12-03-odoxa-1032,Odoxa,2026-12-02,2026-12-03,1032,2,philippe,15.5
+1,2026-12-03-odoxa-1032,Odoxa,2026-12-02,2026-12-03,1032,2,dupont-aignan,2.0
+1,2026-12-03-odoxa-1032,Odoxa,2026-12-02,2026-12-03,1032,2,le-pen,37.0
+1,2026-12-03-odoxa-1032,Odoxa,2026-12-02,2026-12-03,1032,2,zemmour,5.0
+1,2026-12-03-odoxa-1032,Odoxa,2026-12-02,2026-12-03,1032,3,arthaud,1.0
+1,2026-12-03-odoxa-1032,Odoxa,2026-12-02,2026-12-03,1032,3,melenchon,21.0
+1,2026-12-03-odoxa-1032,Odoxa,2026-12-02,2026-12-03,1032,3,roussel,1.0
+1,2026-12-03-odoxa-1032,Odoxa,2026-12-02,2026-12-03,1032,3,tondelier,1.5
+1,2026-12-03-odoxa-1032,Odoxa,2026-12-02,2026-12-03,1032,3,glucksmann,14.0
+1,2026-12-03-odoxa-1032,Odoxa,2026-12-02,2026-12-03,1032,3,lisnard,20.0
+1,2026-12-03-odoxa-1032,Odoxa,2026-12-02,2026-12-03,1032,3,dupont-aignan,2.0
+1,2026-12-03-odoxa-1032,Odoxa,2026-12-02,2026-12-03,1032,3,le-pen,31.5
+1,2026-12-03-odoxa-1032,Odoxa,2026-12-02,2026-12-03,1032,3,zemmour,4.5
 1,2026-12-03-ipsos-12490,Ipsos,2026-11-26,2026-12-03,12490,1,arthaud,0.5
 1,2026-12-03-ipsos-12490,Ipsos,2026-11-26,2026-12-03,12490,1,melenchon,17.5
 1,2026-12-03-ipsos-12490,Ipsos,2026-11-26,2026-12-03,12490,1,roussel,2.0
@@ -2208,7 +2236,7 @@ tour,sondage,institut,debut,fin,echantillon,hypothese,candidat,score
 1,2026-07-08-harris-interactive-1592,Harris Interactive,2026-07-07,2026-07-08,1592,5,le-pen,35.0
 1,2026-07-08-harris-interactive-1592,Harris Interactive,2026-07-07,2026-07-08,1592,5,zemmour,4.0
 1,2026-06-24-ifop-1415,Ifop,2026-06-22,2026-06-24,1415,1,arthaud,0.5
-1,2026-06-24-ifop-1415,Ifop,2026-06-22,2026-06-24,1415,1,melenchon,13.0
+1,2026-06-24-ifop-1415,Ifop,2026-06-22,2026-06-24,1415,1,fichier-jean-luc-en-mai-2026-55261894422-cropped-jpg-melenchon,13.0
 1,2026-06-24-ifop-1415,Ifop,2026-06-22,2026-06-24,1415,1,roussel,3.0
 1,2026-06-24-ifop-1415,Ifop,2026-06-22,2026-06-24,1415,1,tondelier,2.5
 1,2026-06-24-ifop-1415,Ifop,2026-06-22,2026-06-24,1415,1,glucksmann,9.0
@@ -2219,7 +2247,7 @@ tour,sondage,institut,debut,fin,echantillon,hypothese,candidat,score
 1,2026-06-24-ifop-1415,Ifop,2026-06-22,2026-06-24,1415,1,bardella,36.0
 1,2026-06-24-ifop-1415,Ifop,2026-06-22,2026-06-24,1415,1,zemmour,4.0
 1,2026-06-24-ifop-1415,Ifop,2026-06-22,2026-06-24,1415,2,arthaud,0.5
-1,2026-06-24-ifop-1415,Ifop,2026-06-22,2026-06-24,1415,2,melenchon,13.0
+1,2026-06-24-ifop-1415,Ifop,2026-06-22,2026-06-24,1415,2,fichier-jean-luc-en-mai-2026-55261894422-cropped-jpg-melenchon,13.0
 1,2026-06-24-ifop-1415,Ifop,2026-06-22,2026-06-24,1415,2,roussel,3.0
 1,2026-06-24-ifop-1415,Ifop,2026-06-22,2026-06-24,1415,2,tondelier,3.5
 1,2026-06-24-ifop-1415,Ifop,2026-06-22,2026-06-24,1415,2,glucksmann,10.0
@@ -2229,7 +2257,7 @@ tour,sondage,institut,debut,fin,echantillon,hypothese,candidat,score
 1,2026-06-24-ifop-1415,Ifop,2026-06-22,2026-06-24,1415,2,bardella,36.0
 1,2026-06-24-ifop-1415,Ifop,2026-06-22,2026-06-24,1415,2,zemmour,4.0
 1,2026-06-24-ifop-1415,Ifop,2026-06-22,2026-06-24,1415,3,arthaud,0.5
-1,2026-06-24-ifop-1415,Ifop,2026-06-22,2026-06-24,1415,3,melenchon,13.0
+1,2026-06-24-ifop-1415,Ifop,2026-06-22,2026-06-24,1415,3,fichier-jean-luc-en-mai-2026-55261894422-cropped-jpg-melenchon,13.0
 1,2026-06-24-ifop-1415,Ifop,2026-06-22,2026-06-24,1415,3,roussel,2.5
 1,2026-06-24-ifop-1415,Ifop,2026-06-22,2026-06-24,1415,3,tondelier,3.5
 1,2026-06-24-ifop-1415,Ifop,2026-06-22,2026-06-24,1415,3,glucksmann,11.0
@@ -2239,7 +2267,7 @@ tour,sondage,institut,debut,fin,echantillon,hypothese,candidat,score
 1,2026-06-24-ifop-1415,Ifop,2026-06-22,2026-06-24,1415,3,bardella,37.0
 1,2026-06-24-ifop-1415,Ifop,2026-06-22,2026-06-24,1415,3,zemmour,4.5
 1,2026-06-24-ifop-1415,Ifop,2026-06-22,2026-06-24,1415,4,arthaud,1.0
-1,2026-06-24-ifop-1415,Ifop,2026-06-22,2026-06-24,1415,4,melenchon,12.0
+1,2026-06-24-ifop-1415,Ifop,2026-06-22,2026-06-24,1415,4,fichier-jean-luc-en-mai-2026-55261894422-cropped-jpg-melenchon,12.0
 1,2026-06-24-ifop-1415,Ifop,2026-06-22,2026-06-24,1415,4,roussel,3.0
 1,2026-06-24-ifop-1415,Ifop,2026-06-22,2026-06-24,1415,4,tondelier,4.0
 1,2026-06-24-ifop-1415,Ifop,2026-06-22,2026-06-24,1415,4,glucksmann,9.0
@@ -2249,7 +2277,7 @@ tour,sondage,institut,debut,fin,echantillon,hypothese,candidat,score
 1,2026-06-24-ifop-1415,Ifop,2026-06-22,2026-06-24,1415,4,le-pen,32.0
 1,2026-06-24-ifop-1415,Ifop,2026-06-22,2026-06-24,1415,4,zemmour,6.0
 1,2026-06-24-ifop-1415,Ifop,2026-06-22,2026-06-24,1415,5,arthaud,1.0
-1,2026-06-24-ifop-1415,Ifop,2026-06-22,2026-06-24,1415,5,melenchon,13.0
+1,2026-06-24-ifop-1415,Ifop,2026-06-22,2026-06-24,1415,5,fichier-jean-luc-en-mai-2026-55261894422-cropped-jpg-melenchon,13.0
 1,2026-06-24-ifop-1415,Ifop,2026-06-22,2026-06-24,1415,5,roussel,3.0
 1,2026-06-24-ifop-1415,Ifop,2026-06-22,2026-06-24,1415,5,tondelier,3.0
 1,2026-06-24-ifop-1415,Ifop,2026-06-22,2026-06-24,1415,5,glucksmann,11.0
@@ -2259,7 +2287,7 @@ tour,sondage,institut,debut,fin,echantillon,hypothese,candidat,score
 1,2026-06-24-ifop-1415,Ifop,2026-06-22,2026-06-24,1415,5,le-pen,32.0
 1,2026-06-24-ifop-1415,Ifop,2026-06-22,2026-06-24,1415,5,zemmour,5.0
 1,2026-06-24-ifop-1415,Ifop,2026-06-22,2026-06-24,1415,6,arthaud,1.5
-1,2026-06-24-ifop-1415,Ifop,2026-06-22,2026-06-24,1415,6,melenchon,15.0
+1,2026-06-24-ifop-1415,Ifop,2026-06-22,2026-06-24,1415,6,fichier-jean-luc-en-mai-2026-55261894422-cropped-jpg-melenchon,15.0
 1,2026-06-24-ifop-1415,Ifop,2026-06-22,2026-06-24,1415,6,hollande,9.0
 1,2026-06-24-ifop-1415,Ifop,2026-06-22,2026-06-24,1415,6,philippe,21.0
 1,2026-06-24-ifop-1415,Ifop,2026-06-22,2026-06-24,1415,6,retailleau,10.0
@@ -2267,7 +2295,7 @@ tour,sondage,institut,debut,fin,echantillon,hypothese,candidat,score
 1,2026-06-24-ifop-1415,Ifop,2026-06-22,2026-06-24,1415,6,bardella,37.0
 1,2026-06-24-ifop-1415,Ifop,2026-06-22,2026-06-24,1415,6,zemmour,3.5
 1,2026-06-24-ifop-1415,Ifop,2026-06-22,2026-06-24,1415,7,arthaud,1.5
-1,2026-06-24-ifop-1415,Ifop,2026-06-22,2026-06-24,1415,7,melenchon,14.0
+1,2026-06-24-ifop-1415,Ifop,2026-06-22,2026-06-24,1415,7,fichier-jean-luc-en-mai-2026-55261894422-cropped-jpg-melenchon,14.0
 1,2026-06-24-ifop-1415,Ifop,2026-06-22,2026-06-24,1415,7,glucksmann,11.0
 1,2026-06-24-ifop-1415,Ifop,2026-06-22,2026-06-24,1415,7,philippe,20.0
 1,2026-06-24-ifop-1415,Ifop,2026-06-22,2026-06-24,1415,7,retailleau,11.0
@@ -2275,7 +2303,7 @@ tour,sondage,institut,debut,fin,echantillon,hypothese,candidat,score
 1,2026-06-24-ifop-1415,Ifop,2026-06-22,2026-06-24,1415,7,bardella,36.0
 1,2026-06-24-ifop-1415,Ifop,2026-06-22,2026-06-24,1415,7,zemmour,4.0
 1,2026-06-24-ifop-1415,Ifop,2026-06-22,2026-06-24,1415,8,arthaud,1.0
-1,2026-06-24-ifop-1415,Ifop,2026-06-22,2026-06-24,1415,8,melenchon,13.0
+1,2026-06-24-ifop-1415,Ifop,2026-06-22,2026-06-24,1415,8,fichier-jean-luc-en-mai-2026-55261894422-cropped-jpg-melenchon,13.0
 1,2026-06-24-ifop-1415,Ifop,2026-06-22,2026-06-24,1415,8,roussel,2.5
 1,2026-06-24-ifop-1415,Ifop,2026-06-22,2026-06-24,1415,8,tondelier,3.5
 1,2026-06-24-ifop-1415,Ifop,2026-06-22,2026-06-24,1415,8,glucksmann,8.0
@@ -2285,7 +2313,7 @@ tour,sondage,institut,debut,fin,echantillon,hypothese,candidat,score
 1,2026-06-24-ifop-1415,Ifop,2026-06-22,2026-06-24,1415,8,bardella,35.0
 1,2026-06-24-ifop-1415,Ifop,2026-06-22,2026-06-24,1415,8,zemmour,4.5
 1,2026-06-11-opinionway-1001,OpinionWay,2026-06-10,2026-06-11,1001,1,arthaud,1.0
-1,2026-06-11-opinionway-1001,OpinionWay,2026-06-10,2026-06-11,1001,1,melenchon,16.0
+1,2026-06-11-opinionway-1001,OpinionWay,2026-06-10,2026-06-11,1001,1,fichier-jean-luc-en-mai-2026-55261894422-cropped-jpg-melenchon,16.0
 1,2026-06-11-opinionway-1001,OpinionWay,2026-06-10,2026-06-11,1001,1,glucksmann,16.0
 1,2026-06-11-opinionway-1001,OpinionWay,2026-06-10,2026-06-11,1001,1,philippe,19.0
 1,2026-06-11-opinionway-1001,OpinionWay,2026-06-10,2026-06-11,1001,1,retailleau,9.0
@@ -2293,7 +2321,7 @@ tour,sondage,institut,debut,fin,echantillon,hypothese,candidat,score
 1,2026-06-11-opinionway-1001,OpinionWay,2026-06-10,2026-06-11,1001,1,zemmour,3.0
 1,2026-06-11-opinionway-1001,OpinionWay,2026-06-10,2026-06-11,1001,1,bardella,34.0
 1,2026-06-11-opinionway-1001,OpinionWay,2026-06-10,2026-06-11,1001,2,arthaud,1.0
-1,2026-06-11-opinionway-1001,OpinionWay,2026-06-10,2026-06-11,1001,2,melenchon,16.0
+1,2026-06-11-opinionway-1001,OpinionWay,2026-06-10,2026-06-11,1001,2,fichier-jean-luc-en-mai-2026-55261894422-cropped-jpg-melenchon,16.0
 1,2026-06-11-opinionway-1001,OpinionWay,2026-06-10,2026-06-11,1001,2,glucksmann,16.0
 1,2026-06-11-opinionway-1001,OpinionWay,2026-06-10,2026-06-11,1001,2,philippe,19.0
 1,2026-06-11-opinionway-1001,OpinionWay,2026-06-10,2026-06-11,1001,2,retailleau,9.0
@@ -2301,7 +2329,7 @@ tour,sondage,institut,debut,fin,echantillon,hypothese,candidat,score
 1,2026-06-11-opinionway-1001,OpinionWay,2026-06-10,2026-06-11,1001,2,zemmour,3.0
 1,2026-06-11-opinionway-1001,OpinionWay,2026-06-10,2026-06-11,1001,2,le-pen,34.0
 1,2026-06-11-opinionway-1001,OpinionWay,2026-06-10,2026-06-11,1001,3,arthaud,1.0
-1,2026-06-11-opinionway-1001,OpinionWay,2026-06-10,2026-06-11,1001,3,melenchon,13.0
+1,2026-06-11-opinionway-1001,OpinionWay,2026-06-10,2026-06-11,1001,3,fichier-jean-luc-en-mai-2026-55261894422-cropped-jpg-melenchon,13.0
 1,2026-06-11-opinionway-1001,OpinionWay,2026-06-10,2026-06-11,1001,3,roussel,3.0
 1,2026-06-11-opinionway-1001,OpinionWay,2026-06-10,2026-06-11,1001,3,tondelier,5.0
 1,2026-06-11-opinionway-1001,OpinionWay,2026-06-10,2026-06-11,1001,3,glucksmann,13.0
@@ -2311,7 +2339,7 @@ tour,sondage,institut,debut,fin,echantillon,hypothese,candidat,score
 1,2026-06-11-opinionway-1001,OpinionWay,2026-06-10,2026-06-11,1001,3,zemmour,3.0
 1,2026-06-11-opinionway-1001,OpinionWay,2026-06-10,2026-06-11,1001,3,bardella,33.0
 1,2026-06-11-opinionway-1001,OpinionWay,2026-06-10,2026-06-11,1001,4,arthaud,1.0
-1,2026-06-11-opinionway-1001,OpinionWay,2026-06-10,2026-06-11,1001,4,melenchon,13.0
+1,2026-06-11-opinionway-1001,OpinionWay,2026-06-10,2026-06-11,1001,4,fichier-jean-luc-en-mai-2026-55261894422-cropped-jpg-melenchon,13.0
 1,2026-06-11-opinionway-1001,OpinionWay,2026-06-10,2026-06-11,1001,4,roussel,3.0
 1,2026-06-11-opinionway-1001,OpinionWay,2026-06-10,2026-06-11,1001,4,tondelier,5.0
 1,2026-06-11-opinionway-1001,OpinionWay,2026-06-10,2026-06-11,1001,4,glucksmann,13.0
@@ -2321,7 +2349,7 @@ tour,sondage,institut,debut,fin,echantillon,hypothese,candidat,score
 1,2026-06-11-opinionway-1001,OpinionWay,2026-06-10,2026-06-11,1001,4,zemmour,3.0
 1,2026-06-11-opinionway-1001,OpinionWay,2026-06-10,2026-06-11,1001,4,le-pen,33.0
 1,2026-06-11-opinionway-1001,OpinionWay,2026-06-10,2026-06-11,1001,5,arthaud,1.0
-1,2026-06-11-opinionway-1001,OpinionWay,2026-06-10,2026-06-11,1001,5,melenchon,13.0
+1,2026-06-11-opinionway-1001,OpinionWay,2026-06-10,2026-06-11,1001,5,fichier-jean-luc-en-mai-2026-55261894422-cropped-jpg-melenchon,13.0
 1,2026-06-11-opinionway-1001,OpinionWay,2026-06-10,2026-06-11,1001,5,roussel,4.0
 1,2026-06-11-opinionway-1001,OpinionWay,2026-06-10,2026-06-11,1001,5,tondelier,4.0
 1,2026-06-11-opinionway-1001,OpinionWay,2026-06-10,2026-06-11,1001,5,glucksmann,14.0
@@ -2331,7 +2359,7 @@ tour,sondage,institut,debut,fin,echantillon,hypothese,candidat,score
 1,2026-06-11-opinionway-1001,OpinionWay,2026-06-10,2026-06-11,1001,5,zemmour,4.0
 1,2026-06-11-opinionway-1001,OpinionWay,2026-06-10,2026-06-11,1001,5,bardella,35.0
 1,2026-06-11-opinionway-1001,OpinionWay,2026-06-10,2026-06-11,1001,6,arthaud,1.0
-1,2026-06-11-opinionway-1001,OpinionWay,2026-06-10,2026-06-11,1001,6,melenchon,13.0
+1,2026-06-11-opinionway-1001,OpinionWay,2026-06-10,2026-06-11,1001,6,fichier-jean-luc-en-mai-2026-55261894422-cropped-jpg-melenchon,13.0
 1,2026-06-11-opinionway-1001,OpinionWay,2026-06-10,2026-06-11,1001,6,roussel,4.0
 1,2026-06-11-opinionway-1001,OpinionWay,2026-06-10,2026-06-11,1001,6,tondelier,4.0
 1,2026-06-11-opinionway-1001,OpinionWay,2026-06-10,2026-06-11,1001,6,glucksmann,14.0
@@ -2341,7 +2369,7 @@ tour,sondage,institut,debut,fin,echantillon,hypothese,candidat,score
 1,2026-06-11-opinionway-1001,OpinionWay,2026-06-10,2026-06-11,1001,6,zemmour,4.0
 1,2026-06-11-opinionway-1001,OpinionWay,2026-06-10,2026-06-11,1001,6,le-pen,35.0
 1,2026-05-28-ipsos-1500,Ipsos,2026-05-27,2026-05-28,1500,1,arthaud,1.0
-1,2026-05-28-ipsos-1500,Ipsos,2026-05-27,2026-05-28,1500,1,melenchon,13.0
+1,2026-05-28-ipsos-1500,Ipsos,2026-05-27,2026-05-28,1500,1,fichier-jean-luc-en-mai-2026-55261894422-cropped-jpg-melenchon,13.0
 1,2026-05-28-ipsos-1500,Ipsos,2026-05-27,2026-05-28,1500,1,roussel,3.0
 1,2026-05-28-ipsos-1500,Ipsos,2026-05-27,2026-05-28,1500,1,tondelier,4.0
 1,2026-05-28-ipsos-1500,Ipsos,2026-05-27,2026-05-28,1500,1,glucksmann,11.0
@@ -2352,7 +2380,7 @@ tour,sondage,institut,debut,fin,echantillon,hypothese,candidat,score
 1,2026-05-28-ipsos-1500,Ipsos,2026-05-27,2026-05-28,1500,1,bardella,33.5
 1,2026-05-28-ipsos-1500,Ipsos,2026-05-27,2026-05-28,1500,1,zemmour,4.0
 1,2026-05-28-ipsos-1500,Ipsos,2026-05-27,2026-05-28,1500,2,arthaud,1.0
-1,2026-05-28-ipsos-1500,Ipsos,2026-05-27,2026-05-28,1500,2,melenchon,13.0
+1,2026-05-28-ipsos-1500,Ipsos,2026-05-27,2026-05-28,1500,2,fichier-jean-luc-en-mai-2026-55261894422-cropped-jpg-melenchon,13.0
 1,2026-05-28-ipsos-1500,Ipsos,2026-05-27,2026-05-28,1500,2,roussel,3.0
 1,2026-05-28-ipsos-1500,Ipsos,2026-05-27,2026-05-28,1500,2,tondelier,4.0
 1,2026-05-28-ipsos-1500,Ipsos,2026-05-27,2026-05-28,1500,2,glucksmann,11.0
@@ -2363,7 +2391,7 @@ tour,sondage,institut,debut,fin,echantillon,hypothese,candidat,score
 1,2026-05-28-ipsos-1500,Ipsos,2026-05-27,2026-05-28,1500,2,le-pen,31.0
 1,2026-05-28-ipsos-1500,Ipsos,2026-05-27,2026-05-28,1500,2,zemmour,4.5
 1,2026-05-28-ipsos-1500,Ipsos,2026-05-27,2026-05-28,1500,3,arthaud,1.0
-1,2026-05-28-ipsos-1500,Ipsos,2026-05-27,2026-05-28,1500,3,melenchon,13.5
+1,2026-05-28-ipsos-1500,Ipsos,2026-05-27,2026-05-28,1500,3,fichier-jean-luc-en-mai-2026-55261894422-cropped-jpg-melenchon,13.5
 1,2026-05-28-ipsos-1500,Ipsos,2026-05-27,2026-05-28,1500,3,roussel,4.0
 1,2026-05-28-ipsos-1500,Ipsos,2026-05-27,2026-05-28,1500,3,tondelier,4.0
 1,2026-05-28-ipsos-1500,Ipsos,2026-05-27,2026-05-28,1500,3,hollande,7.0
@@ -2374,7 +2402,7 @@ tour,sondage,institut,debut,fin,echantillon,hypothese,candidat,score
 1,2026-05-28-ipsos-1500,Ipsos,2026-05-27,2026-05-28,1500,3,bardella,34.0
 1,2026-05-28-ipsos-1500,Ipsos,2026-05-27,2026-05-28,1500,3,zemmour,4.0
 1,2026-05-28-ipsos-1500,Ipsos,2026-05-27,2026-05-28,1500,4,arthaud,1.0
-1,2026-05-28-ipsos-1500,Ipsos,2026-05-27,2026-05-28,1500,4,melenchon,13.5
+1,2026-05-28-ipsos-1500,Ipsos,2026-05-27,2026-05-28,1500,4,fichier-jean-luc-en-mai-2026-55261894422-cropped-jpg-melenchon,13.5
 1,2026-05-28-ipsos-1500,Ipsos,2026-05-27,2026-05-28,1500,4,roussel,4.0
 1,2026-05-28-ipsos-1500,Ipsos,2026-05-27,2026-05-28,1500,4,tondelier,4.0
 1,2026-05-28-ipsos-1500,Ipsos,2026-05-27,2026-05-28,1500,4,hollande,7.0
@@ -2385,7 +2413,7 @@ tour,sondage,institut,debut,fin,echantillon,hypothese,candidat,score
 1,2026-05-28-ipsos-1500,Ipsos,2026-05-27,2026-05-28,1500,4,le-pen,32.0
 1,2026-05-28-ipsos-1500,Ipsos,2026-05-27,2026-05-28,1500,4,zemmour,4.5
 1,2026-05-28-ipsos-1500,Ipsos,2026-05-27,2026-05-28,1500,5,arthaud,1.0
-1,2026-05-28-ipsos-1500,Ipsos,2026-05-27,2026-05-28,1500,5,melenchon,13.0
+1,2026-05-28-ipsos-1500,Ipsos,2026-05-27,2026-05-28,1500,5,fichier-jean-luc-en-mai-2026-55261894422-cropped-jpg-melenchon,13.0
 1,2026-05-28-ipsos-1500,Ipsos,2026-05-27,2026-05-28,1500,5,roussel,3.0
 1,2026-05-28-ipsos-1500,Ipsos,2026-05-27,2026-05-28,1500,5,tondelier,4.0
 1,2026-05-28-ipsos-1500,Ipsos,2026-05-27,2026-05-28,1500,5,glucksmann,14.0
@@ -2395,7 +2423,7 @@ tour,sondage,institut,debut,fin,echantillon,hypothese,candidat,score
 1,2026-05-28-ipsos-1500,Ipsos,2026-05-27,2026-05-28,1500,5,bardella,35.0
 1,2026-05-28-ipsos-1500,Ipsos,2026-05-27,2026-05-28,1500,5,zemmour,4.0
 1,2026-05-28-ipsos-1500,Ipsos,2026-05-27,2026-05-28,1500,6,arthaud,1.0
-1,2026-05-28-ipsos-1500,Ipsos,2026-05-27,2026-05-28,1500,6,melenchon,13.0
+1,2026-05-28-ipsos-1500,Ipsos,2026-05-27,2026-05-28,1500,6,fichier-jean-luc-en-mai-2026-55261894422-cropped-jpg-melenchon,13.0
 1,2026-05-28-ipsos-1500,Ipsos,2026-05-27,2026-05-28,1500,6,roussel,3.0
 1,2026-05-28-ipsos-1500,Ipsos,2026-05-27,2026-05-28,1500,6,tondelier,4.0
 1,2026-05-28-ipsos-1500,Ipsos,2026-05-27,2026-05-28,1500,6,glucksmann,13.0
@@ -2405,7 +2433,7 @@ tour,sondage,institut,debut,fin,echantillon,hypothese,candidat,score
 1,2026-05-28-ipsos-1500,Ipsos,2026-05-27,2026-05-28,1500,6,bardella,34.0
 1,2026-05-28-ipsos-1500,Ipsos,2026-05-27,2026-05-28,1500,6,zemmour,4.0
 1,2026-05-28-ipsos-1500,Ipsos,2026-05-27,2026-05-28,1500,7,arthaud,1.0
-1,2026-05-28-ipsos-1500,Ipsos,2026-05-27,2026-05-28,1500,7,melenchon,13.5
+1,2026-05-28-ipsos-1500,Ipsos,2026-05-27,2026-05-28,1500,7,fichier-jean-luc-en-mai-2026-55261894422-cropped-jpg-melenchon,13.5
 1,2026-05-28-ipsos-1500,Ipsos,2026-05-27,2026-05-28,1500,7,roussel,3.5
 1,2026-05-28-ipsos-1500,Ipsos,2026-05-27,2026-05-28,1500,7,tondelier,5.0
 1,2026-05-28-ipsos-1500,Ipsos,2026-05-27,2026-05-28,1500,7,hollande,8.0
@@ -2415,7 +2443,7 @@ tour,sondage,institut,debut,fin,echantillon,hypothese,candidat,score
 1,2026-05-28-ipsos-1500,Ipsos,2026-05-27,2026-05-28,1500,7,bardella,36.0
 1,2026-05-28-ipsos-1500,Ipsos,2026-05-27,2026-05-28,1500,7,zemmour,4.0
 1,2026-05-28-ipsos-1500,Ipsos,2026-05-27,2026-05-28,1500,8,arthaud,1.0
-1,2026-05-28-ipsos-1500,Ipsos,2026-05-27,2026-05-28,1500,8,melenchon,13.5
+1,2026-05-28-ipsos-1500,Ipsos,2026-05-27,2026-05-28,1500,8,fichier-jean-luc-en-mai-2026-55261894422-cropped-jpg-melenchon,13.5
 1,2026-05-28-ipsos-1500,Ipsos,2026-05-27,2026-05-28,1500,8,roussel,4.0
 1,2026-05-28-ipsos-1500,Ipsos,2026-05-27,2026-05-28,1500,8,tondelier,5.0
 1,2026-05-28-ipsos-1500,Ipsos,2026-05-27,2026-05-28,1500,8,hollande,7.5
@@ -2425,7 +2453,7 @@ tour,sondage,institut,debut,fin,echantillon,hypothese,candidat,score
 1,2026-05-28-ipsos-1500,Ipsos,2026-05-27,2026-05-28,1500,8,bardella,35.5
 1,2026-05-28-ipsos-1500,Ipsos,2026-05-27,2026-05-28,1500,8,zemmour,4.0
 1,2026-05-28-ifop-1501,Ifop,2026-05-26,2026-05-28,1501,1,arthaud,0.5
-1,2026-05-28-ifop-1501,Ifop,2026-05-26,2026-05-28,1501,1,melenchon,13.0
+1,2026-05-28-ifop-1501,Ifop,2026-05-26,2026-05-28,1501,1,fichier-jean-luc-en-mai-2026-55261894422-cropped-jpg-melenchon,13.0
 1,2026-05-28-ifop-1501,Ifop,2026-05-26,2026-05-28,1501,1,roussel,2.5
 1,2026-05-28-ifop-1501,Ifop,2026-05-26,2026-05-28,1501,1,tondelier,4.0
 1,2026-05-28-ifop-1501,Ifop,2026-05-26,2026-05-28,1501,1,glucksmann,9.0
@@ -2436,7 +2464,7 @@ tour,sondage,institut,debut,fin,echantillon,hypothese,candidat,score
 1,2026-05-28-ifop-1501,Ifop,2026-05-26,2026-05-28,1501,1,bardella,34.0
 1,2026-05-28-ifop-1501,Ifop,2026-05-26,2026-05-28,1501,1,zemmour,4.0
 1,2026-05-28-ifop-1501,Ifop,2026-05-26,2026-05-28,1501,2,arthaud,0.5
-1,2026-05-28-ifop-1501,Ifop,2026-05-26,2026-05-28,1501,2,melenchon,13.0
+1,2026-05-28-ifop-1501,Ifop,2026-05-26,2026-05-28,1501,2,fichier-jean-luc-en-mai-2026-55261894422-cropped-jpg-melenchon,13.0
 1,2026-05-28-ifop-1501,Ifop,2026-05-26,2026-05-28,1501,2,roussel,3.5
 1,2026-05-28-ifop-1501,Ifop,2026-05-26,2026-05-28,1501,2,tondelier,4.0
 1,2026-05-28-ifop-1501,Ifop,2026-05-26,2026-05-28,1501,2,glucksmann,10.0
@@ -2447,7 +2475,7 @@ tour,sondage,institut,debut,fin,echantillon,hypothese,candidat,score
 1,2026-05-28-ifop-1501,Ifop,2026-05-26,2026-05-28,1501,2,bardella,34.0
 1,2026-05-28-ifop-1501,Ifop,2026-05-26,2026-05-28,1501,2,zemmour,3.5
 1,2026-05-28-ifop-1501,Ifop,2026-05-26,2026-05-28,1501,3,arthaud,0.5
-1,2026-05-28-ifop-1501,Ifop,2026-05-26,2026-05-28,1501,3,melenchon,13.0
+1,2026-05-28-ifop-1501,Ifop,2026-05-26,2026-05-28,1501,3,fichier-jean-luc-en-mai-2026-55261894422-cropped-jpg-melenchon,13.0
 1,2026-05-28-ifop-1501,Ifop,2026-05-26,2026-05-28,1501,3,roussel,3.0
 1,2026-05-28-ifop-1501,Ifop,2026-05-26,2026-05-28,1501,3,tondelier,4.0
 1,2026-05-28-ifop-1501,Ifop,2026-05-26,2026-05-28,1501,3,glucksmann,11.0
@@ -2458,7 +2486,7 @@ tour,sondage,institut,debut,fin,echantillon,hypothese,candidat,score
 1,2026-05-28-ifop-1501,Ifop,2026-05-26,2026-05-28,1501,3,bardella,34.0
 1,2026-05-28-ifop-1501,Ifop,2026-05-26,2026-05-28,1501,3,zemmour,3.0
 1,2026-05-28-ifop-1501,Ifop,2026-05-26,2026-05-28,1501,4,arthaud,0.5
-1,2026-05-28-ifop-1501,Ifop,2026-05-26,2026-05-28,1501,4,melenchon,13.0
+1,2026-05-28-ifop-1501,Ifop,2026-05-26,2026-05-28,1501,4,fichier-jean-luc-en-mai-2026-55261894422-cropped-jpg-melenchon,13.0
 1,2026-05-28-ifop-1501,Ifop,2026-05-26,2026-05-28,1501,4,roussel,3.0
 1,2026-05-28-ifop-1501,Ifop,2026-05-26,2026-05-28,1501,4,tondelier,4.0
 1,2026-05-28-ifop-1501,Ifop,2026-05-26,2026-05-28,1501,4,glucksmann,11.0
@@ -2469,7 +2497,7 @@ tour,sondage,institut,debut,fin,echantillon,hypothese,candidat,score
 1,2026-05-28-ifop-1501,Ifop,2026-05-26,2026-05-28,1501,4,le-pen,33.0
 1,2026-05-28-ifop-1501,Ifop,2026-05-26,2026-05-28,1501,4,zemmour,4.0
 1,2026-05-28-ifop-1501,Ifop,2026-05-26,2026-05-28,1501,5,arthaud,0.5
-1,2026-05-28-ifop-1501,Ifop,2026-05-26,2026-05-28,1501,5,melenchon,13.0
+1,2026-05-28-ifop-1501,Ifop,2026-05-26,2026-05-28,1501,5,fichier-jean-luc-en-mai-2026-55261894422-cropped-jpg-melenchon,13.0
 1,2026-05-28-ifop-1501,Ifop,2026-05-26,2026-05-28,1501,5,roussel,3.0
 1,2026-05-28-ifop-1501,Ifop,2026-05-26,2026-05-28,1501,5,tondelier,3.5
 1,2026-05-28-ifop-1501,Ifop,2026-05-26,2026-05-28,1501,5,glucksmann,11.5
@@ -2480,7 +2508,7 @@ tour,sondage,institut,debut,fin,echantillon,hypothese,candidat,score
 1,2026-05-28-ifop-1501,Ifop,2026-05-26,2026-05-28,1501,5,le-pen,32.0
 1,2026-05-28-ifop-1501,Ifop,2026-05-26,2026-05-28,1501,5,zemmour,4.0
 1,2026-05-28-ifop-1501,Ifop,2026-05-26,2026-05-28,1501,6,arthaud,0.5
-1,2026-05-28-ifop-1501,Ifop,2026-05-26,2026-05-28,1501,6,melenchon,14.0
+1,2026-05-28-ifop-1501,Ifop,2026-05-26,2026-05-28,1501,6,fichier-jean-luc-en-mai-2026-55261894422-cropped-jpg-melenchon,14.0
 1,2026-05-28-ifop-1501,Ifop,2026-05-26,2026-05-28,1501,6,roussel,4.0
 1,2026-05-28-ifop-1501,Ifop,2026-05-26,2026-05-28,1501,6,tondelier,5.0
 1,2026-05-28-ifop-1501,Ifop,2026-05-26,2026-05-28,1501,6,hollande,8.0
@@ -2490,7 +2518,7 @@ tour,sondage,institut,debut,fin,echantillon,hypothese,candidat,score
 1,2026-05-28-ifop-1501,Ifop,2026-05-26,2026-05-28,1501,6,bardella,34.0
 1,2026-05-28-ifop-1501,Ifop,2026-05-26,2026-05-28,1501,6,zemmour,4.0
 1,2026-05-28-ifop-1501,Ifop,2026-05-26,2026-05-28,1501,7,arthaud,1.0
-1,2026-05-28-ifop-1501,Ifop,2026-05-26,2026-05-28,1501,7,melenchon,13.5
+1,2026-05-28-ifop-1501,Ifop,2026-05-26,2026-05-28,1501,7,fichier-jean-luc-en-mai-2026-55261894422-cropped-jpg-melenchon,13.5
 1,2026-05-28-ifop-1501,Ifop,2026-05-26,2026-05-28,1501,7,roussel,3.5
 1,2026-05-28-ifop-1501,Ifop,2026-05-26,2026-05-28,1501,7,tondelier,5.0
 1,2026-05-28-ifop-1501,Ifop,2026-05-26,2026-05-28,1501,7,hollande,8.0
@@ -2500,7 +2528,7 @@ tour,sondage,institut,debut,fin,echantillon,hypothese,candidat,score
 1,2026-05-28-ifop-1501,Ifop,2026-05-26,2026-05-28,1501,7,bardella,35.0
 1,2026-05-28-ifop-1501,Ifop,2026-05-26,2026-05-28,1501,7,zemmour,3.5
 1,2026-05-28-ifop-1501,Ifop,2026-05-26,2026-05-28,1501,8,arthaud,0.5
-1,2026-05-28-ifop-1501,Ifop,2026-05-26,2026-05-28,1501,8,melenchon,12.5
+1,2026-05-28-ifop-1501,Ifop,2026-05-26,2026-05-28,1501,8,fichier-jean-luc-en-mai-2026-55261894422-cropped-jpg-melenchon,12.5
 1,2026-05-28-ifop-1501,Ifop,2026-05-26,2026-05-28,1501,8,roussel,3.0
 1,2026-05-28-ifop-1501,Ifop,2026-05-26,2026-05-28,1501,8,tondelier,4.0
 1,2026-05-28-ifop-1501,Ifop,2026-05-26,2026-05-28,1501,8,glucksmann,9.0
@@ -2510,7 +2538,7 @@ tour,sondage,institut,debut,fin,echantillon,hypothese,candidat,score
 1,2026-05-28-ifop-1501,Ifop,2026-05-26,2026-05-28,1501,8,bardella,34.0
 1,2026-05-28-ifop-1501,Ifop,2026-05-26,2026-05-28,1501,8,zemmour,3.0
 1,2026-05-28-ifop-1501,Ifop,2026-05-26,2026-05-28,1501,9,arthaud,0.5
-1,2026-05-28-ifop-1501,Ifop,2026-05-26,2026-05-28,1501,9,melenchon,13.5
+1,2026-05-28-ifop-1501,Ifop,2026-05-26,2026-05-28,1501,9,fichier-jean-luc-en-mai-2026-55261894422-cropped-jpg-melenchon,13.5
 1,2026-05-28-ifop-1501,Ifop,2026-05-26,2026-05-28,1501,9,roussel,6.0
 1,2026-05-28-ifop-1501,Ifop,2026-05-26,2026-05-28,1501,9,tondelier,4.0
 1,2026-05-28-ifop-1501,Ifop,2026-05-26,2026-05-28,1501,9,faure,4.0
@@ -2520,7 +2548,7 @@ tour,sondage,institut,debut,fin,echantillon,hypothese,candidat,score
 1,2026-05-28-ifop-1501,Ifop,2026-05-26,2026-05-28,1501,9,bardella,35.0
 1,2026-05-28-ifop-1501,Ifop,2026-05-26,2026-05-28,1501,9,zemmour,3.5
 1,2026-05-28-ifop-1501,Ifop,2026-05-26,2026-05-28,1501,10,arthaud,1.5
-1,2026-05-28-ifop-1501,Ifop,2026-05-26,2026-05-28,1501,10,melenchon,15.0
+1,2026-05-28-ifop-1501,Ifop,2026-05-26,2026-05-28,1501,10,fichier-jean-luc-en-mai-2026-55261894422-cropped-jpg-melenchon,15.0
 1,2026-05-28-ifop-1501,Ifop,2026-05-26,2026-05-28,1501,10,hollande,11.0
 1,2026-05-28-ifop-1501,Ifop,2026-05-26,2026-05-28,1501,10,philippe,22.0
 1,2026-05-28-ifop-1501,Ifop,2026-05-26,2026-05-28,1501,10,retailleau,10.0
@@ -2528,7 +2556,7 @@ tour,sondage,institut,debut,fin,echantillon,hypothese,candidat,score
 1,2026-05-28-ifop-1501,Ifop,2026-05-26,2026-05-28,1501,10,bardella,34.0
 1,2026-05-28-ifop-1501,Ifop,2026-05-26,2026-05-28,1501,10,zemmour,4.0
 1,2026-05-28-ifop-1501,Ifop,2026-05-26,2026-05-28,1501,11,arthaud,1.0
-1,2026-05-28-ifop-1501,Ifop,2026-05-26,2026-05-28,1501,11,melenchon,15.0
+1,2026-05-28-ifop-1501,Ifop,2026-05-26,2026-05-28,1501,11,fichier-jean-luc-en-mai-2026-55261894422-cropped-jpg-melenchon,15.0
 1,2026-05-28-ifop-1501,Ifop,2026-05-26,2026-05-28,1501,11,glucksmann,12.0
 1,2026-05-28-ifop-1501,Ifop,2026-05-26,2026-05-28,1501,11,philippe,22.0
 1,2026-05-28-ifop-1501,Ifop,2026-05-26,2026-05-28,1501,11,retailleau,10.0
@@ -2536,7 +2564,7 @@ tour,sondage,institut,debut,fin,echantillon,hypothese,candidat,score
 1,2026-05-28-ifop-1501,Ifop,2026-05-26,2026-05-28,1501,11,bardella,33.0
 1,2026-05-28-ifop-1501,Ifop,2026-05-26,2026-05-28,1501,11,zemmour,4.0
 1,2026-05-27-harris-interactive-1744,Harris Interactive,2026-05-25,2026-05-27,1744,1,arthaud,1.0
-1,2026-05-27-harris-interactive-1744,Harris Interactive,2026-05-25,2026-05-27,1744,1,melenchon,15.0
+1,2026-05-27-harris-interactive-1744,Harris Interactive,2026-05-25,2026-05-27,1744,1,fichier-jean-luc-en-mai-2026-55261894422-cropped-jpg-melenchon,15.0
 1,2026-05-27-harris-interactive-1744,Harris Interactive,2026-05-25,2026-05-27,1744,1,roussel,3.0
 1,2026-05-27-harris-interactive-1744,Harris Interactive,2026-05-25,2026-05-27,1744,1,tondelier,3.0
 1,2026-05-27-harris-interactive-1744,Harris Interactive,2026-05-25,2026-05-27,1744,1,glucksmann,10.0
@@ -2546,7 +2574,7 @@ tour,sondage,institut,debut,fin,echantillon,hypothese,candidat,score
 1,2026-05-27-harris-interactive-1744,Harris Interactive,2026-05-25,2026-05-27,1744,1,bardella,34.0
 1,2026-05-27-harris-interactive-1744,Harris Interactive,2026-05-25,2026-05-27,1744,1,zemmour,6.0
 1,2026-05-27-harris-interactive-1744,Harris Interactive,2026-05-25,2026-05-27,1744,2,arthaud,1.0
-1,2026-05-27-harris-interactive-1744,Harris Interactive,2026-05-25,2026-05-27,1744,2,melenchon,15.0
+1,2026-05-27-harris-interactive-1744,Harris Interactive,2026-05-25,2026-05-27,1744,2,fichier-jean-luc-en-mai-2026-55261894422-cropped-jpg-melenchon,15.0
 1,2026-05-27-harris-interactive-1744,Harris Interactive,2026-05-25,2026-05-27,1744,2,roussel,4.0
 1,2026-05-27-harris-interactive-1744,Harris Interactive,2026-05-25,2026-05-27,1744,2,tondelier,3.0
 1,2026-05-27-harris-interactive-1744,Harris Interactive,2026-05-25,2026-05-27,1744,2,glucksmann,11.0
@@ -2556,7 +2584,7 @@ tour,sondage,institut,debut,fin,echantillon,hypothese,candidat,score
 1,2026-05-27-harris-interactive-1744,Harris Interactive,2026-05-25,2026-05-27,1744,2,bardella,34.0
 1,2026-05-27-harris-interactive-1744,Harris Interactive,2026-05-25,2026-05-27,1744,2,zemmour,6.0
 1,2026-05-27-harris-interactive-1744,Harris Interactive,2026-05-25,2026-05-27,1744,3,arthaud,1.0
-1,2026-05-27-harris-interactive-1744,Harris Interactive,2026-05-25,2026-05-27,1744,3,melenchon,14.0
+1,2026-05-27-harris-interactive-1744,Harris Interactive,2026-05-25,2026-05-27,1744,3,fichier-jean-luc-en-mai-2026-55261894422-cropped-jpg-melenchon,14.0
 1,2026-05-27-harris-interactive-1744,Harris Interactive,2026-05-25,2026-05-27,1744,3,roussel,3.0
 1,2026-05-27-harris-interactive-1744,Harris Interactive,2026-05-25,2026-05-27,1744,3,tondelier,3.0
 1,2026-05-27-harris-interactive-1744,Harris Interactive,2026-05-25,2026-05-27,1744,3,glucksmann,11.0
@@ -2566,7 +2594,7 @@ tour,sondage,institut,debut,fin,echantillon,hypothese,candidat,score
 1,2026-05-27-harris-interactive-1744,Harris Interactive,2026-05-25,2026-05-27,1744,3,le-pen,31.0
 1,2026-05-27-harris-interactive-1744,Harris Interactive,2026-05-25,2026-05-27,1744,3,zemmour,6.0
 1,2026-05-27-harris-interactive-1744,Harris Interactive,2026-05-25,2026-05-27,1744,4,arthaud,1.0
-1,2026-05-27-harris-interactive-1744,Harris Interactive,2026-05-25,2026-05-27,1744,4,melenchon,15.0
+1,2026-05-27-harris-interactive-1744,Harris Interactive,2026-05-25,2026-05-27,1744,4,fichier-jean-luc-en-mai-2026-55261894422-cropped-jpg-melenchon,15.0
 1,2026-05-27-harris-interactive-1744,Harris Interactive,2026-05-25,2026-05-27,1744,4,roussel,4.0
 1,2026-05-27-harris-interactive-1744,Harris Interactive,2026-05-25,2026-05-27,1744,4,tondelier,3.0
 1,2026-05-27-harris-interactive-1744,Harris Interactive,2026-05-25,2026-05-27,1744,4,glucksmann,11.0
@@ -2576,7 +2604,7 @@ tour,sondage,institut,debut,fin,echantillon,hypothese,candidat,score
 1,2026-05-27-harris-interactive-1744,Harris Interactive,2026-05-25,2026-05-27,1744,4,le-pen,32.0
 1,2026-05-27-harris-interactive-1744,Harris Interactive,2026-05-25,2026-05-27,1744,4,zemmour,6.0
 1,2026-05-27-harris-interactive-1744,Harris Interactive,2026-05-25,2026-05-27,1744,5,arthaud,1.0
-1,2026-05-27-harris-interactive-1744,Harris Interactive,2026-05-25,2026-05-27,1744,5,melenchon,14.0
+1,2026-05-27-harris-interactive-1744,Harris Interactive,2026-05-25,2026-05-27,1744,5,fichier-jean-luc-en-mai-2026-55261894422-cropped-jpg-melenchon,14.0
 1,2026-05-27-harris-interactive-1744,Harris Interactive,2026-05-25,2026-05-27,1744,5,roussel,3.0
 1,2026-05-27-harris-interactive-1744,Harris Interactive,2026-05-25,2026-05-27,1744,5,tondelier,3.0
 1,2026-05-27-harris-interactive-1744,Harris Interactive,2026-05-25,2026-05-27,1744,5,glucksmann,10.0
@@ -2587,7 +2615,7 @@ tour,sondage,institut,debut,fin,echantillon,hypothese,candidat,score
 1,2026-05-27-harris-interactive-1744,Harris Interactive,2026-05-25,2026-05-27,1744,5,bardella,32.0
 1,2026-05-27-harris-interactive-1744,Harris Interactive,2026-05-25,2026-05-27,1744,5,zemmour,5.0
 1,2026-05-21-odoxa-1005,Odoxa,2026-05-20,2026-05-21,1005,1,arthaud,0.5
-1,2026-05-21-odoxa-1005,Odoxa,2026-05-20,2026-05-21,1005,1,melenchon,16.0
+1,2026-05-21-odoxa-1005,Odoxa,2026-05-20,2026-05-21,1005,1,fichier-jean-luc-en-mai-2026-55261894422-cropped-jpg-melenchon,16.0
 1,2026-05-21-odoxa-1005,Odoxa,2026-05-20,2026-05-21,1005,1,roussel,2.5
 1,2026-05-21-odoxa-1005,Odoxa,2026-05-20,2026-05-21,1005,1,tondelier,4.0
 1,2026-05-21-odoxa-1005,Odoxa,2026-05-20,2026-05-21,1005,1,glucksmann,11.0
@@ -2597,7 +2625,7 @@ tour,sondage,institut,debut,fin,echantillon,hypothese,candidat,score
 1,2026-05-21-odoxa-1005,Odoxa,2026-05-20,2026-05-21,1005,1,bardella,32.0
 1,2026-05-21-odoxa-1005,Odoxa,2026-05-20,2026-05-21,1005,1,zemmour,6.0
 1,2026-04-30-harris-interactive-1725,Harris Interactive,2026-04-28,2026-04-30,1725,1,arthaud,1.0
-1,2026-04-30-harris-interactive-1725,Harris Interactive,2026-04-28,2026-04-30,1725,1,melenchon,12.0
+1,2026-04-30-harris-interactive-1725,Harris Interactive,2026-04-28,2026-04-30,1725,1,fichier-jean-luc-en-mai-2026-55261894422-cropped-jpg-melenchon,12.0
 1,2026-04-30-harris-interactive-1725,Harris Interactive,2026-04-28,2026-04-30,1725,1,roussel,4.0
 1,2026-04-30-harris-interactive-1725,Harris Interactive,2026-04-28,2026-04-30,1725,1,tondelier,4.0
 1,2026-04-30-harris-interactive-1725,Harris Interactive,2026-04-28,2026-04-30,1725,1,glucksmann,11.0
@@ -2607,7 +2635,7 @@ tour,sondage,institut,debut,fin,echantillon,hypothese,candidat,score
 1,2026-04-30-harris-interactive-1725,Harris Interactive,2026-04-28,2026-04-30,1725,1,bardella,34.0
 1,2026-04-30-harris-interactive-1725,Harris Interactive,2026-04-28,2026-04-30,1725,1,zemmour,5.0
 1,2026-04-30-harris-interactive-1725,Harris Interactive,2026-04-28,2026-04-30,1725,2,arthaud,1.0
-1,2026-04-30-harris-interactive-1725,Harris Interactive,2026-04-28,2026-04-30,1725,2,melenchon,13.0
+1,2026-04-30-harris-interactive-1725,Harris Interactive,2026-04-28,2026-04-30,1725,2,fichier-jean-luc-en-mai-2026-55261894422-cropped-jpg-melenchon,13.0
 1,2026-04-30-harris-interactive-1725,Harris Interactive,2026-04-28,2026-04-30,1725,2,roussel,3.0
 1,2026-04-30-harris-interactive-1725,Harris Interactive,2026-04-28,2026-04-30,1725,2,tondelier,4.0
 1,2026-04-30-harris-interactive-1725,Harris Interactive,2026-04-28,2026-04-30,1725,2,glucksmann,12.0
@@ -2617,7 +2645,7 @@ tour,sondage,institut,debut,fin,echantillon,hypothese,candidat,score
 1,2026-04-30-harris-interactive-1725,Harris Interactive,2026-04-28,2026-04-30,1725,2,bardella,35.0
 1,2026-04-30-harris-interactive-1725,Harris Interactive,2026-04-28,2026-04-30,1725,2,zemmour,5.0
 1,2026-04-30-harris-interactive-1725,Harris Interactive,2026-04-28,2026-04-30,1725,3,arthaud,1.0
-1,2026-04-30-harris-interactive-1725,Harris Interactive,2026-04-28,2026-04-30,1725,3,melenchon,12.0
+1,2026-04-30-harris-interactive-1725,Harris Interactive,2026-04-28,2026-04-30,1725,3,fichier-jean-luc-en-mai-2026-55261894422-cropped-jpg-melenchon,12.0
 1,2026-04-30-harris-interactive-1725,Harris Interactive,2026-04-28,2026-04-30,1725,3,roussel,4.0
 1,2026-04-30-harris-interactive-1725,Harris Interactive,2026-04-28,2026-04-30,1725,3,tondelier,4.0
 1,2026-04-30-harris-interactive-1725,Harris Interactive,2026-04-28,2026-04-30,1725,3,glucksmann,11.0
@@ -2627,7 +2655,7 @@ tour,sondage,institut,debut,fin,echantillon,hypothese,candidat,score
 1,2026-04-30-harris-interactive-1725,Harris Interactive,2026-04-28,2026-04-30,1725,3,le-pen,32.0
 1,2026-04-30-harris-interactive-1725,Harris Interactive,2026-04-28,2026-04-30,1725,3,zemmour,6.0
 1,2026-04-30-harris-interactive-1725,Harris Interactive,2026-04-28,2026-04-30,1725,4,arthaud,1.0
-1,2026-04-30-harris-interactive-1725,Harris Interactive,2026-04-28,2026-04-30,1725,4,melenchon,12.0
+1,2026-04-30-harris-interactive-1725,Harris Interactive,2026-04-28,2026-04-30,1725,4,fichier-jean-luc-en-mai-2026-55261894422-cropped-jpg-melenchon,12.0
 1,2026-04-30-harris-interactive-1725,Harris Interactive,2026-04-28,2026-04-30,1725,4,roussel,4.0
 1,2026-04-30-harris-interactive-1725,Harris Interactive,2026-04-28,2026-04-30,1725,4,tondelier,4.0
 1,2026-04-30-harris-interactive-1725,Harris Interactive,2026-04-28,2026-04-30,1725,4,glucksmann,12.0
@@ -2637,7 +2665,7 @@ tour,sondage,institut,debut,fin,echantillon,hypothese,candidat,score
 1,2026-04-30-harris-interactive-1725,Harris Interactive,2026-04-28,2026-04-30,1725,4,le-pen,33.0
 1,2026-04-30-harris-interactive-1725,Harris Interactive,2026-04-28,2026-04-30,1725,4,zemmour,5.0
 1,2026-03-27-elabe-1504,Elabe,2026-03-25,2026-03-27,1504,1,arthaud,0.5
-1,2026-03-27-elabe-1504,Elabe,2026-03-25,2026-03-27,1504,1,melenchon,10.5
+1,2026-03-27-elabe-1504,Elabe,2026-03-25,2026-03-27,1504,1,fichier-jean-luc-en-mai-2026-55261894422-cropped-jpg-melenchon,10.5
 1,2026-03-27-elabe-1504,Elabe,2026-03-25,2026-03-27,1504,1,roussel,3.0
 1,2026-03-27-elabe-1504,Elabe,2026-03-25,2026-03-27,1504,1,tondelier,4.5
 1,2026-03-27-elabe-1504,Elabe,2026-03-25,2026-03-27,1504,1,glucksmann,10.5
@@ -2648,7 +2676,7 @@ tour,sondage,institut,debut,fin,echantillon,hypothese,candidat,score
 1,2026-03-27-elabe-1504,Elabe,2026-03-25,2026-03-27,1504,1,bardella,35.0
 1,2026-03-27-elabe-1504,Elabe,2026-03-25,2026-03-27,1504,1,zemmour,3.0
 1,2026-03-27-elabe-1504,Elabe,2026-03-25,2026-03-27,1504,2,arthaud,0.5
-1,2026-03-27-elabe-1504,Elabe,2026-03-25,2026-03-27,1504,2,melenchon,11.5
+1,2026-03-27-elabe-1504,Elabe,2026-03-25,2026-03-27,1504,2,fichier-jean-luc-en-mai-2026-55261894422-cropped-jpg-melenchon,11.5
 1,2026-03-27-elabe-1504,Elabe,2026-03-25,2026-03-27,1504,2,roussel,3.5
 1,2026-03-27-elabe-1504,Elabe,2026-03-25,2026-03-27,1504,2,tondelier,5.0
 1,2026-03-27-elabe-1504,Elabe,2026-03-25,2026-03-27,1504,2,glucksmann,8.5
@@ -2659,7 +2687,7 @@ tour,sondage,institut,debut,fin,echantillon,hypothese,candidat,score
 1,2026-03-27-elabe-1504,Elabe,2026-03-25,2026-03-27,1504,2,le-pen,31.5
 1,2026-03-27-elabe-1504,Elabe,2026-03-25,2026-03-27,1504,2,zemmour,3.5
 1,2026-03-27-elabe-1504,Elabe,2026-03-25,2026-03-27,1504,3,arthaud,1.0
-1,2026-03-27-elabe-1504,Elabe,2026-03-25,2026-03-27,1504,3,melenchon,12.0
+1,2026-03-27-elabe-1504,Elabe,2026-03-25,2026-03-27,1504,3,fichier-jean-luc-en-mai-2026-55261894422-cropped-jpg-melenchon,12.0
 1,2026-03-27-elabe-1504,Elabe,2026-03-25,2026-03-27,1504,3,roussel,4.0
 1,2026-03-27-elabe-1504,Elabe,2026-03-25,2026-03-27,1504,3,tondelier,4.5
 1,2026-03-27-elabe-1504,Elabe,2026-03-25,2026-03-27,1504,3,faure,4.5
@@ -2669,7 +2697,7 @@ tour,sondage,institut,debut,fin,echantillon,hypothese,candidat,score
 1,2026-03-27-elabe-1504,Elabe,2026-03-25,2026-03-27,1504,3,bardella,38.0
 1,2026-03-27-elabe-1504,Elabe,2026-03-25,2026-03-27,1504,3,knafo,5.0
 1,2026-03-27-elabe-1504,Elabe,2026-03-25,2026-03-27,1504,4,arthaud,1.0
-1,2026-03-27-elabe-1504,Elabe,2026-03-25,2026-03-27,1504,4,melenchon,12.0
+1,2026-03-27-elabe-1504,Elabe,2026-03-25,2026-03-27,1504,4,fichier-jean-luc-en-mai-2026-55261894422-cropped-jpg-melenchon,12.0
 1,2026-03-27-elabe-1504,Elabe,2026-03-25,2026-03-27,1504,4,roussel,2.5
 1,2026-03-27-elabe-1504,Elabe,2026-03-25,2026-03-27,1504,4,tondelier,4.0
 1,2026-03-27-elabe-1504,Elabe,2026-03-25,2026-03-27,1504,4,glucksmann,12.5
@@ -2680,7 +2708,7 @@ tour,sondage,institut,debut,fin,echantillon,hypothese,candidat,score
 1,2026-03-27-elabe-1504,Elabe,2026-03-25,2026-03-27,1504,4,le-pen,34.0
 1,2026-03-27-elabe-1504,Elabe,2026-03-25,2026-03-27,1504,4,knafo,4.0
 1,2026-03-27-elabe-1504,Elabe,2026-03-25,2026-03-27,1504,5,arthaud,0.5
-1,2026-03-27-elabe-1504,Elabe,2026-03-25,2026-03-27,1504,5,melenchon,13.0
+1,2026-03-27-elabe-1504,Elabe,2026-03-25,2026-03-27,1504,5,fichier-jean-luc-en-mai-2026-55261894422-cropped-jpg-melenchon,13.0
 1,2026-03-27-elabe-1504,Elabe,2026-03-25,2026-03-27,1504,5,roussel,3.0
 1,2026-03-27-elabe-1504,Elabe,2026-03-25,2026-03-27,1504,5,tondelier,5.0
 1,2026-03-27-elabe-1504,Elabe,2026-03-25,2026-03-27,1504,5,glucksmann,12.5
@@ -2691,7 +2719,7 @@ tour,sondage,institut,debut,fin,echantillon,hypothese,candidat,score
 1,2026-03-27-elabe-1504,Elabe,2026-03-25,2026-03-27,1504,5,bardella,38.5
 1,2026-03-27-elabe-1504,Elabe,2026-03-25,2026-03-27,1504,5,knafo,3.5
 1,2026-03-27-elabe-1504,Elabe,2026-03-25,2026-03-27,1504,6,arthaud,1.0
-1,2026-03-27-elabe-1504,Elabe,2026-03-25,2026-03-27,1504,6,melenchon,11.0
+1,2026-03-27-elabe-1504,Elabe,2026-03-25,2026-03-27,1504,6,fichier-jean-luc-en-mai-2026-55261894422-cropped-jpg-melenchon,11.0
 1,2026-03-27-elabe-1504,Elabe,2026-03-25,2026-03-27,1504,6,roussel,3.0
 1,2026-03-27-elabe-1504,Elabe,2026-03-25,2026-03-27,1504,6,ruffin,8.0
 1,2026-03-27-elabe-1504,Elabe,2026-03-25,2026-03-27,1504,6,glucksmann,12.0
@@ -2702,7 +2730,7 @@ tour,sondage,institut,debut,fin,echantillon,hypothese,candidat,score
 1,2026-03-27-elabe-1504,Elabe,2026-03-25,2026-03-27,1504,6,bardella,37.5
 1,2026-03-27-elabe-1504,Elabe,2026-03-25,2026-03-27,1504,6,zemmour,3.5
 1,2026-03-26-odoxa-1299,Odoxa,2026-03-25,2026-03-26,1299,1,arthaud,1.0
-1,2026-03-26-odoxa-1299,Odoxa,2026-03-25,2026-03-26,1299,1,melenchon,12.0
+1,2026-03-26-odoxa-1299,Odoxa,2026-03-25,2026-03-26,1299,1,fichier-jean-luc-en-mai-2026-55261894422-cropped-jpg-melenchon,12.0
 1,2026-03-26-odoxa-1299,Odoxa,2026-03-25,2026-03-26,1299,1,roussel,2.0
 1,2026-03-26-odoxa-1299,Odoxa,2026-03-25,2026-03-26,1299,1,tondelier,5.0
 1,2026-03-26-odoxa-1299,Odoxa,2026-03-25,2026-03-26,1299,1,glucksmann,10.0
@@ -2712,7 +2740,7 @@ tour,sondage,institut,debut,fin,echantillon,hypothese,candidat,score
 1,2026-03-26-odoxa-1299,Odoxa,2026-03-25,2026-03-26,1299,1,bardella,34.0
 1,2026-03-26-odoxa-1299,Odoxa,2026-03-25,2026-03-26,1299,1,knafo,5.0
 1,2026-03-26-odoxa-1299,Odoxa,2026-03-25,2026-03-26,1299,2,arthaud,1.0
-1,2026-03-26-odoxa-1299,Odoxa,2026-03-25,2026-03-26,1299,2,melenchon,13.0
+1,2026-03-26-odoxa-1299,Odoxa,2026-03-25,2026-03-26,1299,2,fichier-jean-luc-en-mai-2026-55261894422-cropped-jpg-melenchon,13.0
 1,2026-03-26-odoxa-1299,Odoxa,2026-03-25,2026-03-26,1299,2,roussel,2.0
 1,2026-03-26-odoxa-1299,Odoxa,2026-03-25,2026-03-26,1299,2,tondelier,4.0
 1,2026-03-26-odoxa-1299,Odoxa,2026-03-25,2026-03-26,1299,2,glucksmann,10.0
@@ -2721,7 +2749,7 @@ tour,sondage,institut,debut,fin,echantillon,hypothese,candidat,score
 1,2026-03-26-odoxa-1299,Odoxa,2026-03-25,2026-03-26,1299,2,bardella,38.0
 1,2026-03-26-odoxa-1299,Odoxa,2026-03-25,2026-03-26,1299,2,knafo,5.0
 1,2026-03-22-harris-interactive-1062,Harris Interactive,2026-03-22,2026-03-22,1062,1,arthaud,1.0
-1,2026-03-22-harris-interactive-1062,Harris Interactive,2026-03-22,2026-03-22,1062,1,melenchon,11.0
+1,2026-03-22-harris-interactive-1062,Harris Interactive,2026-03-22,2026-03-22,1062,1,fichier-jean-luc-en-mai-2026-55261894422-cropped-jpg-melenchon,11.0
 1,2026-03-22-harris-interactive-1062,Harris Interactive,2026-03-22,2026-03-22,1062,1,roussel,3.0
 1,2026-03-22-harris-interactive-1062,Harris Interactive,2026-03-22,2026-03-22,1062,1,tondelier,4.0
 1,2026-03-22-harris-interactive-1062,Harris Interactive,2026-03-22,2026-03-22,1062,1,glucksmann,14.0
@@ -2731,7 +2759,7 @@ tour,sondage,institut,debut,fin,echantillon,hypothese,candidat,score
 1,2026-03-22-harris-interactive-1062,Harris Interactive,2026-03-22,2026-03-22,1062,1,bardella,35.0
 1,2026-03-22-harris-interactive-1062,Harris Interactive,2026-03-22,2026-03-22,1062,1,zemmour,5.0
 1,2026-03-22-harris-interactive-1062,Harris Interactive,2026-03-22,2026-03-22,1062,2,arthaud,1.0
-1,2026-03-22-harris-interactive-1062,Harris Interactive,2026-03-22,2026-03-22,1062,2,melenchon,11.0
+1,2026-03-22-harris-interactive-1062,Harris Interactive,2026-03-22,2026-03-22,1062,2,fichier-jean-luc-en-mai-2026-55261894422-cropped-jpg-melenchon,11.0
 1,2026-03-22-harris-interactive-1062,Harris Interactive,2026-03-22,2026-03-22,1062,2,roussel,3.0
 1,2026-03-22-harris-interactive-1062,Harris Interactive,2026-03-22,2026-03-22,1062,2,tondelier,5.0
 1,2026-03-22-harris-interactive-1062,Harris Interactive,2026-03-22,2026-03-22,1062,2,glucksmann,14.0
@@ -2741,7 +2769,7 @@ tour,sondage,institut,debut,fin,echantillon,hypothese,candidat,score
 1,2026-03-22-harris-interactive-1062,Harris Interactive,2026-03-22,2026-03-22,1062,2,bardella,36.0
 1,2026-03-22-harris-interactive-1062,Harris Interactive,2026-03-22,2026-03-22,1062,2,zemmour,5.0
 1,2026-02-27-ifop-1393,Ifop,2026-02-26,2026-02-27,1393,1,arthaud,1.0
-1,2026-02-27-ifop-1393,Ifop,2026-02-26,2026-02-27,1393,1,melenchon,11.0
+1,2026-02-27-ifop-1393,Ifop,2026-02-26,2026-02-27,1393,1,fichier-jean-luc-en-mai-2026-55261894422-cropped-jpg-melenchon,11.0
 1,2026-02-27-ifop-1393,Ifop,2026-02-26,2026-02-27,1393,1,roussel,2.0
 1,2026-02-27-ifop-1393,Ifop,2026-02-26,2026-02-27,1393,1,tondelier,4.0
 1,2026-02-27-ifop-1393,Ifop,2026-02-26,2026-02-27,1393,1,glucksmann,10.0
@@ -2752,7 +2780,7 @@ tour,sondage,institut,debut,fin,echantillon,hypothese,candidat,score
 1,2026-02-27-ifop-1393,Ifop,2026-02-26,2026-02-27,1393,1,bardella,36.0
 1,2026-02-27-ifop-1393,Ifop,2026-02-26,2026-02-27,1393,1,zemmour,4.0
 1,2026-02-27-ifop-1393,Ifop,2026-02-26,2026-02-27,1393,2,arthaud,1.0
-1,2026-02-27-ifop-1393,Ifop,2026-02-26,2026-02-27,1393,2,melenchon,10.0
+1,2026-02-27-ifop-1393,Ifop,2026-02-26,2026-02-27,1393,2,fichier-jean-luc-en-mai-2026-55261894422-cropped-jpg-melenchon,10.0
 1,2026-02-27-ifop-1393,Ifop,2026-02-26,2026-02-27,1393,2,roussel,2.0
 1,2026-02-27-ifop-1393,Ifop,2026-02-26,2026-02-27,1393,2,tondelier,4.0
 1,2026-02-27-ifop-1393,Ifop,2026-02-26,2026-02-27,1393,2,glucksmann,11.0
@@ -2763,7 +2791,7 @@ tour,sondage,institut,debut,fin,echantillon,hypothese,candidat,score
 1,2026-02-27-ifop-1393,Ifop,2026-02-26,2026-02-27,1393,2,le-pen,34.0
 1,2026-02-27-ifop-1393,Ifop,2026-02-26,2026-02-27,1393,2,zemmour,4.0
 1,2026-02-27-ifop-1393,Ifop,2026-02-26,2026-02-27,1393,3,arthaud,2.0
-1,2026-02-27-ifop-1393,Ifop,2026-02-26,2026-02-27,1393,3,melenchon,10.0
+1,2026-02-27-ifop-1393,Ifop,2026-02-26,2026-02-27,1393,3,fichier-jean-luc-en-mai-2026-55261894422-cropped-jpg-melenchon,10.0
 1,2026-02-27-ifop-1393,Ifop,2026-02-26,2026-02-27,1393,3,roussel,3.0
 1,2026-02-27-ifop-1393,Ifop,2026-02-26,2026-02-27,1393,3,tondelier,4.0
 1,2026-02-27-ifop-1393,Ifop,2026-02-26,2026-02-27,1393,3,glucksmann,12.0
@@ -2774,7 +2802,7 @@ tour,sondage,institut,debut,fin,echantillon,hypothese,candidat,score
 1,2026-02-27-ifop-1393,Ifop,2026-02-26,2026-02-27,1393,3,bardella,36.0
 1,2026-02-27-ifop-1393,Ifop,2026-02-26,2026-02-27,1393,3,zemmour,4.0
 1,2026-02-27-ifop-1393,Ifop,2026-02-26,2026-02-27,1393,4,arthaud,2.0
-1,2026-02-27-ifop-1393,Ifop,2026-02-26,2026-02-27,1393,4,melenchon,11.0
+1,2026-02-27-ifop-1393,Ifop,2026-02-26,2026-02-27,1393,4,fichier-jean-luc-en-mai-2026-55261894422-cropped-jpg-melenchon,11.0
 1,2026-02-27-ifop-1393,Ifop,2026-02-26,2026-02-27,1393,4,roussel,2.0
 1,2026-02-27-ifop-1393,Ifop,2026-02-26,2026-02-27,1393,4,tondelier,4.5
 1,2026-02-27-ifop-1393,Ifop,2026-02-26,2026-02-27,1393,4,glucksmann,12.0
@@ -2785,7 +2813,7 @@ tour,sondage,institut,debut,fin,echantillon,hypothese,candidat,score
 1,2026-02-27-ifop-1393,Ifop,2026-02-26,2026-02-27,1393,4,le-pen,35.0
 1,2026-02-27-ifop-1393,Ifop,2026-02-26,2026-02-27,1393,4,zemmour,4.0
 1,2026-02-27-ifop-1393,Ifop,2026-02-26,2026-02-27,1393,5,arthaud,1.5
-1,2026-02-27-ifop-1393,Ifop,2026-02-26,2026-02-27,1393,5,melenchon,10.0
+1,2026-02-27-ifop-1393,Ifop,2026-02-26,2026-02-27,1393,5,fichier-jean-luc-en-mai-2026-55261894422-cropped-jpg-melenchon,10.0
 1,2026-02-27-ifop-1393,Ifop,2026-02-26,2026-02-27,1393,5,roussel,3.0
 1,2026-02-27-ifop-1393,Ifop,2026-02-26,2026-02-27,1393,5,tondelier,4.0
 1,2026-02-27-ifop-1393,Ifop,2026-02-26,2026-02-27,1393,5,glucksmann,13.0
@@ -2796,7 +2824,7 @@ tour,sondage,institut,debut,fin,echantillon,hypothese,candidat,score
 1,2026-02-27-ifop-1393,Ifop,2026-02-26,2026-02-27,1393,5,bardella,37.0
 1,2026-02-27-ifop-1393,Ifop,2026-02-26,2026-02-27,1393,5,zemmour,3.0
 1,2026-02-27-ifop-1393,Ifop,2026-02-26,2026-02-27,1393,6,arthaud,2.0
-1,2026-02-27-ifop-1393,Ifop,2026-02-26,2026-02-27,1393,6,melenchon,10.0
+1,2026-02-27-ifop-1393,Ifop,2026-02-26,2026-02-27,1393,6,fichier-jean-luc-en-mai-2026-55261894422-cropped-jpg-melenchon,10.0
 1,2026-02-27-ifop-1393,Ifop,2026-02-26,2026-02-27,1393,6,roussel,3.0
 1,2026-02-27-ifop-1393,Ifop,2026-02-26,2026-02-27,1393,6,tondelier,4.5
 1,2026-02-27-ifop-1393,Ifop,2026-02-26,2026-02-27,1393,6,glucksmann,13.0
@@ -2807,7 +2835,7 @@ tour,sondage,institut,debut,fin,echantillon,hypothese,candidat,score
 1,2026-02-27-ifop-1393,Ifop,2026-02-26,2026-02-27,1393,6,bardella,37.0
 1,2026-02-27-ifop-1393,Ifop,2026-02-26,2026-02-27,1393,6,zemmour,3.5
 1,2026-02-27-ifop-1393,Ifop,2026-02-26,2026-02-27,1393,7,arthaud,2.0
-1,2026-02-27-ifop-1393,Ifop,2026-02-26,2026-02-27,1393,7,melenchon,12.0
+1,2026-02-27-ifop-1393,Ifop,2026-02-26,2026-02-27,1393,7,fichier-jean-luc-en-mai-2026-55261894422-cropped-jpg-melenchon,12.0
 1,2026-02-27-ifop-1393,Ifop,2026-02-26,2026-02-27,1393,7,roussel,2.5
 1,2026-02-27-ifop-1393,Ifop,2026-02-26,2026-02-27,1393,7,tondelier,4.5
 1,2026-02-27-ifop-1393,Ifop,2026-02-26,2026-02-27,1393,7,glucksmann,11.0
@@ -2816,7 +2844,7 @@ tour,sondage,institut,debut,fin,echantillon,hypothese,candidat,score
 1,2026-02-27-ifop-1393,Ifop,2026-02-26,2026-02-27,1393,7,bardella,37.0
 1,2026-02-27-ifop-1393,Ifop,2026-02-26,2026-02-27,1393,7,zemmour,5.0
 1,2026-02-27-ifop-1393,Ifop,2026-02-26,2026-02-27,1393,8,arthaud,2.0
-1,2026-02-27-ifop-1393,Ifop,2026-02-26,2026-02-27,1393,8,melenchon,12.0
+1,2026-02-27-ifop-1393,Ifop,2026-02-26,2026-02-27,1393,8,fichier-jean-luc-en-mai-2026-55261894422-cropped-jpg-melenchon,12.0
 1,2026-02-27-ifop-1393,Ifop,2026-02-26,2026-02-27,1393,8,roussel,3.0
 1,2026-02-27-ifop-1393,Ifop,2026-02-26,2026-02-27,1393,8,tondelier,5.0
 1,2026-02-27-ifop-1393,Ifop,2026-02-26,2026-02-27,1393,8,glucksmann,16.0
@@ -2825,7 +2853,7 @@ tour,sondage,institut,debut,fin,echantillon,hypothese,candidat,score
 1,2026-02-27-ifop-1393,Ifop,2026-02-26,2026-02-27,1393,8,bardella,38.0
 1,2026-02-27-ifop-1393,Ifop,2026-02-26,2026-02-27,1393,8,zemmour,4.0
 1,2026-02-27-ifop-1393,Ifop,2026-02-26,2026-02-27,1393,9,arthaud,2.0
-1,2026-02-27-ifop-1393,Ifop,2026-02-26,2026-02-27,1393,9,melenchon,11.0
+1,2026-02-27-ifop-1393,Ifop,2026-02-26,2026-02-27,1393,9,fichier-jean-luc-en-mai-2026-55261894422-cropped-jpg-melenchon,11.0
 1,2026-02-27-ifop-1393,Ifop,2026-02-26,2026-02-27,1393,9,roussel,3.0
 1,2026-02-27-ifop-1393,Ifop,2026-02-26,2026-02-27,1393,9,tondelier,5.0
 1,2026-02-27-ifop-1393,Ifop,2026-02-26,2026-02-27,1393,9,hollande,8.0
@@ -2835,7 +2863,7 @@ tour,sondage,institut,debut,fin,echantillon,hypothese,candidat,score
 1,2026-02-27-ifop-1393,Ifop,2026-02-26,2026-02-27,1393,9,bardella,36.0
 1,2026-02-27-ifop-1393,Ifop,2026-02-26,2026-02-27,1393,9,zemmour,4.0
 1,2026-02-27-ifop-1393,Ifop,2026-02-26,2026-02-27,1393,10,arthaud,2.0
-1,2026-02-27-ifop-1393,Ifop,2026-02-26,2026-02-27,1393,10,melenchon,11.0
+1,2026-02-27-ifop-1393,Ifop,2026-02-26,2026-02-27,1393,10,fichier-jean-luc-en-mai-2026-55261894422-cropped-jpg-melenchon,11.0
 1,2026-02-27-ifop-1393,Ifop,2026-02-26,2026-02-27,1393,10,roussel,3.0
 1,2026-02-27-ifop-1393,Ifop,2026-02-26,2026-02-27,1393,10,tondelier,5.0
 1,2026-02-27-ifop-1393,Ifop,2026-02-26,2026-02-27,1393,10,faure,5.0
@@ -2844,7 +2872,7 @@ tour,sondage,institut,debut,fin,echantillon,hypothese,candidat,score
 1,2026-02-27-ifop-1393,Ifop,2026-02-26,2026-02-27,1393,10,dupont-aignan,3.5
 1,2026-02-27-ifop-1393,Ifop,2026-02-26,2026-02-27,1393,10,bardella,36.0
 1,2026-02-27-ifop-1393,Ifop,2026-02-26,2026-02-27,1393,10,zemmour,4.5
-1,2025-11-20-verian-938,Verian,2025-11-18,2025-11-20,938,1,melenchon,12.0
+1,2025-11-20-verian-938,Verian,2025-11-18,2025-11-20,938,1,fichier-jean-luc-en-mai-2026-55261894422-cropped-jpg-melenchon,12.0
 1,2025-11-20-verian-938,Verian,2025-11-18,2025-11-20,938,1,roussel,3.0
 1,2025-11-20-verian-938,Verian,2025-11-18,2025-11-20,938,1,tondelier,5.0
 1,2025-11-20-verian-938,Verian,2025-11-18,2025-11-20,938,1,glucksmann,13.0
@@ -2854,7 +2882,7 @@ tour,sondage,institut,debut,fin,echantillon,hypothese,candidat,score
 1,2025-11-20-verian-938,Verian,2025-11-18,2025-11-20,938,1,bardella,36.5
 1,2025-11-20-verian-938,Verian,2025-11-18,2025-11-20,938,1,zemmour,4.0
 1,2025-11-20-odoxa-1300,Odoxa,2025-11-19,2025-11-20,1300,1,arthaud,1.0
-1,2025-11-20-odoxa-1300,Odoxa,2025-11-19,2025-11-20,1300,1,melenchon,12.0
+1,2025-11-20-odoxa-1300,Odoxa,2025-11-19,2025-11-20,1300,1,fichier-jean-luc-en-mai-2026-55261894422-cropped-jpg-melenchon,12.0
 1,2025-11-20-odoxa-1300,Odoxa,2025-11-19,2025-11-20,1300,1,roussel,3.0
 1,2025-11-20-odoxa-1300,Odoxa,2025-11-19,2025-11-20,1300,1,tondelier,6.5
 1,2025-11-20-odoxa-1300,Odoxa,2025-11-19,2025-11-20,1300,1,glucksmann,14.5
@@ -2864,7 +2892,7 @@ tour,sondage,institut,debut,fin,echantillon,hypothese,candidat,score
 1,2025-11-20-odoxa-1300,Odoxa,2025-11-19,2025-11-20,1300,1,bardella,36.0
 1,2025-11-20-odoxa-1300,Odoxa,2025-11-19,2025-11-20,1300,1,zemmour,3.0
 1,2025-11-20-odoxa-1300,Odoxa,2025-11-19,2025-11-20,1300,2,arthaud,1.0
-1,2025-11-20-odoxa-1300,Odoxa,2025-11-19,2025-11-20,1300,2,melenchon,11.0
+1,2025-11-20-odoxa-1300,Odoxa,2025-11-19,2025-11-20,1300,2,fichier-jean-luc-en-mai-2026-55261894422-cropped-jpg-melenchon,11.0
 1,2025-11-20-odoxa-1300,Odoxa,2025-11-19,2025-11-20,1300,2,roussel,3.0
 1,2025-11-20-odoxa-1300,Odoxa,2025-11-19,2025-11-20,1300,2,tondelier,6.0
 1,2025-11-20-odoxa-1300,Odoxa,2025-11-19,2025-11-20,1300,2,glucksmann,13.5
@@ -2874,7 +2902,7 @@ tour,sondage,institut,debut,fin,echantillon,hypothese,candidat,score
 1,2025-11-20-odoxa-1300,Odoxa,2025-11-19,2025-11-20,1300,2,bardella,35.0
 1,2025-11-20-odoxa-1300,Odoxa,2025-11-19,2025-11-20,1300,2,zemmour,3.5
 1,2025-10-31-elabe-1396,Elabe,2025-10-30,2025-10-31,1396,1,arthaud,1.0
-1,2025-10-31-elabe-1396,Elabe,2025-10-30,2025-10-31,1396,1,melenchon,12.0
+1,2025-10-31-elabe-1396,Elabe,2025-10-30,2025-10-31,1396,1,fichier-jean-luc-en-mai-2026-55261894422-cropped-jpg-melenchon,12.0
 1,2025-10-31-elabe-1396,Elabe,2025-10-30,2025-10-31,1396,1,roussel,3.0
 1,2025-10-31-elabe-1396,Elabe,2025-10-30,2025-10-31,1396,1,tondelier,5.5
 1,2025-10-31-elabe-1396,Elabe,2025-10-30,2025-10-31,1396,1,hollande,6.5
@@ -2885,7 +2913,7 @@ tour,sondage,institut,debut,fin,echantillon,hypothese,candidat,score
 1,2025-10-31-elabe-1396,Elabe,2025-10-30,2025-10-31,1396,1,bardella,35.0
 1,2025-10-31-elabe-1396,Elabe,2025-10-30,2025-10-31,1396,1,zemmour,6.0
 1,2025-10-31-elabe-1396,Elabe,2025-10-30,2025-10-31,1396,2,arthaud,1.0
-1,2025-10-31-elabe-1396,Elabe,2025-10-30,2025-10-31,1396,2,melenchon,12.5
+1,2025-10-31-elabe-1396,Elabe,2025-10-30,2025-10-31,1396,2,fichier-jean-luc-en-mai-2026-55261894422-cropped-jpg-melenchon,12.5
 1,2025-10-31-elabe-1396,Elabe,2025-10-30,2025-10-31,1396,2,roussel,4.5
 1,2025-10-31-elabe-1396,Elabe,2025-10-30,2025-10-31,1396,2,tondelier,5.5
 1,2025-10-31-elabe-1396,Elabe,2025-10-30,2025-10-31,1396,2,faure,5.5
@@ -2896,7 +2924,7 @@ tour,sondage,institut,debut,fin,echantillon,hypothese,candidat,score
 1,2025-10-31-elabe-1396,Elabe,2025-10-30,2025-10-31,1396,2,bardella,36.5
 1,2025-10-31-elabe-1396,Elabe,2025-10-30,2025-10-31,1396,2,knafo,6.0
 1,2025-10-31-elabe-1396,Elabe,2025-10-30,2025-10-31,1396,3,arthaud,1.5
-1,2025-10-31-elabe-1396,Elabe,2025-10-30,2025-10-31,1396,3,melenchon,13.0
+1,2025-10-31-elabe-1396,Elabe,2025-10-30,2025-10-31,1396,3,fichier-jean-luc-en-mai-2026-55261894422-cropped-jpg-melenchon,13.0
 1,2025-10-31-elabe-1396,Elabe,2025-10-30,2025-10-31,1396,3,roussel,3.0
 1,2025-10-31-elabe-1396,Elabe,2025-10-30,2025-10-31,1396,3,tondelier,5.0
 1,2025-10-31-elabe-1396,Elabe,2025-10-30,2025-10-31,1396,3,glucksmann,13.0
@@ -2907,7 +2935,7 @@ tour,sondage,institut,debut,fin,echantillon,hypothese,candidat,score
 1,2025-10-31-elabe-1396,Elabe,2025-10-30,2025-10-31,1396,3,bardella,37.5
 1,2025-10-31-elabe-1396,Elabe,2025-10-30,2025-10-31,1396,3,villiers,4.5
 1,2025-10-31-elabe-1396,Elabe,2025-10-30,2025-10-31,1396,4,arthaud,1.5
-1,2025-10-31-elabe-1396,Elabe,2025-10-30,2025-10-31,1396,4,melenchon,11.5
+1,2025-10-31-elabe-1396,Elabe,2025-10-30,2025-10-31,1396,4,fichier-jean-luc-en-mai-2026-55261894422-cropped-jpg-melenchon,11.5
 1,2025-10-31-elabe-1396,Elabe,2025-10-30,2025-10-31,1396,4,roussel,3.0
 1,2025-10-31-elabe-1396,Elabe,2025-10-30,2025-10-31,1396,4,tondelier,4.5
 1,2025-10-31-elabe-1396,Elabe,2025-10-30,2025-10-31,1396,4,glucksmann,12.0
@@ -2918,7 +2946,7 @@ tour,sondage,institut,debut,fin,echantillon,hypothese,candidat,score
 1,2025-10-31-elabe-1396,Elabe,2025-10-30,2025-10-31,1396,4,le-pen,34.0
 1,2025-10-31-elabe-1396,Elabe,2025-10-30,2025-10-31,1396,4,knafo,6.5
 1,2025-10-31-elabe-1396,Elabe,2025-10-30,2025-10-31,1396,5,arthaud,1.0
-1,2025-10-31-elabe-1396,Elabe,2025-10-30,2025-10-31,1396,5,melenchon,12.5
+1,2025-10-31-elabe-1396,Elabe,2025-10-30,2025-10-31,1396,5,fichier-jean-luc-en-mai-2026-55261894422-cropped-jpg-melenchon,12.5
 1,2025-10-31-elabe-1396,Elabe,2025-10-30,2025-10-31,1396,5,roussel,3.0
 1,2025-10-31-elabe-1396,Elabe,2025-10-30,2025-10-31,1396,5,tondelier,4.5
 1,2025-10-31-elabe-1396,Elabe,2025-10-30,2025-10-31,1396,5,glucksmann,11.0
@@ -2929,7 +2957,7 @@ tour,sondage,institut,debut,fin,echantillon,hypothese,candidat,score
 1,2025-10-31-elabe-1396,Elabe,2025-10-30,2025-10-31,1396,5,bardella,35.0
 1,2025-10-31-elabe-1396,Elabe,2025-10-30,2025-10-31,1396,5,zemmour,4.5
 1,2025-10-07-harris-interactive-1289,Harris Interactive,2025-10-07,2025-10-07,1289,1,arthaud,1.0
-1,2025-10-07-harris-interactive-1289,Harris Interactive,2025-10-07,2025-10-07,1289,1,melenchon,14.0
+1,2025-10-07-harris-interactive-1289,Harris Interactive,2025-10-07,2025-10-07,1289,1,fichier-jean-luc-en-mai-2026-55261894422-cropped-jpg-melenchon,14.0
 1,2025-10-07-harris-interactive-1289,Harris Interactive,2025-10-07,2025-10-07,1289,1,roussel,3.0
 1,2025-10-07-harris-interactive-1289,Harris Interactive,2025-10-07,2025-10-07,1289,1,tondelier,3.0
 1,2025-10-07-harris-interactive-1289,Harris Interactive,2025-10-07,2025-10-07,1289,1,glucksmann,12.0
@@ -2939,7 +2967,7 @@ tour,sondage,institut,debut,fin,echantillon,hypothese,candidat,score
 1,2025-10-07-harris-interactive-1289,Harris Interactive,2025-10-07,2025-10-07,1289,1,bardella,35.0
 1,2025-10-07-harris-interactive-1289,Harris Interactive,2025-10-07,2025-10-07,1289,1,zemmour,6.0
 1,2025-10-07-harris-interactive-1289,Harris Interactive,2025-10-07,2025-10-07,1289,2,arthaud,1.0
-1,2025-10-07-harris-interactive-1289,Harris Interactive,2025-10-07,2025-10-07,1289,2,melenchon,14.0
+1,2025-10-07-harris-interactive-1289,Harris Interactive,2025-10-07,2025-10-07,1289,2,fichier-jean-luc-en-mai-2026-55261894422-cropped-jpg-melenchon,14.0
 1,2025-10-07-harris-interactive-1289,Harris Interactive,2025-10-07,2025-10-07,1289,2,roussel,3.0
 1,2025-10-07-harris-interactive-1289,Harris Interactive,2025-10-07,2025-10-07,1289,2,tondelier,3.0
 1,2025-10-07-harris-interactive-1289,Harris Interactive,2025-10-07,2025-10-07,1289,2,glucksmann,14.0
@@ -2949,7 +2977,7 @@ tour,sondage,institut,debut,fin,echantillon,hypothese,candidat,score
 1,2025-10-07-harris-interactive-1289,Harris Interactive,2025-10-07,2025-10-07,1289,2,bardella,35.0
 1,2025-10-07-harris-interactive-1289,Harris Interactive,2025-10-07,2025-10-07,1289,2,zemmour,6.0
 1,2025-10-07-harris-interactive-1289,Harris Interactive,2025-10-07,2025-10-07,1289,3,arthaud,1.0
-1,2025-10-07-harris-interactive-1289,Harris Interactive,2025-10-07,2025-10-07,1289,3,melenchon,14.0
+1,2025-10-07-harris-interactive-1289,Harris Interactive,2025-10-07,2025-10-07,1289,3,fichier-jean-luc-en-mai-2026-55261894422-cropped-jpg-melenchon,14.0
 1,2025-10-07-harris-interactive-1289,Harris Interactive,2025-10-07,2025-10-07,1289,3,roussel,3.0
 1,2025-10-07-harris-interactive-1289,Harris Interactive,2025-10-07,2025-10-07,1289,3,tondelier,3.0
 1,2025-10-07-harris-interactive-1289,Harris Interactive,2025-10-07,2025-10-07,1289,3,glucksmann,12.0
@@ -2959,7 +2987,7 @@ tour,sondage,institut,debut,fin,echantillon,hypothese,candidat,score
 1,2025-10-07-harris-interactive-1289,Harris Interactive,2025-10-07,2025-10-07,1289,3,le-pen,34.0
 1,2025-10-07-harris-interactive-1289,Harris Interactive,2025-10-07,2025-10-07,1289,3,zemmour,6.0
 1,2025-10-07-harris-interactive-1289,Harris Interactive,2025-10-07,2025-10-07,1289,4,arthaud,1.0
-1,2025-10-07-harris-interactive-1289,Harris Interactive,2025-10-07,2025-10-07,1289,4,melenchon,14.0
+1,2025-10-07-harris-interactive-1289,Harris Interactive,2025-10-07,2025-10-07,1289,4,fichier-jean-luc-en-mai-2026-55261894422-cropped-jpg-melenchon,14.0
 1,2025-10-07-harris-interactive-1289,Harris Interactive,2025-10-07,2025-10-07,1289,4,roussel,3.0
 1,2025-10-07-harris-interactive-1289,Harris Interactive,2025-10-07,2025-10-07,1289,4,tondelier,3.0
 1,2025-10-07-harris-interactive-1289,Harris Interactive,2025-10-07,2025-10-07,1289,4,glucksmann,14.0
@@ -2969,7 +2997,7 @@ tour,sondage,institut,debut,fin,echantillon,hypothese,candidat,score
 1,2025-10-07-harris-interactive-1289,Harris Interactive,2025-10-07,2025-10-07,1289,4,le-pen,34.0
 1,2025-10-07-harris-interactive-1289,Harris Interactive,2025-10-07,2025-10-07,1289,4,zemmour,6.0
 1,2025-10-01-cluster17-1531,Cluster17,2025-09-30,2025-10-01,1531,1,arthaud,1.5
-1,2025-10-01-cluster17-1531,Cluster17,2025-09-30,2025-10-01,1531,1,melenchon,14.0
+1,2025-10-01-cluster17-1531,Cluster17,2025-09-30,2025-10-01,1531,1,fichier-jean-luc-en-mai-2026-55261894422-cropped-jpg-melenchon,14.0
 1,2025-10-01-cluster17-1531,Cluster17,2025-09-30,2025-10-01,1531,1,roussel,4.0
 1,2025-10-01-cluster17-1531,Cluster17,2025-09-30,2025-10-01,1531,1,faure,8.0
 1,2025-10-01-cluster17-1531,Cluster17,2025-09-30,2025-10-01,1531,1,philippe,19.5
@@ -2978,7 +3006,7 @@ tour,sondage,institut,debut,fin,echantillon,hypothese,candidat,score
 1,2025-10-01-cluster17-1531,Cluster17,2025-09-30,2025-10-01,1531,1,bardella,30.0
 1,2025-10-01-cluster17-1531,Cluster17,2025-09-30,2025-10-01,1531,1,zemmour,5.5
 1,2025-10-01-cluster17-1531,Cluster17,2025-09-30,2025-10-01,1531,2,arthaud,1.0
-1,2025-10-01-cluster17-1531,Cluster17,2025-09-30,2025-10-01,1531,2,melenchon,15.0
+1,2025-10-01-cluster17-1531,Cluster17,2025-09-30,2025-10-01,1531,2,fichier-jean-luc-en-mai-2026-55261894422-cropped-jpg-melenchon,15.0
 1,2025-10-01-cluster17-1531,Cluster17,2025-09-30,2025-10-01,1531,2,roussel,4.0
 1,2025-10-01-cluster17-1531,Cluster17,2025-09-30,2025-10-01,1531,2,tondelier,7.5
 1,2025-10-01-cluster17-1531,Cluster17,2025-09-30,2025-10-01,1531,2,philippe,19.5
@@ -2987,7 +3015,7 @@ tour,sondage,institut,debut,fin,echantillon,hypothese,candidat,score
 1,2025-10-01-cluster17-1531,Cluster17,2025-09-30,2025-10-01,1531,2,bardella,31.0
 1,2025-10-01-cluster17-1531,Cluster17,2025-09-30,2025-10-01,1531,2,zemmour,5.5
 1,2025-10-01-cluster17-1531,Cluster17,2025-09-30,2025-10-01,1531,3,arthaud,1.5
-1,2025-10-01-cluster17-1531,Cluster17,2025-09-30,2025-10-01,1531,3,melenchon,15.0
+1,2025-10-01-cluster17-1531,Cluster17,2025-09-30,2025-10-01,1531,3,fichier-jean-luc-en-mai-2026-55261894422-cropped-jpg-melenchon,15.0
 1,2025-10-01-cluster17-1531,Cluster17,2025-09-30,2025-10-01,1531,3,roussel,3.0
 1,2025-10-01-cluster17-1531,Cluster17,2025-09-30,2025-10-01,1531,3,glucksmann,15.0
 1,2025-10-01-cluster17-1531,Cluster17,2025-09-30,2025-10-01,1531,3,attal,12.0
@@ -2996,7 +3024,7 @@ tour,sondage,institut,debut,fin,echantillon,hypothese,candidat,score
 1,2025-10-01-cluster17-1531,Cluster17,2025-09-30,2025-10-01,1531,3,le-pen,30.5
 1,2025-10-01-cluster17-1531,Cluster17,2025-09-30,2025-10-01,1531,3,zemmour,5.5
 1,2025-10-01-cluster17-1531,Cluster17,2025-09-30,2025-10-01,1531,4,arthaud,1.0
-1,2025-10-01-cluster17-1531,Cluster17,2025-09-30,2025-10-01,1531,4,melenchon,15.0
+1,2025-10-01-cluster17-1531,Cluster17,2025-09-30,2025-10-01,1531,4,fichier-jean-luc-en-mai-2026-55261894422-cropped-jpg-melenchon,15.0
 1,2025-10-01-cluster17-1531,Cluster17,2025-09-30,2025-10-01,1531,4,roussel,3.0
 1,2025-10-01-cluster17-1531,Cluster17,2025-09-30,2025-10-01,1531,4,glucksmann,15.0
 1,2025-10-01-cluster17-1531,Cluster17,2025-09-30,2025-10-01,1531,4,philippe,15.0
@@ -3005,7 +3033,7 @@ tour,sondage,institut,debut,fin,echantillon,hypothese,candidat,score
 1,2025-10-01-cluster17-1531,Cluster17,2025-09-30,2025-10-01,1531,4,bardella,30.0
 1,2025-10-01-cluster17-1531,Cluster17,2025-09-30,2025-10-01,1531,4,zemmour,5.5
 1,2025-09-25-ifop-1127,Ifop,2025-09-24,2025-09-25,1127,1,arthaud,2.0
-1,2025-09-25-ifop-1127,Ifop,2025-09-24,2025-09-25,1127,1,melenchon,13.0
+1,2025-09-25-ifop-1127,Ifop,2025-09-24,2025-09-25,1127,1,fichier-jean-luc-en-mai-2026-55261894422-cropped-jpg-melenchon,13.0
 1,2025-09-25-ifop-1127,Ifop,2025-09-24,2025-09-25,1127,1,roussel,4.0
 1,2025-09-25-ifop-1127,Ifop,2025-09-24,2025-09-25,1127,1,glucksmann,16.0
 1,2025-09-25-ifop-1127,Ifop,2025-09-24,2025-09-25,1127,1,bayrou,3.0
@@ -3015,7 +3043,7 @@ tour,sondage,institut,debut,fin,echantillon,hypothese,candidat,score
 1,2025-09-25-ifop-1127,Ifop,2025-09-24,2025-09-25,1127,1,bardella,35.0
 1,2025-09-25-ifop-1127,Ifop,2025-09-24,2025-09-25,1127,1,zemmour,5.0
 1,2025-09-25-ifop-1127,Ifop,2025-09-24,2025-09-25,1127,2,arthaud,1.0
-1,2025-09-25-ifop-1127,Ifop,2025-09-24,2025-09-25,1127,2,melenchon,13.0
+1,2025-09-25-ifop-1127,Ifop,2025-09-24,2025-09-25,1127,2,fichier-jean-luc-en-mai-2026-55261894422-cropped-jpg-melenchon,13.0
 1,2025-09-25-ifop-1127,Ifop,2025-09-24,2025-09-25,1127,2,roussel,4.0
 1,2025-09-25-ifop-1127,Ifop,2025-09-24,2025-09-25,1127,2,glucksmann,16.0
 1,2025-09-25-ifop-1127,Ifop,2025-09-24,2025-09-25,1127,2,darmanin,7.0
@@ -3025,7 +3053,7 @@ tour,sondage,institut,debut,fin,echantillon,hypothese,candidat,score
 1,2025-09-25-ifop-1127,Ifop,2025-09-24,2025-09-25,1127,2,bardella,35.0
 1,2025-09-25-ifop-1127,Ifop,2025-09-24,2025-09-25,1127,2,zemmour,4.0
 1,2025-09-25-ifop-1127,Ifop,2025-09-24,2025-09-25,1127,3,arthaud,1.5
-1,2025-09-25-ifop-1127,Ifop,2025-09-24,2025-09-25,1127,3,melenchon,13.0
+1,2025-09-25-ifop-1127,Ifop,2025-09-24,2025-09-25,1127,3,fichier-jean-luc-en-mai-2026-55261894422-cropped-jpg-melenchon,13.0
 1,2025-09-25-ifop-1127,Ifop,2025-09-24,2025-09-25,1127,3,roussel,4.0
 1,2025-09-25-ifop-1127,Ifop,2025-09-24,2025-09-25,1127,3,glucksmann,14.0
 1,2025-09-25-ifop-1127,Ifop,2025-09-24,2025-09-25,1127,3,attal,10.0
@@ -3035,7 +3063,7 @@ tour,sondage,institut,debut,fin,echantillon,hypothese,candidat,score
 1,2025-09-25-ifop-1127,Ifop,2025-09-24,2025-09-25,1127,3,bardella,34.0
 1,2025-09-25-ifop-1127,Ifop,2025-09-24,2025-09-25,1127,3,zemmour,5.0
 1,2025-09-25-ifop-1127,Ifop,2025-09-24,2025-09-25,1127,4,arthaud,1.0
-1,2025-09-25-ifop-1127,Ifop,2025-09-24,2025-09-25,1127,4,melenchon,13.0
+1,2025-09-25-ifop-1127,Ifop,2025-09-24,2025-09-25,1127,4,fichier-jean-luc-en-mai-2026-55261894422-cropped-jpg-melenchon,13.0
 1,2025-09-25-ifop-1127,Ifop,2025-09-24,2025-09-25,1127,4,roussel,5.0
 1,2025-09-25-ifop-1127,Ifop,2025-09-24,2025-09-25,1127,4,faure,7.0
 1,2025-09-25-ifop-1127,Ifop,2025-09-24,2025-09-25,1127,4,philippe,19.0
@@ -3045,7 +3073,7 @@ tour,sondage,institut,debut,fin,echantillon,hypothese,candidat,score
 1,2025-09-25-ifop-1127,Ifop,2025-09-24,2025-09-25,1127,4,bardella,34.0
 1,2025-09-25-ifop-1127,Ifop,2025-09-24,2025-09-25,1127,4,zemmour,4.5
 1,2025-09-25-ifop-1127,Ifop,2025-09-24,2025-09-25,1127,5,arthaud,1.0
-1,2025-09-25-ifop-1127,Ifop,2025-09-24,2025-09-25,1127,5,melenchon,12.0
+1,2025-09-25-ifop-1127,Ifop,2025-09-24,2025-09-25,1127,5,fichier-jean-luc-en-mai-2026-55261894422-cropped-jpg-melenchon,12.0
 1,2025-09-25-ifop-1127,Ifop,2025-09-24,2025-09-25,1127,5,roussel,3.5
 1,2025-09-25-ifop-1127,Ifop,2025-09-24,2025-09-25,1127,5,glucksmann,15.0
 1,2025-09-25-ifop-1127,Ifop,2025-09-24,2025-09-25,1127,5,philippe,16.0
@@ -3055,7 +3083,7 @@ tour,sondage,institut,debut,fin,echantillon,hypothese,candidat,score
 1,2025-09-25-ifop-1127,Ifop,2025-09-24,2025-09-25,1127,5,bardella,33.0
 1,2025-09-25-ifop-1127,Ifop,2025-09-24,2025-09-25,1127,5,zemmour,4.5
 1,2025-09-25-ifop-1127,Ifop,2025-09-24,2025-09-25,1127,6,arthaud,1.0
-1,2025-09-25-ifop-1127,Ifop,2025-09-24,2025-09-25,1127,6,melenchon,12.0
+1,2025-09-25-ifop-1127,Ifop,2025-09-24,2025-09-25,1127,6,fichier-jean-luc-en-mai-2026-55261894422-cropped-jpg-melenchon,12.0
 1,2025-09-25-ifop-1127,Ifop,2025-09-24,2025-09-25,1127,6,roussel,3.0
 1,2025-09-25-ifop-1127,Ifop,2025-09-24,2025-09-25,1127,6,glucksmann,15.0
 1,2025-09-25-ifop-1127,Ifop,2025-09-24,2025-09-25,1127,6,philippe,16.0
@@ -3065,7 +3093,7 @@ tour,sondage,institut,debut,fin,echantillon,hypothese,candidat,score
 1,2025-09-25-ifop-1127,Ifop,2025-09-24,2025-09-25,1127,6,le-pen,33.0
 1,2025-09-25-ifop-1127,Ifop,2025-09-24,2025-09-25,1127,6,zemmour,4.0
 1,2025-05-20-ifop-1114,Ifop,2025-05-19,2025-05-20,1114,1,arthaud,1.0
-1,2025-05-20-ifop-1114,Ifop,2025-05-19,2025-05-20,1114,1,melenchon,13.0
+1,2025-05-20-ifop-1114,Ifop,2025-05-19,2025-05-20,1114,1,fichier-jean-luc-en-mai-2026-55261894422-cropped-jpg-melenchon,13.0
 1,2025-05-20-ifop-1114,Ifop,2025-05-19,2025-05-20,1114,1,roussel,3.5
 1,2025-05-20-ifop-1114,Ifop,2025-05-19,2025-05-20,1114,1,tondelier,4.5
 1,2025-05-20-ifop-1114,Ifop,2025-05-19,2025-05-20,1114,1,faure,4.5
@@ -3075,7 +3103,7 @@ tour,sondage,institut,debut,fin,echantillon,hypothese,candidat,score
 1,2025-05-20-ifop-1114,Ifop,2025-05-19,2025-05-20,1114,1,bardella,31.0
 1,2025-05-20-ifop-1114,Ifop,2025-05-19,2025-05-20,1114,1,zemmour,3.5
 1,2025-05-20-ifop-1114,Ifop,2025-05-19,2025-05-20,1114,2,arthaud,1.0
-1,2025-05-20-ifop-1114,Ifop,2025-05-19,2025-05-20,1114,2,melenchon,13.5
+1,2025-05-20-ifop-1114,Ifop,2025-05-19,2025-05-20,1114,2,fichier-jean-luc-en-mai-2026-55261894422-cropped-jpg-melenchon,13.5
 1,2025-05-20-ifop-1114,Ifop,2025-05-19,2025-05-20,1114,2,roussel,3.0
 1,2025-05-20-ifop-1114,Ifop,2025-05-19,2025-05-20,1114,2,tondelier,5.0
 1,2025-05-20-ifop-1114,Ifop,2025-05-19,2025-05-20,1114,2,faure,4.5
@@ -3085,7 +3113,7 @@ tour,sondage,institut,debut,fin,echantillon,hypothese,candidat,score
 1,2025-05-20-ifop-1114,Ifop,2025-05-19,2025-05-20,1114,2,le-pen,31.0
 1,2025-05-20-ifop-1114,Ifop,2025-05-19,2025-05-20,1114,2,zemmour,3.0
 1,2025-05-19-harris-interactive-1217,Harris Interactive,2025-05-19,2025-05-19,1217,1,arthaud,1.0
-1,2025-05-19-harris-interactive-1217,Harris Interactive,2025-05-19,2025-05-19,1217,1,melenchon,15.0
+1,2025-05-19-harris-interactive-1217,Harris Interactive,2025-05-19,2025-05-19,1217,1,fichier-jean-luc-en-mai-2026-55261894422-cropped-jpg-melenchon,15.0
 1,2025-05-19-harris-interactive-1217,Harris Interactive,2025-05-19,2025-05-19,1217,1,roussel,3.0
 1,2025-05-19-harris-interactive-1217,Harris Interactive,2025-05-19,2025-05-19,1217,1,tondelier,3.0
 1,2025-05-19-harris-interactive-1217,Harris Interactive,2025-05-19,2025-05-19,1217,1,glucksmann,11.0
@@ -3094,7 +3122,7 @@ tour,sondage,institut,debut,fin,echantillon,hypothese,candidat,score
 1,2025-05-19-harris-interactive-1217,Harris Interactive,2025-05-19,2025-05-19,1217,1,le-pen,31.0
 1,2025-05-19-harris-interactive-1217,Harris Interactive,2025-05-19,2025-05-19,1217,1,zemmour,5.0
 1,2025-05-19-harris-interactive-1217,Harris Interactive,2025-05-19,2025-05-19,1217,2,arthaud,1.0
-1,2025-05-19-harris-interactive-1217,Harris Interactive,2025-05-19,2025-05-19,1217,2,melenchon,14.0
+1,2025-05-19-harris-interactive-1217,Harris Interactive,2025-05-19,2025-05-19,1217,2,fichier-jean-luc-en-mai-2026-55261894422-cropped-jpg-melenchon,14.0
 1,2025-05-19-harris-interactive-1217,Harris Interactive,2025-05-19,2025-05-19,1217,2,roussel,3.0
 1,2025-05-19-harris-interactive-1217,Harris Interactive,2025-05-19,2025-05-19,1217,2,tondelier,3.0
 1,2025-05-19-harris-interactive-1217,Harris Interactive,2025-05-19,2025-05-19,1217,2,glucksmann,11.0
@@ -3103,7 +3131,7 @@ tour,sondage,institut,debut,fin,echantillon,hypothese,candidat,score
 1,2025-05-19-harris-interactive-1217,Harris Interactive,2025-05-19,2025-05-19,1217,2,bardella,31.0
 1,2025-05-19-harris-interactive-1217,Harris Interactive,2025-05-19,2025-05-19,1217,2,zemmour,5.0
 1,2025-05-19-harris-interactive-1217,Harris Interactive,2025-05-19,2025-05-19,1217,3,arthaud,1.0
-1,2025-05-19-harris-interactive-1217,Harris Interactive,2025-05-19,2025-05-19,1217,3,melenchon,14.0
+1,2025-05-19-harris-interactive-1217,Harris Interactive,2025-05-19,2025-05-19,1217,3,fichier-jean-luc-en-mai-2026-55261894422-cropped-jpg-melenchon,14.0
 1,2025-05-19-harris-interactive-1217,Harris Interactive,2025-05-19,2025-05-19,1217,3,roussel,3.0
 1,2025-05-19-harris-interactive-1217,Harris Interactive,2025-05-19,2025-05-19,1217,3,tondelier,3.0
 1,2025-05-19-harris-interactive-1217,Harris Interactive,2025-05-19,2025-05-19,1217,3,glucksmann,10.0
@@ -3112,7 +3140,7 @@ tour,sondage,institut,debut,fin,echantillon,hypothese,candidat,score
 1,2025-05-19-harris-interactive-1217,Harris Interactive,2025-05-19,2025-05-19,1217,3,le-pen,31.0
 1,2025-05-19-harris-interactive-1217,Harris Interactive,2025-05-19,2025-05-19,1217,3,zemmour,5.0
 1,2025-05-19-harris-interactive-1217,Harris Interactive,2025-05-19,2025-05-19,1217,4,arthaud,1.0
-1,2025-05-19-harris-interactive-1217,Harris Interactive,2025-05-19,2025-05-19,1217,4,melenchon,14.0
+1,2025-05-19-harris-interactive-1217,Harris Interactive,2025-05-19,2025-05-19,1217,4,fichier-jean-luc-en-mai-2026-55261894422-cropped-jpg-melenchon,14.0
 1,2025-05-19-harris-interactive-1217,Harris Interactive,2025-05-19,2025-05-19,1217,4,roussel,3.0
 1,2025-05-19-harris-interactive-1217,Harris Interactive,2025-05-19,2025-05-19,1217,4,tondelier,3.0
 1,2025-05-19-harris-interactive-1217,Harris Interactive,2025-05-19,2025-05-19,1217,4,glucksmann,10.0
@@ -3121,7 +3149,7 @@ tour,sondage,institut,debut,fin,echantillon,hypothese,candidat,score
 1,2025-05-19-harris-interactive-1217,Harris Interactive,2025-05-19,2025-05-19,1217,4,bardella,30.0
 1,2025-05-19-harris-interactive-1217,Harris Interactive,2025-05-19,2025-05-19,1217,4,zemmour,5.0
 1,2025-04-30-ifop-1838,Ifop,2025-04-29,2025-04-30,1838,1,arthaud,0.5
-1,2025-04-30-ifop-1838,Ifop,2025-04-29,2025-04-30,1838,1,melenchon,10.0
+1,2025-04-30-ifop-1838,Ifop,2025-04-29,2025-04-30,1838,1,fichier-jean-luc-en-mai-2026-55261894422-cropped-jpg-melenchon,10.0
 1,2025-04-30-ifop-1838,Ifop,2025-04-29,2025-04-30,1838,1,roussel,2.0
 1,2025-04-30-ifop-1838,Ifop,2025-04-29,2025-04-30,1838,1,tondelier,4.0
 1,2025-04-30-ifop-1838,Ifop,2025-04-29,2025-04-30,1838,1,glucksmann,10.0
@@ -3131,7 +3159,7 @@ tour,sondage,institut,debut,fin,echantillon,hypothese,candidat,score
 1,2025-04-30-ifop-1838,Ifop,2025-04-29,2025-04-30,1838,1,le-pen,32.0
 1,2025-04-30-ifop-1838,Ifop,2025-04-29,2025-04-30,1838,1,zemmour,4.0
 1,2025-04-30-ifop-1838,Ifop,2025-04-29,2025-04-30,1838,2,arthaud,1.0
-1,2025-04-30-ifop-1838,Ifop,2025-04-29,2025-04-30,1838,2,melenchon,10.0
+1,2025-04-30-ifop-1838,Ifop,2025-04-29,2025-04-30,1838,2,fichier-jean-luc-en-mai-2026-55261894422-cropped-jpg-melenchon,10.0
 1,2025-04-30-ifop-1838,Ifop,2025-04-29,2025-04-30,1838,2,roussel,2.0
 1,2025-04-30-ifop-1838,Ifop,2025-04-29,2025-04-30,1838,2,tondelier,4.0
 1,2025-04-30-ifop-1838,Ifop,2025-04-29,2025-04-30,1838,2,glucksmann,10.0
@@ -3142,7 +3170,7 @@ tour,sondage,institut,debut,fin,echantillon,hypothese,candidat,score
 1,2025-04-30-ifop-1838,Ifop,2025-04-29,2025-04-30,1838,2,zemmour,5.0
 1,2025-04-24-odoxa-1005,Odoxa,2025-04-23,2025-04-24,1005,1,arthaud,1.0
 1,2025-04-24-odoxa-1005,Odoxa,2025-04-23,2025-04-24,1005,1,poutou,2.0
-1,2025-04-24-odoxa-1005,Odoxa,2025-04-23,2025-04-24,1005,1,melenchon,12.0
+1,2025-04-24-odoxa-1005,Odoxa,2025-04-23,2025-04-24,1005,1,fichier-jean-luc-en-mai-2026-55261894422-cropped-jpg-melenchon,12.0
 1,2025-04-24-odoxa-1005,Odoxa,2025-04-23,2025-04-24,1005,1,roussel,3.0
 1,2025-04-24-odoxa-1005,Odoxa,2025-04-23,2025-04-24,1005,1,tondelier,4.0
 1,2025-04-24-odoxa-1005,Odoxa,2025-04-23,2025-04-24,1005,1,glucksmann,12.0
@@ -3153,7 +3181,7 @@ tour,sondage,institut,debut,fin,echantillon,hypothese,candidat,score
 1,2025-04-24-odoxa-1005,Odoxa,2025-04-23,2025-04-24,1005,1,zemmour,3.0
 1,2025-04-24-odoxa-1005,Odoxa,2025-04-23,2025-04-24,1005,2,arthaud,1.0
 1,2025-04-24-odoxa-1005,Odoxa,2025-04-23,2025-04-24,1005,2,poutou,2.0
-1,2025-04-24-odoxa-1005,Odoxa,2025-04-23,2025-04-24,1005,2,melenchon,12.0
+1,2025-04-24-odoxa-1005,Odoxa,2025-04-23,2025-04-24,1005,2,fichier-jean-luc-en-mai-2026-55261894422-cropped-jpg-melenchon,12.0
 1,2025-04-24-odoxa-1005,Odoxa,2025-04-23,2025-04-24,1005,2,roussel,3.0
 1,2025-04-24-odoxa-1005,Odoxa,2025-04-23,2025-04-24,1005,2,tondelier,3.0
 1,2025-04-24-odoxa-1005,Odoxa,2025-04-23,2025-04-24,1005,2,glucksmann,11.5
@@ -3163,7 +3191,7 @@ tour,sondage,institut,debut,fin,echantillon,hypothese,candidat,score
 1,2025-04-24-odoxa-1005,Odoxa,2025-04-23,2025-04-24,1005,2,le-pen,32.0
 1,2025-04-24-odoxa-1005,Odoxa,2025-04-23,2025-04-24,1005,2,zemmour,3.0
 1,2025-04-18-ifop-9128,Ifop,2025-04-11,2025-04-18,9128,1,arthaud,1.0
-1,2025-04-18-ifop-9128,Ifop,2025-04-11,2025-04-18,9128,1,melenchon,10.0
+1,2025-04-18-ifop-9128,Ifop,2025-04-11,2025-04-18,9128,1,fichier-jean-luc-en-mai-2026-55261894422-cropped-jpg-melenchon,10.0
 1,2025-04-18-ifop-9128,Ifop,2025-04-11,2025-04-18,9128,1,roussel,2.5
 1,2025-04-18-ifop-9128,Ifop,2025-04-11,2025-04-18,9128,1,tondelier,2.0
 1,2025-04-18-ifop-9128,Ifop,2025-04-11,2025-04-18,9128,1,glucksmann,9.0
@@ -3175,7 +3203,7 @@ tour,sondage,institut,debut,fin,echantillon,hypothese,candidat,score
 1,2025-04-18-ifop-9128,Ifop,2025-04-11,2025-04-18,9128,1,bardella,32.0
 1,2025-04-18-ifop-9128,Ifop,2025-04-11,2025-04-18,9128,1,zemmour,4.0
 1,2025-04-18-ifop-9128,Ifop,2025-04-11,2025-04-18,9128,2,arthaud,1.0
-1,2025-04-18-ifop-9128,Ifop,2025-04-11,2025-04-18,9128,2,melenchon,10.0
+1,2025-04-18-ifop-9128,Ifop,2025-04-11,2025-04-18,9128,2,fichier-jean-luc-en-mai-2026-55261894422-cropped-jpg-melenchon,10.0
 1,2025-04-18-ifop-9128,Ifop,2025-04-11,2025-04-18,9128,2,roussel,2.5
 1,2025-04-18-ifop-9128,Ifop,2025-04-11,2025-04-18,9128,2,tondelier,2.5
 1,2025-04-18-ifop-9128,Ifop,2025-04-11,2025-04-18,9128,2,glucksmann,10.0
@@ -3185,7 +3213,7 @@ tour,sondage,institut,debut,fin,echantillon,hypothese,candidat,score
 1,2025-04-18-ifop-9128,Ifop,2025-04-11,2025-04-18,9128,2,bardella,33.0
 1,2025-04-18-ifop-9128,Ifop,2025-04-11,2025-04-18,9128,2,zemmour,4.0
 1,2025-04-18-ifop-9128,Ifop,2025-04-11,2025-04-18,9128,3,arthaud,1.0
-1,2025-04-18-ifop-9128,Ifop,2025-04-11,2025-04-18,9128,3,melenchon,10.0
+1,2025-04-18-ifop-9128,Ifop,2025-04-11,2025-04-18,9128,3,fichier-jean-luc-en-mai-2026-55261894422-cropped-jpg-melenchon,10.0
 1,2025-04-18-ifop-9128,Ifop,2025-04-11,2025-04-18,9128,3,roussel,2.5
 1,2025-04-18-ifop-9128,Ifop,2025-04-11,2025-04-18,9128,3,tondelier,3.0
 1,2025-04-18-ifop-9128,Ifop,2025-04-11,2025-04-18,9128,3,glucksmann,10.0
@@ -3195,7 +3223,7 @@ tour,sondage,institut,debut,fin,echantillon,hypothese,candidat,score
 1,2025-04-18-ifop-9128,Ifop,2025-04-11,2025-04-18,9128,3,bardella,35.0
 1,2025-04-18-ifop-9128,Ifop,2025-04-11,2025-04-18,9128,3,zemmour,4.0
 1,2025-04-18-ifop-9128,Ifop,2025-04-11,2025-04-18,9128,4,arthaud,1.0
-1,2025-04-18-ifop-9128,Ifop,2025-04-11,2025-04-18,9128,4,melenchon,10.0
+1,2025-04-18-ifop-9128,Ifop,2025-04-11,2025-04-18,9128,4,fichier-jean-luc-en-mai-2026-55261894422-cropped-jpg-melenchon,10.0
 1,2025-04-18-ifop-9128,Ifop,2025-04-11,2025-04-18,9128,4,roussel,2.5
 1,2025-04-18-ifop-9128,Ifop,2025-04-11,2025-04-18,9128,4,tondelier,3.0
 1,2025-04-18-ifop-9128,Ifop,2025-04-11,2025-04-18,9128,4,glucksmann,11.5
@@ -3205,7 +3233,7 @@ tour,sondage,institut,debut,fin,echantillon,hypothese,candidat,score
 1,2025-04-18-ifop-9128,Ifop,2025-04-11,2025-04-18,9128,4,bardella,33.0
 1,2025-04-18-ifop-9128,Ifop,2025-04-11,2025-04-18,9128,4,zemmour,4.0
 1,2025-04-18-ifop-9128,Ifop,2025-04-11,2025-04-18,9128,5,arthaud,1.5
-1,2025-04-18-ifop-9128,Ifop,2025-04-11,2025-04-18,9128,5,melenchon,13.0
+1,2025-04-18-ifop-9128,Ifop,2025-04-11,2025-04-18,9128,5,fichier-jean-luc-en-mai-2026-55261894422-cropped-jpg-melenchon,13.0
 1,2025-04-18-ifop-9128,Ifop,2025-04-11,2025-04-18,9128,5,glucksmann,15.0
 1,2025-04-18-ifop-9128,Ifop,2025-04-11,2025-04-18,9128,5,philippe,22.0
 1,2025-04-18-ifop-9128,Ifop,2025-04-11,2025-04-18,9128,5,retailleau,9.0
@@ -3213,7 +3241,7 @@ tour,sondage,institut,debut,fin,echantillon,hypothese,candidat,score
 1,2025-04-18-ifop-9128,Ifop,2025-04-11,2025-04-18,9128,5,bardella,33.0
 1,2025-04-18-ifop-9128,Ifop,2025-04-11,2025-04-18,9128,5,zemmour,4.0
 1,2025-04-18-ifop-9128,Ifop,2025-04-11,2025-04-18,9128,6,arthaud,2.0
-1,2025-04-18-ifop-9128,Ifop,2025-04-11,2025-04-18,9128,6,melenchon,12.0
+1,2025-04-18-ifop-9128,Ifop,2025-04-11,2025-04-18,9128,6,fichier-jean-luc-en-mai-2026-55261894422-cropped-jpg-melenchon,12.0
 1,2025-04-18-ifop-9128,Ifop,2025-04-11,2025-04-18,9128,6,philippe,26.0
 1,2025-04-18-ifop-9128,Ifop,2025-04-11,2025-04-18,9128,6,retailleau,10.0
 1,2025-04-18-ifop-9128,Ifop,2025-04-11,2025-04-18,9128,6,dupont-aignan,3.0
@@ -3221,7 +3249,7 @@ tour,sondage,institut,debut,fin,echantillon,hypothese,candidat,score
 1,2025-04-18-ifop-9128,Ifop,2025-04-11,2025-04-18,9128,6,zemmour,4.0
 1,2025-04-04-elabe-1413,Elabe,2025-04-02,2025-04-04,1413,1,arthaud,1.5
 1,2025-04-04-elabe-1413,Elabe,2025-04-02,2025-04-04,1413,1,poutou,2.0
-1,2025-04-04-elabe-1413,Elabe,2025-04-02,2025-04-04,1413,1,melenchon,10.5
+1,2025-04-04-elabe-1413,Elabe,2025-04-02,2025-04-04,1413,1,fichier-jean-luc-en-mai-2026-55261894422-cropped-jpg-melenchon,10.5
 1,2025-04-04-elabe-1413,Elabe,2025-04-02,2025-04-04,1413,1,roussel,5.5
 1,2025-04-04-elabe-1413,Elabe,2025-04-02,2025-04-04,1413,1,tondelier,4.5
 1,2025-04-04-elabe-1413,Elabe,2025-04-02,2025-04-04,1413,1,faure,4.0
@@ -3233,7 +3261,7 @@ tour,sondage,institut,debut,fin,echantillon,hypothese,candidat,score
 1,2025-04-04-elabe-1413,Elabe,2025-04-02,2025-04-04,1413,1,zemmour,5.0
 1,2025-04-04-elabe-1413,Elabe,2025-04-02,2025-04-04,1413,2,arthaud,1.0
 1,2025-04-04-elabe-1413,Elabe,2025-04-02,2025-04-04,1413,2,poutou,1.5
-1,2025-04-04-elabe-1413,Elabe,2025-04-02,2025-04-04,1413,2,melenchon,9.5
+1,2025-04-04-elabe-1413,Elabe,2025-04-02,2025-04-04,1413,2,fichier-jean-luc-en-mai-2026-55261894422-cropped-jpg-melenchon,9.5
 1,2025-04-04-elabe-1413,Elabe,2025-04-02,2025-04-04,1413,2,roussel,4.5
 1,2025-04-04-elabe-1413,Elabe,2025-04-02,2025-04-04,1413,2,tondelier,3.5
 1,2025-04-04-elabe-1413,Elabe,2025-04-02,2025-04-04,1413,2,glucksmann,10.5
@@ -3245,7 +3273,7 @@ tour,sondage,institut,debut,fin,echantillon,hypothese,candidat,score
 1,2025-04-04-elabe-1413,Elabe,2025-04-02,2025-04-04,1413,2,zemmour,4.0
 1,2025-04-04-elabe-1413,Elabe,2025-04-02,2025-04-04,1413,3,arthaud,1.0
 1,2025-04-04-elabe-1413,Elabe,2025-04-02,2025-04-04,1413,3,poutou,1.5
-1,2025-04-04-elabe-1413,Elabe,2025-04-02,2025-04-04,1413,3,melenchon,10.0
+1,2025-04-04-elabe-1413,Elabe,2025-04-02,2025-04-04,1413,3,fichier-jean-luc-en-mai-2026-55261894422-cropped-jpg-melenchon,10.0
 1,2025-04-04-elabe-1413,Elabe,2025-04-02,2025-04-04,1413,3,roussel,5.5
 1,2025-04-04-elabe-1413,Elabe,2025-04-02,2025-04-04,1413,3,tondelier,6.0
 1,2025-04-04-elabe-1413,Elabe,2025-04-02,2025-04-04,1413,3,hollande,6.0
@@ -3256,7 +3284,7 @@ tour,sondage,institut,debut,fin,echantillon,hypothese,candidat,score
 1,2025-04-04-elabe-1413,Elabe,2025-04-02,2025-04-04,1413,3,zemmour,4.0
 1,2025-04-04-elabe-1413,Elabe,2025-04-02,2025-04-04,1413,4,arthaud,1.0
 1,2025-04-04-elabe-1413,Elabe,2025-04-02,2025-04-04,1413,4,poutou,2.0
-1,2025-04-04-elabe-1413,Elabe,2025-04-02,2025-04-04,1413,4,melenchon,11.0
+1,2025-04-04-elabe-1413,Elabe,2025-04-02,2025-04-04,1413,4,fichier-jean-luc-en-mai-2026-55261894422-cropped-jpg-melenchon,11.0
 1,2025-04-04-elabe-1413,Elabe,2025-04-02,2025-04-04,1413,4,roussel,5.5
 1,2025-04-04-elabe-1413,Elabe,2025-04-02,2025-04-04,1413,4,tondelier,6.0
 1,2025-04-04-elabe-1413,Elabe,2025-04-02,2025-04-04,1413,4,faure,4.0
@@ -3267,7 +3295,7 @@ tour,sondage,institut,debut,fin,echantillon,hypothese,candidat,score
 1,2025-04-04-elabe-1413,Elabe,2025-04-02,2025-04-04,1413,4,zemmour,3.5
 1,2025-04-04-elabe-1413,Elabe,2025-04-02,2025-04-04,1413,5,arthaud,0.5
 1,2025-04-04-elabe-1413,Elabe,2025-04-02,2025-04-04,1413,5,poutou,2.0
-1,2025-04-04-elabe-1413,Elabe,2025-04-02,2025-04-04,1413,5,melenchon,9.5
+1,2025-04-04-elabe-1413,Elabe,2025-04-02,2025-04-04,1413,5,fichier-jean-luc-en-mai-2026-55261894422-cropped-jpg-melenchon,9.5
 1,2025-04-04-elabe-1413,Elabe,2025-04-02,2025-04-04,1413,5,roussel,5.0
 1,2025-04-04-elabe-1413,Elabe,2025-04-02,2025-04-04,1413,5,tondelier,4.0
 1,2025-04-04-elabe-1413,Elabe,2025-04-02,2025-04-04,1413,5,glucksmann,10.5
@@ -3278,7 +3306,7 @@ tour,sondage,institut,debut,fin,echantillon,hypothese,candidat,score
 1,2025-04-04-elabe-1413,Elabe,2025-04-02,2025-04-04,1413,5,zemmour,3.5
 1,2025-04-04-elabe-1413,Elabe,2025-04-02,2025-04-04,1413,6,arthaud,1.0
 1,2025-04-04-elabe-1413,Elabe,2025-04-02,2025-04-04,1413,6,poutou,2.0
-1,2025-04-04-elabe-1413,Elabe,2025-04-02,2025-04-04,1413,6,melenchon,10.0
+1,2025-04-04-elabe-1413,Elabe,2025-04-02,2025-04-04,1413,6,fichier-jean-luc-en-mai-2026-55261894422-cropped-jpg-melenchon,10.0
 1,2025-04-04-elabe-1413,Elabe,2025-04-02,2025-04-04,1413,6,roussel,6.0
 1,2025-04-04-elabe-1413,Elabe,2025-04-02,2025-04-04,1413,6,tondelier,5.5
 1,2025-04-04-elabe-1413,Elabe,2025-04-02,2025-04-04,1413,6,hollande,5.5
@@ -3289,7 +3317,7 @@ tour,sondage,institut,debut,fin,echantillon,hypothese,candidat,score
 1,2025-04-04-elabe-1413,Elabe,2025-04-02,2025-04-04,1413,6,zemmour,3.5
 1,2025-03-31-harris-interactive-1162,Harris Interactive,2025-03-31,2025-03-31,1162,1,arthaud,1.0
 1,2025-03-31-harris-interactive-1162,Harris Interactive,2025-03-31,2025-03-31,1162,1,poutou,1.0
-1,2025-03-31-harris-interactive-1162,Harris Interactive,2025-03-31,2025-03-31,1162,1,melenchon,13.0
+1,2025-03-31-harris-interactive-1162,Harris Interactive,2025-03-31,2025-03-31,1162,1,fichier-jean-luc-en-mai-2026-55261894422-cropped-jpg-melenchon,13.0
 1,2025-03-31-harris-interactive-1162,Harris Interactive,2025-03-31,2025-03-31,1162,1,roussel,4.0
 1,2025-03-31-harris-interactive-1162,Harris Interactive,2025-03-31,2025-03-31,1162,1,tondelier,4.0
 1,2025-03-31-harris-interactive-1162,Harris Interactive,2025-03-31,2025-03-31,1162,1,faure,5.0
@@ -3300,7 +3328,7 @@ tour,sondage,institut,debut,fin,echantillon,hypothese,candidat,score
 1,2025-03-31-harris-interactive-1162,Harris Interactive,2025-03-31,2025-03-31,1162,1,zemmour,5.0
 1,2025-03-31-harris-interactive-1162,Harris Interactive,2025-03-31,2025-03-31,1162,2,arthaud,1.0
 1,2025-03-31-harris-interactive-1162,Harris Interactive,2025-03-31,2025-03-31,1162,2,poutou,1.0
-1,2025-03-31-harris-interactive-1162,Harris Interactive,2025-03-31,2025-03-31,1162,2,melenchon,13.0
+1,2025-03-31-harris-interactive-1162,Harris Interactive,2025-03-31,2025-03-31,1162,2,fichier-jean-luc-en-mai-2026-55261894422-cropped-jpg-melenchon,13.0
 1,2025-03-31-harris-interactive-1162,Harris Interactive,2025-03-31,2025-03-31,1162,2,roussel,4.0
 1,2025-03-31-harris-interactive-1162,Harris Interactive,2025-03-31,2025-03-31,1162,2,tondelier,4.0
 1,2025-03-31-harris-interactive-1162,Harris Interactive,2025-03-31,2025-03-31,1162,2,faure,5.0
@@ -3311,7 +3339,7 @@ tour,sondage,institut,debut,fin,echantillon,hypothese,candidat,score
 1,2025-03-31-harris-interactive-1162,Harris Interactive,2025-03-31,2025-03-31,1162,2,zemmour,5.0
 1,2025-03-26-ifop-1119,Ifop,2025-03-21,2025-03-26,1119,1,arthaud,1.0
 1,2025-03-26-ifop-1119,Ifop,2025-03-21,2025-03-26,1119,1,poutou,1.0
-1,2025-03-26-ifop-1119,Ifop,2025-03-21,2025-03-26,1119,1,melenchon,13.0
+1,2025-03-26-ifop-1119,Ifop,2025-03-21,2025-03-26,1119,1,fichier-jean-luc-en-mai-2026-55261894422-cropped-jpg-melenchon,13.0
 1,2025-03-26-ifop-1119,Ifop,2025-03-21,2025-03-26,1119,1,roussel,3.0
 1,2025-03-26-ifop-1119,Ifop,2025-03-21,2025-03-26,1119,1,tondelier,3.0
 1,2025-03-26-ifop-1119,Ifop,2025-03-21,2025-03-26,1119,1,faure,5.0
@@ -3322,7 +3350,7 @@ tour,sondage,institut,debut,fin,echantillon,hypothese,candidat,score
 1,2025-03-26-ifop-1119,Ifop,2025-03-21,2025-03-26,1119,1,zemmour,5.0
 1,2025-03-26-ifop-1119,Ifop,2025-03-21,2025-03-26,1119,2,arthaud,1.0
 1,2025-03-26-ifop-1119,Ifop,2025-03-21,2025-03-26,1119,2,poutou,1.0
-1,2025-03-26-ifop-1119,Ifop,2025-03-21,2025-03-26,1119,2,melenchon,13.0
+1,2025-03-26-ifop-1119,Ifop,2025-03-21,2025-03-26,1119,2,fichier-jean-luc-en-mai-2026-55261894422-cropped-jpg-melenchon,13.0
 1,2025-03-26-ifop-1119,Ifop,2025-03-21,2025-03-26,1119,2,roussel,2.0
 1,2025-03-26-ifop-1119,Ifop,2025-03-21,2025-03-26,1119,2,tondelier,3.0
 1,2025-03-26-ifop-1119,Ifop,2025-03-21,2025-03-26,1119,2,glucksmann,11.0
@@ -3333,7 +3361,7 @@ tour,sondage,institut,debut,fin,echantillon,hypothese,candidat,score
 1,2025-03-26-ifop-1119,Ifop,2025-03-21,2025-03-26,1119,2,zemmour,6.0
 1,2025-03-26-ifop-1119,Ifop,2025-03-21,2025-03-26,1119,3,arthaud,1.0
 1,2025-03-26-ifop-1119,Ifop,2025-03-21,2025-03-26,1119,3,poutou,1.0
-1,2025-03-26-ifop-1119,Ifop,2025-03-21,2025-03-26,1119,3,melenchon,12.0
+1,2025-03-26-ifop-1119,Ifop,2025-03-21,2025-03-26,1119,3,fichier-jean-luc-en-mai-2026-55261894422-cropped-jpg-melenchon,12.0
 1,2025-03-26-ifop-1119,Ifop,2025-03-21,2025-03-26,1119,3,roussel,4.0
 1,2025-03-26-ifop-1119,Ifop,2025-03-21,2025-03-26,1119,3,tondelier,3.0
 1,2025-03-26-ifop-1119,Ifop,2025-03-21,2025-03-26,1119,3,faure,4.0
@@ -3344,7 +3372,7 @@ tour,sondage,institut,debut,fin,echantillon,hypothese,candidat,score
 1,2025-03-26-ifop-1119,Ifop,2025-03-21,2025-03-26,1119,3,zemmour,5.0
 1,2025-03-26-ifop-1119,Ifop,2025-03-21,2025-03-26,1119,4,arthaud,1.0
 1,2025-03-26-ifop-1119,Ifop,2025-03-21,2025-03-26,1119,4,poutou,1.0
-1,2025-03-26-ifop-1119,Ifop,2025-03-21,2025-03-26,1119,4,melenchon,13.0
+1,2025-03-26-ifop-1119,Ifop,2025-03-21,2025-03-26,1119,4,fichier-jean-luc-en-mai-2026-55261894422-cropped-jpg-melenchon,13.0
 1,2025-03-26-ifop-1119,Ifop,2025-03-21,2025-03-26,1119,4,roussel,4.0
 1,2025-03-26-ifop-1119,Ifop,2025-03-21,2025-03-26,1119,4,tondelier,3.0
 1,2025-03-26-ifop-1119,Ifop,2025-03-21,2025-03-26,1119,4,faure,5.0
@@ -3356,7 +3384,7 @@ tour,sondage,institut,debut,fin,echantillon,hypothese,candidat,score
 1,2024-12-09-ifop-1101,Ifop,2024-12-06,2024-12-09,1101,1,arthaud,1.0
 1,2024-12-09-ifop-1101,Ifop,2024-12-06,2024-12-09,1101,1,poutou,0.5
 1,2024-12-09-ifop-1101,Ifop,2024-12-06,2024-12-09,1101,1,roussel,3.0
-1,2024-12-09-ifop-1101,Ifop,2024-12-06,2024-12-09,1101,1,melenchon,12.0
+1,2024-12-09-ifop-1101,Ifop,2024-12-06,2024-12-09,1101,1,fichier-jean-luc-en-mai-2026-55261894422-cropped-jpg-melenchon,12.0
 1,2024-12-09-ifop-1101,Ifop,2024-12-06,2024-12-09,1101,1,faure,5.0
 1,2024-12-09-ifop-1101,Ifop,2024-12-06,2024-12-09,1101,1,tondelier,4.5
 1,2024-12-09-ifop-1101,Ifop,2024-12-06,2024-12-09,1101,1,attal,20.0
@@ -3368,7 +3396,7 @@ tour,sondage,institut,debut,fin,echantillon,hypothese,candidat,score
 1,2024-12-09-ifop-1101,Ifop,2024-12-06,2024-12-09,1101,2,arthaud,0.5
 1,2024-12-09-ifop-1101,Ifop,2024-12-06,2024-12-09,1101,2,poutou,0.5
 1,2024-12-09-ifop-1101,Ifop,2024-12-06,2024-12-09,1101,2,roussel,3.0
-1,2024-12-09-ifop-1101,Ifop,2024-12-06,2024-12-09,1101,2,melenchon,12.0
+1,2024-12-09-ifop-1101,Ifop,2024-12-06,2024-12-09,1101,2,fichier-jean-luc-en-mai-2026-55261894422-cropped-jpg-melenchon,12.0
 1,2024-12-09-ifop-1101,Ifop,2024-12-06,2024-12-09,1101,2,faure,4.0
 1,2024-12-09-ifop-1101,Ifop,2024-12-06,2024-12-09,1101,2,tondelier,4.5
 1,2024-12-09-ifop-1101,Ifop,2024-12-06,2024-12-09,1101,2,philippe,25.0
@@ -3380,7 +3408,7 @@ tour,sondage,institut,debut,fin,echantillon,hypothese,candidat,score
 1,2024-12-09-ifop-1101,Ifop,2024-12-06,2024-12-09,1101,3,arthaud,1.0
 1,2024-12-09-ifop-1101,Ifop,2024-12-06,2024-12-09,1101,3,poutou,0.5
 1,2024-12-09-ifop-1101,Ifop,2024-12-06,2024-12-09,1101,3,roussel,3.0
-1,2024-12-09-ifop-1101,Ifop,2024-12-06,2024-12-09,1101,3,melenchon,11.0
+1,2024-12-09-ifop-1101,Ifop,2024-12-06,2024-12-09,1101,3,fichier-jean-luc-en-mai-2026-55261894422-cropped-jpg-melenchon,11.0
 1,2024-12-09-ifop-1101,Ifop,2024-12-06,2024-12-09,1101,3,hollande,7.0
 1,2024-12-09-ifop-1101,Ifop,2024-12-06,2024-12-09,1101,3,tondelier,4.0
 1,2024-12-09-ifop-1101,Ifop,2024-12-06,2024-12-09,1101,3,philippe,24.0
@@ -3392,7 +3420,7 @@ tour,sondage,institut,debut,fin,echantillon,hypothese,candidat,score
 1,2024-12-09-ifop-1101,Ifop,2024-12-06,2024-12-09,1101,4,arthaud,1.0
 1,2024-12-09-ifop-1101,Ifop,2024-12-06,2024-12-09,1101,4,poutou,0.5
 1,2024-12-09-ifop-1101,Ifop,2024-12-06,2024-12-09,1101,4,roussel,3.0
-1,2024-12-09-ifop-1101,Ifop,2024-12-06,2024-12-09,1101,4,melenchon,12.0
+1,2024-12-09-ifop-1101,Ifop,2024-12-06,2024-12-09,1101,4,fichier-jean-luc-en-mai-2026-55261894422-cropped-jpg-melenchon,12.0
 1,2024-12-09-ifop-1101,Ifop,2024-12-06,2024-12-09,1101,4,faure,4.0
 1,2024-12-09-ifop-1101,Ifop,2024-12-06,2024-12-09,1101,4,tondelier,5.0
 1,2024-12-09-ifop-1101,Ifop,2024-12-06,2024-12-09,1101,4,philippe,26.0
@@ -3404,7 +3432,7 @@ tour,sondage,institut,debut,fin,echantillon,hypothese,candidat,score
 1,2024-09-12-opinionway-1009,OpinionWay,2024-09-11,2024-09-12,1009,1,arthaud,0.5
 1,2024-09-12-opinionway-1009,OpinionWay,2024-09-11,2024-09-12,1009,1,poutou,0.5
 1,2024-09-12-opinionway-1009,OpinionWay,2024-09-11,2024-09-12,1009,1,roussel,4.0
-1,2024-09-12-opinionway-1009,OpinionWay,2024-09-11,2024-09-12,1009,1,melenchon,10.0
+1,2024-09-12-opinionway-1009,OpinionWay,2024-09-11,2024-09-12,1009,1,fichier-jean-luc-en-mai-2026-55261894422-cropped-jpg-melenchon,10.0
 1,2024-09-12-opinionway-1009,OpinionWay,2024-09-11,2024-09-12,1009,1,glucksmann,14.0
 1,2024-09-12-opinionway-1009,OpinionWay,2024-09-11,2024-09-12,1009,1,rousseau,1.0
 1,2024-09-12-opinionway-1009,OpinionWay,2024-09-11,2024-09-12,1009,1,philippe,26.0
@@ -3413,7 +3441,7 @@ tour,sondage,institut,debut,fin,echantillon,hypothese,candidat,score
 1,2024-09-12-opinionway-1009,OpinionWay,2024-09-11,2024-09-12,1009,1,zemmour,5.0
 1,2024-09-12-opinionway-1009,OpinionWay,2024-09-11,2024-09-12,1009,2,arthaud,1.0
 1,2024-09-12-opinionway-1009,OpinionWay,2024-09-11,2024-09-12,1009,2,poutou,2.0
-1,2024-09-12-opinionway-1009,OpinionWay,2024-09-11,2024-09-12,1009,2,melenchon,15.0
+1,2024-09-12-opinionway-1009,OpinionWay,2024-09-11,2024-09-12,1009,2,fichier-jean-luc-en-mai-2026-55261894422-cropped-jpg-melenchon,15.0
 1,2024-09-12-opinionway-1009,OpinionWay,2024-09-11,2024-09-12,1009,2,philippe,31.0
 1,2024-09-12-opinionway-1009,OpinionWay,2024-09-11,2024-09-12,1009,2,bertrand,7.0
 1,2024-09-12-opinionway-1009,OpinionWay,2024-09-11,2024-09-12,1009,2,le-pen,40.0
@@ -3421,7 +3449,7 @@ tour,sondage,institut,debut,fin,echantillon,hypothese,candidat,score
 1,2024-09-12-opinionway-1009,OpinionWay,2024-09-11,2024-09-12,1009,3,arthaud,0.5
 1,2024-09-12-opinionway-1009,OpinionWay,2024-09-11,2024-09-12,1009,3,poutou,0.5
 1,2024-09-12-opinionway-1009,OpinionWay,2024-09-11,2024-09-12,1009,3,roussel,3.0
-1,2024-09-12-opinionway-1009,OpinionWay,2024-09-11,2024-09-12,1009,3,melenchon,10.0
+1,2024-09-12-opinionway-1009,OpinionWay,2024-09-11,2024-09-12,1009,3,fichier-jean-luc-en-mai-2026-55261894422-cropped-jpg-melenchon,10.0
 1,2024-09-12-opinionway-1009,OpinionWay,2024-09-11,2024-09-12,1009,3,glucksmann,12.0
 1,2024-09-12-opinionway-1009,OpinionWay,2024-09-11,2024-09-12,1009,3,rousseau,1.0
 1,2024-09-12-opinionway-1009,OpinionWay,2024-09-11,2024-09-12,1009,3,attal,8.0
@@ -3431,7 +3459,7 @@ tour,sondage,institut,debut,fin,echantillon,hypothese,candidat,score
 1,2024-09-12-opinionway-1009,OpinionWay,2024-09-11,2024-09-12,1009,3,zemmour,4.0
 1,2024-09-12-opinionway-1009,OpinionWay,2024-09-11,2024-09-12,1009,4,arthaud,1.0
 1,2024-09-12-opinionway-1009,OpinionWay,2024-09-11,2024-09-12,1009,4,poutou,2.0
-1,2024-09-12-opinionway-1009,OpinionWay,2024-09-11,2024-09-12,1009,4,melenchon,14.0
+1,2024-09-12-opinionway-1009,OpinionWay,2024-09-11,2024-09-12,1009,4,fichier-jean-luc-en-mai-2026-55261894422-cropped-jpg-melenchon,14.0
 1,2024-09-12-opinionway-1009,OpinionWay,2024-09-11,2024-09-12,1009,4,attal,10.0
 1,2024-09-12-opinionway-1009,OpinionWay,2024-09-11,2024-09-12,1009,4,philippe,25.0
 1,2024-09-12-opinionway-1009,OpinionWay,2024-09-11,2024-09-12,1009,4,wauquiez,6.0
@@ -3440,7 +3468,7 @@ tour,sondage,institut,debut,fin,echantillon,hypothese,candidat,score
 1,2024-09-12-opinionway-1009,OpinionWay,2024-09-11,2024-09-12,1009,5,arthaud,0.5
 1,2024-09-12-opinionway-1009,OpinionWay,2024-09-11,2024-09-12,1009,5,poutou,0.5
 1,2024-09-12-opinionway-1009,OpinionWay,2024-09-11,2024-09-12,1009,5,roussel,4.0
-1,2024-09-12-opinionway-1009,OpinionWay,2024-09-11,2024-09-12,1009,5,melenchon,10.0
+1,2024-09-12-opinionway-1009,OpinionWay,2024-09-11,2024-09-12,1009,5,fichier-jean-luc-en-mai-2026-55261894422-cropped-jpg-melenchon,10.0
 1,2024-09-12-opinionway-1009,OpinionWay,2024-09-11,2024-09-12,1009,5,glucksmann,14.0
 1,2024-09-12-opinionway-1009,OpinionWay,2024-09-11,2024-09-12,1009,5,rousseau,1.0
 1,2024-09-12-opinionway-1009,OpinionWay,2024-09-11,2024-09-12,1009,5,philippe,28.0
@@ -3450,7 +3478,7 @@ tour,sondage,institut,debut,fin,echantillon,hypothese,candidat,score
 1,2024-09-12-opinionway-1009,OpinionWay,2024-09-11,2024-09-12,1009,6,arthaud,0.5
 1,2024-09-12-opinionway-1009,OpinionWay,2024-09-11,2024-09-12,1009,6,poutou,0.5
 1,2024-09-12-opinionway-1009,OpinionWay,2024-09-11,2024-09-12,1009,6,roussel,4.0
-1,2024-09-12-opinionway-1009,OpinionWay,2024-09-11,2024-09-12,1009,6,melenchon,10.0
+1,2024-09-12-opinionway-1009,OpinionWay,2024-09-11,2024-09-12,1009,6,fichier-jean-luc-en-mai-2026-55261894422-cropped-jpg-melenchon,10.0
 1,2024-09-12-opinionway-1009,OpinionWay,2024-09-11,2024-09-12,1009,6,glucksmann,14.0
 1,2024-09-12-opinionway-1009,OpinionWay,2024-09-11,2024-09-12,1009,6,rousseau,1.0
 1,2024-09-12-opinionway-1009,OpinionWay,2024-09-11,2024-09-12,1009,6,philippe,27.0
@@ -3460,7 +3488,7 @@ tour,sondage,institut,debut,fin,echantillon,hypothese,candidat,score
 1,2024-09-09-ifop-1204,Ifop,2024-09-06,2024-09-09,1204,1,arthaud,1.0
 1,2024-09-09-ifop-1204,Ifop,2024-09-06,2024-09-09,1204,1,poutou,1.0
 1,2024-09-09-ifop-1204,Ifop,2024-09-06,2024-09-09,1204,1,roussel,6.0
-1,2024-09-09-ifop-1204,Ifop,2024-09-06,2024-09-09,1204,1,melenchon,10.0
+1,2024-09-09-ifop-1204,Ifop,2024-09-06,2024-09-09,1204,1,fichier-jean-luc-en-mai-2026-55261894422-cropped-jpg-melenchon,10.0
 1,2024-09-09-ifop-1204,Ifop,2024-09-06,2024-09-09,1204,1,hollande,7.0
 1,2024-09-09-ifop-1204,Ifop,2024-09-06,2024-09-09,1204,1,tondelier,5.0
 1,2024-09-09-ifop-1204,Ifop,2024-09-06,2024-09-09,1204,1,attal,22.0
@@ -3472,7 +3500,7 @@ tour,sondage,institut,debut,fin,echantillon,hypothese,candidat,score
 1,2024-09-09-ifop-1204,Ifop,2024-09-06,2024-09-09,1204,2,arthaud,1.0
 1,2024-09-09-ifop-1204,Ifop,2024-09-06,2024-09-09,1204,2,poutou,1.0
 1,2024-09-09-ifop-1204,Ifop,2024-09-06,2024-09-09,1204,2,roussel,6.0
-1,2024-09-09-ifop-1204,Ifop,2024-09-06,2024-09-09,1204,2,melenchon,10.0
+1,2024-09-09-ifop-1204,Ifop,2024-09-06,2024-09-09,1204,2,fichier-jean-luc-en-mai-2026-55261894422-cropped-jpg-melenchon,10.0
 1,2024-09-09-ifop-1204,Ifop,2024-09-06,2024-09-09,1204,2,faure,4.0
 1,2024-09-09-ifop-1204,Ifop,2024-09-06,2024-09-09,1204,2,tondelier,6.0
 1,2024-09-09-ifop-1204,Ifop,2024-09-06,2024-09-09,1204,2,attal,24.0
@@ -3484,7 +3512,7 @@ tour,sondage,institut,debut,fin,echantillon,hypothese,candidat,score
 1,2024-09-09-ifop-1204,Ifop,2024-09-06,2024-09-09,1204,3,arthaud,0.5
 1,2024-09-09-ifop-1204,Ifop,2024-09-06,2024-09-09,1204,3,poutou,1.0
 1,2024-09-09-ifop-1204,Ifop,2024-09-06,2024-09-09,1204,3,roussel,5.0
-1,2024-09-09-ifop-1204,Ifop,2024-09-06,2024-09-09,1204,3,melenchon,9.5
+1,2024-09-09-ifop-1204,Ifop,2024-09-06,2024-09-09,1204,3,fichier-jean-luc-en-mai-2026-55261894422-cropped-jpg-melenchon,9.5
 1,2024-09-09-ifop-1204,Ifop,2024-09-06,2024-09-09,1204,3,hollande,8.0
 1,2024-09-09-ifop-1204,Ifop,2024-09-06,2024-09-09,1204,3,tondelier,5.0
 1,2024-09-09-ifop-1204,Ifop,2024-09-06,2024-09-09,1204,3,philippe,26.0
@@ -3496,7 +3524,7 @@ tour,sondage,institut,debut,fin,echantillon,hypothese,candidat,score
 1,2024-09-09-ifop-1204,Ifop,2024-09-06,2024-09-09,1204,4,arthaud,1.0
 1,2024-09-09-ifop-1204,Ifop,2024-09-06,2024-09-09,1204,4,poutou,1.5
 1,2024-09-09-ifop-1204,Ifop,2024-09-06,2024-09-09,1204,4,roussel,6.0
-1,2024-09-09-ifop-1204,Ifop,2024-09-06,2024-09-09,1204,4,melenchon,9.0
+1,2024-09-09-ifop-1204,Ifop,2024-09-06,2024-09-09,1204,4,fichier-jean-luc-en-mai-2026-55261894422-cropped-jpg-melenchon,9.0
 1,2024-09-09-ifop-1204,Ifop,2024-09-06,2024-09-09,1204,4,faure,4.0
 1,2024-09-09-ifop-1204,Ifop,2024-09-06,2024-09-09,1204,4,tondelier,5.0
 1,2024-09-09-ifop-1204,Ifop,2024-09-06,2024-09-09,1204,4,philippe,27.0
@@ -3508,7 +3536,7 @@ tour,sondage,institut,debut,fin,echantillon,hypothese,candidat,score
 1,2024-07-08-harris-interactive-2496,Harris Interactive,2024-07-07,2024-07-08,2496,1,arthaud,1.0
 1,2024-07-08-harris-interactive-2496,Harris Interactive,2024-07-07,2024-07-08,2496,1,poutou,2.0
 1,2024-07-08-harris-interactive-2496,Harris Interactive,2024-07-07,2024-07-08,2496,1,roussel,3.0
-1,2024-07-08-harris-interactive-2496,Harris Interactive,2024-07-07,2024-07-08,2496,1,melenchon,15.0
+1,2024-07-08-harris-interactive-2496,Harris Interactive,2024-07-07,2024-07-08,2496,1,fichier-jean-luc-en-mai-2026-55261894422-cropped-jpg-melenchon,15.0
 1,2024-07-08-harris-interactive-2496,Harris Interactive,2024-07-07,2024-07-08,2496,1,glucksmann,14.0
 1,2024-07-08-harris-interactive-2496,Harris Interactive,2024-07-07,2024-07-08,2496,1,tondelier,3.0
 1,2024-07-08-harris-interactive-2496,Harris Interactive,2024-07-07,2024-07-08,2496,1,attal,20.0
@@ -3519,7 +3547,7 @@ tour,sondage,institut,debut,fin,echantillon,hypothese,candidat,score
 1,2024-07-08-harris-interactive-2496,Harris Interactive,2024-07-07,2024-07-08,2496,2,arthaud,1.0
 1,2024-07-08-harris-interactive-2496,Harris Interactive,2024-07-07,2024-07-08,2496,2,poutou,1.0
 1,2024-07-08-harris-interactive-2496,Harris Interactive,2024-07-07,2024-07-08,2496,2,roussel,3.0
-1,2024-07-08-harris-interactive-2496,Harris Interactive,2024-07-07,2024-07-08,2496,2,melenchon,15.0
+1,2024-07-08-harris-interactive-2496,Harris Interactive,2024-07-07,2024-07-08,2496,2,fichier-jean-luc-en-mai-2026-55261894422-cropped-jpg-melenchon,15.0
 1,2024-07-08-harris-interactive-2496,Harris Interactive,2024-07-07,2024-07-08,2496,2,glucksmann,14.0
 1,2024-07-08-harris-interactive-2496,Harris Interactive,2024-07-07,2024-07-08,2496,2,tondelier,3.0
 1,2024-07-08-harris-interactive-2496,Harris Interactive,2024-07-07,2024-07-08,2496,2,philippe,22.0
@@ -3530,7 +3558,7 @@ tour,sondage,institut,debut,fin,echantillon,hypothese,candidat,score
 1,2024-07-08-harris-interactive-2496,Harris Interactive,2024-07-07,2024-07-08,2496,3,arthaud,1.0
 1,2024-07-08-harris-interactive-2496,Harris Interactive,2024-07-07,2024-07-08,2496,3,poutou,2.0
 1,2024-07-08-harris-interactive-2496,Harris Interactive,2024-07-07,2024-07-08,2496,3,roussel,5.0
-1,2024-07-08-harris-interactive-2496,Harris Interactive,2024-07-07,2024-07-08,2496,3,melenchon,16.0
+1,2024-07-08-harris-interactive-2496,Harris Interactive,2024-07-07,2024-07-08,2496,3,fichier-jean-luc-en-mai-2026-55261894422-cropped-jpg-melenchon,16.0
 1,2024-07-08-harris-interactive-2496,Harris Interactive,2024-07-07,2024-07-08,2496,3,faure,6.0
 1,2024-07-08-harris-interactive-2496,Harris Interactive,2024-07-07,2024-07-08,2496,3,tondelier,4.0
 1,2024-07-08-harris-interactive-2496,Harris Interactive,2024-07-07,2024-07-08,2496,3,attal,23.0
@@ -3541,7 +3569,7 @@ tour,sondage,institut,debut,fin,echantillon,hypothese,candidat,score
 1,2024-07-08-harris-interactive-2496,Harris Interactive,2024-07-07,2024-07-08,2496,4,arthaud,1.0
 1,2024-07-08-harris-interactive-2496,Harris Interactive,2024-07-07,2024-07-08,2496,4,poutou,2.0
 1,2024-07-08-harris-interactive-2496,Harris Interactive,2024-07-07,2024-07-08,2496,4,roussel,4.0
-1,2024-07-08-harris-interactive-2496,Harris Interactive,2024-07-07,2024-07-08,2496,4,melenchon,17.0
+1,2024-07-08-harris-interactive-2496,Harris Interactive,2024-07-07,2024-07-08,2496,4,fichier-jean-luc-en-mai-2026-55261894422-cropped-jpg-melenchon,17.0
 1,2024-07-08-harris-interactive-2496,Harris Interactive,2024-07-07,2024-07-08,2496,4,faure,5.0
 1,2024-07-08-harris-interactive-2496,Harris Interactive,2024-07-07,2024-07-08,2496,4,tondelier,4.0
 1,2024-07-08-harris-interactive-2496,Harris Interactive,2024-07-07,2024-07-08,2496,4,philippe,24.0
@@ -3552,7 +3580,7 @@ tour,sondage,institut,debut,fin,echantillon,hypothese,candidat,score
 1,2024-04-18-ifop-1090,Ifop,2024-04-16,2024-04-18,1090,1,arthaud,1.0
 1,2024-04-18-ifop-1090,Ifop,2024-04-16,2024-04-18,1090,1,poutou,2.0
 1,2024-04-18-ifop-1090,Ifop,2024-04-16,2024-04-18,1090,1,roussel,4.0
-1,2024-04-18-ifop-1090,Ifop,2024-04-16,2024-04-18,1090,1,melenchon,14.0
+1,2024-04-18-ifop-1090,Ifop,2024-04-16,2024-04-18,1090,1,fichier-jean-luc-en-mai-2026-55261894422-cropped-jpg-melenchon,14.0
 1,2024-04-18-ifop-1090,Ifop,2024-04-16,2024-04-18,1090,1,faure,4.0
 1,2024-04-18-ifop-1090,Ifop,2024-04-16,2024-04-18,1090,1,tondelier,3.0
 1,2024-04-18-ifop-1090,Ifop,2024-04-16,2024-04-18,1090,1,attal,20.0
@@ -3564,7 +3592,7 @@ tour,sondage,institut,debut,fin,echantillon,hypothese,candidat,score
 1,2024-04-18-ifop-1090,Ifop,2024-04-16,2024-04-18,1090,2,arthaud,1.5
 1,2024-04-18-ifop-1090,Ifop,2024-04-16,2024-04-18,1090,2,poutou,1.5
 1,2024-04-18-ifop-1090,Ifop,2024-04-16,2024-04-18,1090,2,roussel,4.5
-1,2024-04-18-ifop-1090,Ifop,2024-04-16,2024-04-18,1090,2,melenchon,13.0
+1,2024-04-18-ifop-1090,Ifop,2024-04-16,2024-04-18,1090,2,fichier-jean-luc-en-mai-2026-55261894422-cropped-jpg-melenchon,13.0
 1,2024-04-18-ifop-1090,Ifop,2024-04-16,2024-04-18,1090,2,faure,4.5
 1,2024-04-18-ifop-1090,Ifop,2024-04-16,2024-04-18,1090,2,tondelier,2.0
 1,2024-04-18-ifop-1090,Ifop,2024-04-16,2024-04-18,1090,2,philippe,24.0
@@ -3576,7 +3604,7 @@ tour,sondage,institut,debut,fin,echantillon,hypothese,candidat,score
 1,2024-04-18-ifop-1090,Ifop,2024-04-16,2024-04-18,1090,3,arthaud,1.5
 1,2024-04-18-ifop-1090,Ifop,2024-04-16,2024-04-18,1090,3,poutou,1.5
 1,2024-04-18-ifop-1090,Ifop,2024-04-16,2024-04-18,1090,3,roussel,5.0
-1,2024-04-18-ifop-1090,Ifop,2024-04-16,2024-04-18,1090,3,melenchon,16.0
+1,2024-04-18-ifop-1090,Ifop,2024-04-16,2024-04-18,1090,3,fichier-jean-luc-en-mai-2026-55261894422-cropped-jpg-melenchon,16.0
 1,2024-04-18-ifop-1090,Ifop,2024-04-16,2024-04-18,1090,3,faure,4.5
 1,2024-04-18-ifop-1090,Ifop,2024-04-16,2024-04-18,1090,3,tondelier,2.5
 1,2024-04-18-ifop-1090,Ifop,2024-04-16,2024-04-18,1090,3,le-maire,14.0
@@ -3588,7 +3616,7 @@ tour,sondage,institut,debut,fin,echantillon,hypothese,candidat,score
 1,2024-04-18-ifop-1090,Ifop,2024-04-16,2024-04-18,1090,4,arthaud,2.0
 1,2024-04-18-ifop-1090,Ifop,2024-04-16,2024-04-18,1090,4,poutou,1.5
 1,2024-04-18-ifop-1090,Ifop,2024-04-16,2024-04-18,1090,4,roussel,6.0
-1,2024-04-18-ifop-1090,Ifop,2024-04-16,2024-04-18,1090,4,melenchon,15.0
+1,2024-04-18-ifop-1090,Ifop,2024-04-16,2024-04-18,1090,4,fichier-jean-luc-en-mai-2026-55261894422-cropped-jpg-melenchon,15.0
 1,2024-04-18-ifop-1090,Ifop,2024-04-16,2024-04-18,1090,4,faure,5.5
 1,2024-04-18-ifop-1090,Ifop,2024-04-16,2024-04-18,1090,4,tondelier,3.0
 1,2024-04-18-ifop-1090,Ifop,2024-04-16,2024-04-18,1090,4,darmanin,12.0
@@ -3612,7 +3640,7 @@ tour,sondage,institut,debut,fin,echantillon,hypothese,candidat,score
 1,2024-04-18-ifop-1090,Ifop,2024-04-16,2024-04-18,1090,6,arthaud,1.0
 1,2024-04-18-ifop-1090,Ifop,2024-04-16,2024-04-18,1090,6,poutou,2.0
 1,2024-04-18-ifop-1090,Ifop,2024-04-16,2024-04-18,1090,6,roussel,5.5
-1,2024-04-18-ifop-1090,Ifop,2024-04-16,2024-04-18,1090,6,melenchon,12.0
+1,2024-04-18-ifop-1090,Ifop,2024-04-16,2024-04-18,1090,6,fichier-jean-luc-en-mai-2026-55261894422-cropped-jpg-melenchon,12.0
 1,2024-04-18-ifop-1090,Ifop,2024-04-16,2024-04-18,1090,6,hollande,8.0
 1,2024-04-18-ifop-1090,Ifop,2024-04-16,2024-04-18,1090,6,philippe,24.0
 1,2024-04-18-ifop-1090,Ifop,2024-04-16,2024-04-18,1090,6,wauquiez,5.0
@@ -3623,7 +3651,7 @@ tour,sondage,institut,debut,fin,echantillon,hypothese,candidat,score
 1,2024-04-18-ifop-1090,Ifop,2024-04-16,2024-04-18,1090,7,arthaud,1.5
 1,2024-04-18-ifop-1090,Ifop,2024-04-16,2024-04-18,1090,7,poutou,1.0
 1,2024-04-18-ifop-1090,Ifop,2024-04-16,2024-04-18,1090,7,roussel,5.0
-1,2024-04-18-ifop-1090,Ifop,2024-04-16,2024-04-18,1090,7,melenchon,13.0
+1,2024-04-18-ifop-1090,Ifop,2024-04-16,2024-04-18,1090,7,fichier-jean-luc-en-mai-2026-55261894422-cropped-jpg-melenchon,13.0
 1,2024-04-18-ifop-1090,Ifop,2024-04-16,2024-04-18,1090,7,faure,4.0
 1,2024-04-18-ifop-1090,Ifop,2024-04-16,2024-04-18,1090,7,tondelier,2.5
 1,2024-04-18-ifop-1090,Ifop,2024-04-16,2024-04-18,1090,7,philippe,24.0
@@ -3635,7 +3663,7 @@ tour,sondage,institut,debut,fin,echantillon,hypothese,candidat,score
 1,2024-04-18-ifop-1090,Ifop,2024-04-16,2024-04-18,1090,8,arthaud,1.0
 1,2024-04-18-ifop-1090,Ifop,2024-04-16,2024-04-18,1090,8,poutou,2.0
 1,2024-04-18-ifop-1090,Ifop,2024-04-16,2024-04-18,1090,8,roussel,5.0
-1,2024-04-18-ifop-1090,Ifop,2024-04-16,2024-04-18,1090,8,melenchon,13.0
+1,2024-04-18-ifop-1090,Ifop,2024-04-16,2024-04-18,1090,8,fichier-jean-luc-en-mai-2026-55261894422-cropped-jpg-melenchon,13.0
 1,2024-04-18-ifop-1090,Ifop,2024-04-16,2024-04-18,1090,8,faure,3.0
 1,2024-04-18-ifop-1090,Ifop,2024-04-16,2024-04-18,1090,8,tondelier,2.0
 1,2024-04-18-ifop-1090,Ifop,2024-04-16,2024-04-18,1090,8,attal,22.0
@@ -3647,7 +3675,7 @@ tour,sondage,institut,debut,fin,echantillon,hypothese,candidat,score
 1,2024-04-18-ifop-1090,Ifop,2024-04-16,2024-04-18,1090,9,arthaud,1.5
 1,2024-04-18-ifop-1090,Ifop,2024-04-16,2024-04-18,1090,9,poutou,0.5
 1,2024-04-18-ifop-1090,Ifop,2024-04-16,2024-04-18,1090,9,roussel,4.5
-1,2024-04-18-ifop-1090,Ifop,2024-04-16,2024-04-18,1090,9,melenchon,14.0
+1,2024-04-18-ifop-1090,Ifop,2024-04-16,2024-04-18,1090,9,fichier-jean-luc-en-mai-2026-55261894422-cropped-jpg-melenchon,14.0
 1,2024-04-18-ifop-1090,Ifop,2024-04-16,2024-04-18,1090,9,faure,3.0
 1,2024-04-18-ifop-1090,Ifop,2024-04-16,2024-04-18,1090,9,tondelier,2.0
 1,2024-04-18-ifop-1090,Ifop,2024-04-16,2024-04-18,1090,9,philippe,26.0
@@ -3673,7 +3701,7 @@ tour,sondage,institut,debut,fin,echantillon,hypothese,candidat,score
 1,2024-02-01-ifop-1081,Ifop,2024-01-31,2024-02-01,1081,1,arthaud,1.5
 1,2024-02-01-ifop-1081,Ifop,2024-01-31,2024-02-01,1081,1,poutou,1.5
 1,2024-02-01-ifop-1081,Ifop,2024-01-31,2024-02-01,1081,1,roussel,4.0
-1,2024-02-01-ifop-1081,Ifop,2024-01-31,2024-02-01,1081,1,melenchon,14.0
+1,2024-02-01-ifop-1081,Ifop,2024-01-31,2024-02-01,1081,1,fichier-jean-luc-en-mai-2026-55261894422-cropped-jpg-melenchon,14.0
 1,2024-02-01-ifop-1081,Ifop,2024-01-31,2024-02-01,1081,1,faure,2.0
 1,2024-02-01-ifop-1081,Ifop,2024-01-31,2024-02-01,1081,1,tondelier,2.0
 1,2024-02-01-ifop-1081,Ifop,2024-01-31,2024-02-01,1081,1,attal,22.0
@@ -3685,7 +3713,7 @@ tour,sondage,institut,debut,fin,echantillon,hypothese,candidat,score
 1,2024-02-01-ifop-1081,Ifop,2024-01-31,2024-02-01,1081,2,arthaud,1.5
 1,2024-02-01-ifop-1081,Ifop,2024-01-31,2024-02-01,1081,2,poutou,1.5
 1,2024-02-01-ifop-1081,Ifop,2024-01-31,2024-02-01,1081,2,roussel,4.5
-1,2024-02-01-ifop-1081,Ifop,2024-01-31,2024-02-01,1081,2,melenchon,14.0
+1,2024-02-01-ifop-1081,Ifop,2024-01-31,2024-02-01,1081,2,fichier-jean-luc-en-mai-2026-55261894422-cropped-jpg-melenchon,14.0
 1,2024-02-01-ifop-1081,Ifop,2024-01-31,2024-02-01,1081,2,faure,2.0
 1,2024-02-01-ifop-1081,Ifop,2024-01-31,2024-02-01,1081,2,tondelier,2.5
 1,2024-02-01-ifop-1081,Ifop,2024-01-31,2024-02-01,1081,2,philippe,22.0
@@ -3697,7 +3725,7 @@ tour,sondage,institut,debut,fin,echantillon,hypothese,candidat,score
 1,2024-01-10-ifop-1144,Ifop,2024-01-09,2024-01-10,1144,1,arthaud,1.0
 1,2024-01-10-ifop-1144,Ifop,2024-01-09,2024-01-10,1144,1,poutou,2.0
 1,2024-01-10-ifop-1144,Ifop,2024-01-09,2024-01-10,1144,1,roussel,5.0
-1,2024-01-10-ifop-1144,Ifop,2024-01-09,2024-01-10,1144,1,melenchon,14.5
+1,2024-01-10-ifop-1144,Ifop,2024-01-09,2024-01-10,1144,1,fichier-jean-luc-en-mai-2026-55261894422-cropped-jpg-melenchon,14.5
 1,2024-01-10-ifop-1144,Ifop,2024-01-09,2024-01-10,1144,1,faure,4.0
 1,2024-01-10-ifop-1144,Ifop,2024-01-09,2024-01-10,1144,1,tondelier,1.0
 1,2024-01-10-ifop-1144,Ifop,2024-01-09,2024-01-10,1144,1,attal,24.0
@@ -3709,7 +3737,7 @@ tour,sondage,institut,debut,fin,echantillon,hypothese,candidat,score
 1,2024-01-10-ifop-1144,Ifop,2024-01-09,2024-01-10,1144,2,arthaud,0.5
 1,2024-01-10-ifop-1144,Ifop,2024-01-09,2024-01-10,1144,2,poutou,1.5
 1,2024-01-10-ifop-1144,Ifop,2024-01-09,2024-01-10,1144,2,roussel,6.0
-1,2024-01-10-ifop-1144,Ifop,2024-01-09,2024-01-10,1144,2,melenchon,15.0
+1,2024-01-10-ifop-1144,Ifop,2024-01-09,2024-01-10,1144,2,fichier-jean-luc-en-mai-2026-55261894422-cropped-jpg-melenchon,15.0
 1,2024-01-10-ifop-1144,Ifop,2024-01-09,2024-01-10,1144,2,faure,3.5
 1,2024-01-10-ifop-1144,Ifop,2024-01-09,2024-01-10,1144,2,tondelier,1.5
 1,2024-01-10-ifop-1144,Ifop,2024-01-09,2024-01-10,1144,2,philippe,26.0
@@ -3721,7 +3749,7 @@ tour,sondage,institut,debut,fin,echantillon,hypothese,candidat,score
 1,2024-01-10-ifop-1144,Ifop,2024-01-09,2024-01-10,1144,3,arthaud,0.5
 1,2024-01-10-ifop-1144,Ifop,2024-01-09,2024-01-10,1144,3,poutou,2.0
 1,2024-01-10-ifop-1144,Ifop,2024-01-09,2024-01-10,1144,3,roussel,6.5
-1,2024-01-10-ifop-1144,Ifop,2024-01-09,2024-01-10,1144,3,melenchon,14.0
+1,2024-01-10-ifop-1144,Ifop,2024-01-09,2024-01-10,1144,3,fichier-jean-luc-en-mai-2026-55261894422-cropped-jpg-melenchon,14.0
 1,2024-01-10-ifop-1144,Ifop,2024-01-09,2024-01-10,1144,3,faure,3.5
 1,2024-01-10-ifop-1144,Ifop,2024-01-09,2024-01-10,1144,3,tondelier,1.5
 1,2024-01-10-ifop-1144,Ifop,2024-01-09,2024-01-10,1144,3,attal,23.0
@@ -3733,7 +3761,7 @@ tour,sondage,institut,debut,fin,echantillon,hypothese,candidat,score
 1,2024-01-10-ifop-1144,Ifop,2024-01-09,2024-01-10,1144,4,arthaud,0.5
 1,2024-01-10-ifop-1144,Ifop,2024-01-09,2024-01-10,1144,4,poutou,1.5
 1,2024-01-10-ifop-1144,Ifop,2024-01-09,2024-01-10,1144,4,roussel,6.0
-1,2024-01-10-ifop-1144,Ifop,2024-01-09,2024-01-10,1144,4,melenchon,13.0
+1,2024-01-10-ifop-1144,Ifop,2024-01-09,2024-01-10,1144,4,fichier-jean-luc-en-mai-2026-55261894422-cropped-jpg-melenchon,13.0
 1,2024-01-10-ifop-1144,Ifop,2024-01-09,2024-01-10,1144,4,faure,3.0
 1,2024-01-10-ifop-1144,Ifop,2024-01-09,2024-01-10,1144,4,tondelier,2.0
 1,2024-01-10-ifop-1144,Ifop,2024-01-09,2024-01-10,1144,4,philippe,25.0
@@ -3745,7 +3773,7 @@ tour,sondage,institut,debut,fin,echantillon,hypothese,candidat,score
 1,2023-10-25-ifop-1084,Ifop,2023-10-24,2023-10-25,1084,1,arthaud,1.0
 1,2023-10-25-ifop-1084,Ifop,2023-10-24,2023-10-25,1084,1,poutou,2.0
 1,2023-10-25-ifop-1084,Ifop,2023-10-24,2023-10-25,1084,1,roussel,6.0
-1,2023-10-25-ifop-1084,Ifop,2023-10-24,2023-10-25,1084,1,melenchon,14.0
+1,2023-10-25-ifop-1084,Ifop,2023-10-24,2023-10-25,1084,1,fichier-jean-luc-en-mai-2026-55261894422-cropped-jpg-melenchon,14.0
 1,2023-10-25-ifop-1084,Ifop,2023-10-24,2023-10-25,1084,1,faure,4.0
 1,2023-10-25-ifop-1084,Ifop,2023-10-24,2023-10-25,1084,1,tondelier,1.0
 1,2023-10-25-ifop-1084,Ifop,2023-10-24,2023-10-25,1084,1,philippe,25.0
@@ -3757,7 +3785,7 @@ tour,sondage,institut,debut,fin,echantillon,hypothese,candidat,score
 1,2023-10-25-ifop-1084,Ifop,2023-10-24,2023-10-25,1084,2,arthaud,1.0
 1,2023-10-25-ifop-1084,Ifop,2023-10-24,2023-10-25,1084,2,poutou,1.0
 1,2023-10-25-ifop-1084,Ifop,2023-10-24,2023-10-25,1084,2,roussel,6.0
-1,2023-10-25-ifop-1084,Ifop,2023-10-24,2023-10-25,1084,2,melenchon,14.0
+1,2023-10-25-ifop-1084,Ifop,2023-10-24,2023-10-25,1084,2,fichier-jean-luc-en-mai-2026-55261894422-cropped-jpg-melenchon,14.0
 1,2023-10-25-ifop-1084,Ifop,2023-10-24,2023-10-25,1084,2,faure,5.0
 1,2023-10-25-ifop-1084,Ifop,2023-10-24,2023-10-25,1084,2,tondelier,2.0
 1,2023-10-25-ifop-1084,Ifop,2023-10-24,2023-10-25,1084,2,attal,19.0
@@ -3769,7 +3797,7 @@ tour,sondage,institut,debut,fin,echantillon,hypothese,candidat,score
 1,2023-10-25-ifop-1084,Ifop,2023-10-24,2023-10-25,1084,3,arthaud,1.5
 1,2023-10-25-ifop-1084,Ifop,2023-10-24,2023-10-25,1084,3,poutou,1.0
 1,2023-10-25-ifop-1084,Ifop,2023-10-24,2023-10-25,1084,3,roussel,7.0
-1,2023-10-25-ifop-1084,Ifop,2023-10-24,2023-10-25,1084,3,melenchon,15.0
+1,2023-10-25-ifop-1084,Ifop,2023-10-24,2023-10-25,1084,3,fichier-jean-luc-en-mai-2026-55261894422-cropped-jpg-melenchon,15.0
 1,2023-10-25-ifop-1084,Ifop,2023-10-24,2023-10-25,1084,3,faure,5.5
 1,2023-10-25-ifop-1084,Ifop,2023-10-24,2023-10-25,1084,3,tondelier,2.0
 1,2023-10-25-ifop-1084,Ifop,2023-10-24,2023-10-25,1084,3,le-maire,18.0
@@ -3781,7 +3809,7 @@ tour,sondage,institut,debut,fin,echantillon,hypothese,candidat,score
 1,2023-10-25-ifop-1084,Ifop,2023-10-24,2023-10-25,1084,4,arthaud,1.5
 1,2023-10-25-ifop-1084,Ifop,2023-10-24,2023-10-25,1084,4,poutou,1.5
 1,2023-10-25-ifop-1084,Ifop,2023-10-24,2023-10-25,1084,4,roussel,6.0
-1,2023-10-25-ifop-1084,Ifop,2023-10-24,2023-10-25,1084,4,melenchon,15.0
+1,2023-10-25-ifop-1084,Ifop,2023-10-24,2023-10-25,1084,4,fichier-jean-luc-en-mai-2026-55261894422-cropped-jpg-melenchon,15.0
 1,2023-10-25-ifop-1084,Ifop,2023-10-24,2023-10-25,1084,4,faure,6.0
 1,2023-10-25-ifop-1084,Ifop,2023-10-24,2023-10-25,1084,4,tondelier,2.0
 1,2023-10-25-ifop-1084,Ifop,2023-10-24,2023-10-25,1084,4,darmanin,16.0
@@ -3805,7 +3833,7 @@ tour,sondage,institut,debut,fin,echantillon,hypothese,candidat,score
 1,2023-09-04-harris-interactive-2525,Harris Interactive,2023-09-01,2023-09-04,2525,1,arthaud,1.0
 1,2023-09-04-harris-interactive-2525,Harris Interactive,2023-09-01,2023-09-04,2525,1,poutou,2.0
 1,2023-09-04-harris-interactive-2525,Harris Interactive,2023-09-01,2023-09-04,2525,1,roussel,6.0
-1,2023-09-04-harris-interactive-2525,Harris Interactive,2023-09-01,2023-09-04,2525,1,melenchon,16.0
+1,2023-09-04-harris-interactive-2525,Harris Interactive,2023-09-01,2023-09-04,2525,1,fichier-jean-luc-en-mai-2026-55261894422-cropped-jpg-melenchon,16.0
 1,2023-09-04-harris-interactive-2525,Harris Interactive,2023-09-01,2023-09-04,2525,1,cazeneuve,5.0
 1,2023-09-04-harris-interactive-2525,Harris Interactive,2023-09-01,2023-09-04,2525,1,jadot,5.0
 1,2023-09-04-harris-interactive-2525,Harris Interactive,2023-09-01,2023-09-04,2525,1,philippe,22.0
@@ -3816,7 +3844,7 @@ tour,sondage,institut,debut,fin,echantillon,hypothese,candidat,score
 1,2023-09-04-harris-interactive-2525,Harris Interactive,2023-09-01,2023-09-04,2525,2,arthaud,1.0
 1,2023-09-04-harris-interactive-2525,Harris Interactive,2023-09-01,2023-09-04,2525,2,poutou,2.0
 1,2023-09-04-harris-interactive-2525,Harris Interactive,2023-09-01,2023-09-04,2525,2,roussel,6.0
-1,2023-09-04-harris-interactive-2525,Harris Interactive,2023-09-01,2023-09-04,2525,2,melenchon,16.0
+1,2023-09-04-harris-interactive-2525,Harris Interactive,2023-09-01,2023-09-04,2525,2,fichier-jean-luc-en-mai-2026-55261894422-cropped-jpg-melenchon,16.0
 1,2023-09-04-harris-interactive-2525,Harris Interactive,2023-09-01,2023-09-04,2525,2,cazeneuve,7.0
 1,2023-09-04-harris-interactive-2525,Harris Interactive,2023-09-01,2023-09-04,2525,2,jadot,5.0
 1,2023-09-04-harris-interactive-2525,Harris Interactive,2023-09-01,2023-09-04,2525,2,le-maire,16.0
@@ -3827,7 +3855,7 @@ tour,sondage,institut,debut,fin,echantillon,hypothese,candidat,score
 1,2023-09-04-harris-interactive-2525,Harris Interactive,2023-09-01,2023-09-04,2525,3,arthaud,1.0
 1,2023-09-04-harris-interactive-2525,Harris Interactive,2023-09-01,2023-09-04,2525,3,poutou,2.0
 1,2023-09-04-harris-interactive-2525,Harris Interactive,2023-09-01,2023-09-04,2525,3,roussel,6.0
-1,2023-09-04-harris-interactive-2525,Harris Interactive,2023-09-01,2023-09-04,2525,3,melenchon,16.0
+1,2023-09-04-harris-interactive-2525,Harris Interactive,2023-09-01,2023-09-04,2525,3,fichier-jean-luc-en-mai-2026-55261894422-cropped-jpg-melenchon,16.0
 1,2023-09-04-harris-interactive-2525,Harris Interactive,2023-09-01,2023-09-04,2525,3,cazeneuve,8.0
 1,2023-09-04-harris-interactive-2525,Harris Interactive,2023-09-01,2023-09-04,2525,3,jadot,6.0
 1,2023-09-04-harris-interactive-2525,Harris Interactive,2023-09-01,2023-09-04,2525,3,darmanin,14.0
@@ -3838,7 +3866,7 @@ tour,sondage,institut,debut,fin,echantillon,hypothese,candidat,score
 1,2023-09-04-harris-interactive-2525,Harris Interactive,2023-09-01,2023-09-04,2525,4,arthaud,1.0
 1,2023-09-04-harris-interactive-2525,Harris Interactive,2023-09-01,2023-09-04,2525,4,poutou,2.0
 1,2023-09-04-harris-interactive-2525,Harris Interactive,2023-09-01,2023-09-04,2525,4,roussel,5.0
-1,2023-09-04-harris-interactive-2525,Harris Interactive,2023-09-01,2023-09-04,2525,4,melenchon,16.0
+1,2023-09-04-harris-interactive-2525,Harris Interactive,2023-09-01,2023-09-04,2525,4,fichier-jean-luc-en-mai-2026-55261894422-cropped-jpg-melenchon,16.0
 1,2023-09-04-harris-interactive-2525,Harris Interactive,2023-09-01,2023-09-04,2525,4,cazeneuve,8.0
 1,2023-09-04-harris-interactive-2525,Harris Interactive,2023-09-01,2023-09-04,2525,4,jadot,7.0
 1,2023-09-04-harris-interactive-2525,Harris Interactive,2023-09-01,2023-09-04,2525,4,attal,12.0
@@ -3849,7 +3877,7 @@ tour,sondage,institut,debut,fin,echantillon,hypothese,candidat,score
 1,2023-09-04-harris-interactive-2525,Harris Interactive,2023-09-01,2023-09-04,2525,5,arthaud,1.0
 1,2023-09-04-harris-interactive-2525,Harris Interactive,2023-09-01,2023-09-04,2525,5,poutou,2.0
 1,2023-09-04-harris-interactive-2525,Harris Interactive,2023-09-01,2023-09-04,2525,5,roussel,6.0
-1,2023-09-04-harris-interactive-2525,Harris Interactive,2023-09-01,2023-09-04,2525,5,melenchon,16.0
+1,2023-09-04-harris-interactive-2525,Harris Interactive,2023-09-01,2023-09-04,2525,5,fichier-jean-luc-en-mai-2026-55261894422-cropped-jpg-melenchon,16.0
 1,2023-09-04-harris-interactive-2525,Harris Interactive,2023-09-01,2023-09-04,2525,5,cazeneuve,9.0
 1,2023-09-04-harris-interactive-2525,Harris Interactive,2023-09-01,2023-09-04,2525,5,jadot,5.0
 1,2023-09-04-harris-interactive-2525,Harris Interactive,2023-09-01,2023-09-04,2525,5,borne,11.0
@@ -3860,7 +3888,7 @@ tour,sondage,institut,debut,fin,echantillon,hypothese,candidat,score
 1,2023-09-04-harris-interactive-2525,Harris Interactive,2023-09-01,2023-09-04,2525,6,arthaud,1.0
 1,2023-09-04-harris-interactive-2525,Harris Interactive,2023-09-01,2023-09-04,2525,6,poutou,2.0
 1,2023-09-04-harris-interactive-2525,Harris Interactive,2023-09-01,2023-09-04,2525,6,roussel,6.0
-1,2023-09-04-harris-interactive-2525,Harris Interactive,2023-09-01,2023-09-04,2525,6,melenchon,17.0
+1,2023-09-04-harris-interactive-2525,Harris Interactive,2023-09-01,2023-09-04,2525,6,fichier-jean-luc-en-mai-2026-55261894422-cropped-jpg-melenchon,17.0
 1,2023-09-04-harris-interactive-2525,Harris Interactive,2023-09-01,2023-09-04,2525,6,cazeneuve,9.0
 1,2023-09-04-harris-interactive-2525,Harris Interactive,2023-09-01,2023-09-04,2525,6,jadot,6.0
 1,2023-09-04-harris-interactive-2525,Harris Interactive,2023-09-01,2023-09-04,2525,6,castex,9.0
@@ -3871,7 +3899,7 @@ tour,sondage,institut,debut,fin,echantillon,hypothese,candidat,score
 1,2023-09-04-harris-interactive-2525,Harris Interactive,2023-09-01,2023-09-04,2525,7,arthaud,1.0
 1,2023-09-04-harris-interactive-2525,Harris Interactive,2023-09-01,2023-09-04,2525,7,poutou,2.0
 1,2023-09-04-harris-interactive-2525,Harris Interactive,2023-09-01,2023-09-04,2525,7,roussel,6.0
-1,2023-09-04-harris-interactive-2525,Harris Interactive,2023-09-01,2023-09-04,2525,7,melenchon,16.0
+1,2023-09-04-harris-interactive-2525,Harris Interactive,2023-09-01,2023-09-04,2525,7,fichier-jean-luc-en-mai-2026-55261894422-cropped-jpg-melenchon,16.0
 1,2023-09-04-harris-interactive-2525,Harris Interactive,2023-09-01,2023-09-04,2525,7,cazeneuve,10.0
 1,2023-09-04-harris-interactive-2525,Harris Interactive,2023-09-01,2023-09-04,2525,7,jadot,6.0
 1,2023-09-04-harris-interactive-2525,Harris Interactive,2023-09-01,2023-09-04,2525,7,bayrou,8.0
@@ -3882,7 +3910,7 @@ tour,sondage,institut,debut,fin,echantillon,hypothese,candidat,score
 1,2023-09-04-harris-interactive-2525,Harris Interactive,2023-09-01,2023-09-04,2525,8,arthaud,1.0
 1,2023-09-04-harris-interactive-2525,Harris Interactive,2023-09-01,2023-09-04,2525,8,poutou,2.0
 1,2023-09-04-harris-interactive-2525,Harris Interactive,2023-09-01,2023-09-04,2525,8,roussel,6.0
-1,2023-09-04-harris-interactive-2525,Harris Interactive,2023-09-01,2023-09-04,2525,8,melenchon,17.0
+1,2023-09-04-harris-interactive-2525,Harris Interactive,2023-09-01,2023-09-04,2525,8,fichier-jean-luc-en-mai-2026-55261894422-cropped-jpg-melenchon,17.0
 1,2023-09-04-harris-interactive-2525,Harris Interactive,2023-09-01,2023-09-04,2525,8,cazeneuve,10.0
 1,2023-09-04-harris-interactive-2525,Harris Interactive,2023-09-01,2023-09-04,2525,8,jadot,7.0
 1,2023-09-04-harris-interactive-2525,Harris Interactive,2023-09-01,2023-09-04,2525,8,braun-pivet,5.0
@@ -3892,7 +3920,7 @@ tour,sondage,institut,debut,fin,echantillon,hypothese,candidat,score
 1,2023-09-04-harris-interactive-2525,Harris Interactive,2023-09-01,2023-09-04,2525,8,zemmour,6.0
 1,2023-04-13-opinionway-965,OpinionWay,2023-04-12,2023-04-13,965,1,arthaud,1.0
 1,2023-04-13-opinionway-965,OpinionWay,2023-04-12,2023-04-13,965,1,poutou,3.0
-1,2023-04-13-opinionway-965,OpinionWay,2023-04-12,2023-04-13,965,1,melenchon,17.0
+1,2023-04-13-opinionway-965,OpinionWay,2023-04-12,2023-04-13,965,1,fichier-jean-luc-en-mai-2026-55261894422-cropped-jpg-melenchon,17.0
 1,2023-04-13-opinionway-965,OpinionWay,2023-04-12,2023-04-13,965,1,faure,6.0
 1,2023-04-13-opinionway-965,OpinionWay,2023-04-12,2023-04-13,965,1,rousseau,2.0
 1,2023-04-13-opinionway-965,OpinionWay,2023-04-12,2023-04-13,965,1,philippe,32.0
@@ -3902,7 +3930,7 @@ tour,sondage,institut,debut,fin,echantillon,hypothese,candidat,score
 1,2023-04-07-harris-interactive-1320,Harris Interactive,2023-04-06,2023-04-07,1320,1,arthaud,1.0
 1,2023-04-07-harris-interactive-1320,Harris Interactive,2023-04-06,2023-04-07,1320,1,poutou,2.0
 1,2023-04-07-harris-interactive-1320,Harris Interactive,2023-04-06,2023-04-07,1320,1,roussel,4.0
-1,2023-04-07-harris-interactive-1320,Harris Interactive,2023-04-06,2023-04-07,1320,1,melenchon,16.0
+1,2023-04-07-harris-interactive-1320,Harris Interactive,2023-04-06,2023-04-07,1320,1,fichier-jean-luc-en-mai-2026-55261894422-cropped-jpg-melenchon,16.0
 1,2023-04-07-harris-interactive-1320,Harris Interactive,2023-04-06,2023-04-07,1320,1,cazeneuve,5.0
 1,2023-04-07-harris-interactive-1320,Harris Interactive,2023-04-06,2023-04-07,1320,1,jadot,4.0
 1,2023-04-07-harris-interactive-1320,Harris Interactive,2023-04-06,2023-04-07,1320,1,philippe,24.0
@@ -3913,7 +3941,7 @@ tour,sondage,institut,debut,fin,echantillon,hypothese,candidat,score
 1,2023-04-07-harris-interactive-1320,Harris Interactive,2023-04-06,2023-04-07,1320,2,arthaud,1.0
 1,2023-04-07-harris-interactive-1320,Harris Interactive,2023-04-06,2023-04-07,1320,2,poutou,2.0
 1,2023-04-07-harris-interactive-1320,Harris Interactive,2023-04-06,2023-04-07,1320,2,roussel,5.0
-1,2023-04-07-harris-interactive-1320,Harris Interactive,2023-04-06,2023-04-07,1320,2,melenchon,18.0
+1,2023-04-07-harris-interactive-1320,Harris Interactive,2023-04-06,2023-04-07,1320,2,fichier-jean-luc-en-mai-2026-55261894422-cropped-jpg-melenchon,18.0
 1,2023-04-07-harris-interactive-1320,Harris Interactive,2023-04-06,2023-04-07,1320,2,cazeneuve,7.0
 1,2023-04-07-harris-interactive-1320,Harris Interactive,2023-04-06,2023-04-07,1320,2,jadot,5.0
 1,2023-04-07-harris-interactive-1320,Harris Interactive,2023-04-06,2023-04-07,1320,2,le-maire,16.0
@@ -3924,7 +3952,7 @@ tour,sondage,institut,debut,fin,echantillon,hypothese,candidat,score
 1,2023-04-07-harris-interactive-1320,Harris Interactive,2023-04-06,2023-04-07,1320,3,arthaud,1.0
 1,2023-04-07-harris-interactive-1320,Harris Interactive,2023-04-06,2023-04-07,1320,3,poutou,2.0
 1,2023-04-07-harris-interactive-1320,Harris Interactive,2023-04-06,2023-04-07,1320,3,roussel,5.0
-1,2023-04-07-harris-interactive-1320,Harris Interactive,2023-04-06,2023-04-07,1320,3,melenchon,19.0
+1,2023-04-07-harris-interactive-1320,Harris Interactive,2023-04-06,2023-04-07,1320,3,fichier-jean-luc-en-mai-2026-55261894422-cropped-jpg-melenchon,19.0
 1,2023-04-07-harris-interactive-1320,Harris Interactive,2023-04-06,2023-04-07,1320,3,cazeneuve,8.0
 1,2023-04-07-harris-interactive-1320,Harris Interactive,2023-04-06,2023-04-07,1320,3,jadot,5.0
 1,2023-04-07-harris-interactive-1320,Harris Interactive,2023-04-06,2023-04-07,1320,3,darmanin,10.0
@@ -3935,7 +3963,7 @@ tour,sondage,institut,debut,fin,echantillon,hypothese,candidat,score
 1,2023-04-07-harris-interactive-1320,Harris Interactive,2023-04-06,2023-04-07,1320,4,arthaud,1.0
 1,2023-04-07-harris-interactive-1320,Harris Interactive,2023-04-06,2023-04-07,1320,4,poutou,2.0
 1,2023-04-07-harris-interactive-1320,Harris Interactive,2023-04-06,2023-04-07,1320,4,roussel,4.0
-1,2023-04-07-harris-interactive-1320,Harris Interactive,2023-04-06,2023-04-07,1320,4,melenchon,17.0
+1,2023-04-07-harris-interactive-1320,Harris Interactive,2023-04-06,2023-04-07,1320,4,fichier-jean-luc-en-mai-2026-55261894422-cropped-jpg-melenchon,17.0
 1,2023-04-07-harris-interactive-1320,Harris Interactive,2023-04-06,2023-04-07,1320,4,delga,3.0
 1,2023-04-07-harris-interactive-1320,Harris Interactive,2023-04-06,2023-04-07,1320,4,jadot,4.0
 1,2023-04-07-harris-interactive-1320,Harris Interactive,2023-04-06,2023-04-07,1320,4,philippe,24.0
@@ -3946,7 +3974,7 @@ tour,sondage,institut,debut,fin,echantillon,hypothese,candidat,score
 1,2023-03-31-ifop-1105,Ifop,2023-03-30,2023-03-31,1105,1,arthaud,1.0
 1,2023-03-31-ifop-1105,Ifop,2023-03-30,2023-03-31,1105,1,poutou,2.5
 1,2023-03-31-ifop-1105,Ifop,2023-03-30,2023-03-31,1105,1,roussel,5.0
-1,2023-03-31-ifop-1105,Ifop,2023-03-30,2023-03-31,1105,1,melenchon,17.0
+1,2023-03-31-ifop-1105,Ifop,2023-03-30,2023-03-31,1105,1,fichier-jean-luc-en-mai-2026-55261894422-cropped-jpg-melenchon,17.0
 1,2023-03-31-ifop-1105,Ifop,2023-03-30,2023-03-31,1105,1,faure,3.0
 1,2023-03-31-ifop-1105,Ifop,2023-03-30,2023-03-31,1105,1,tondelier,1.0
 1,2023-03-31-ifop-1105,Ifop,2023-03-30,2023-03-31,1105,1,philippe,26.0
@@ -3957,7 +3985,7 @@ tour,sondage,institut,debut,fin,echantillon,hypothese,candidat,score
 1,2023-03-31-ifop-1105,Ifop,2023-03-30,2023-03-31,1105,1,zemmour,6.0
 1,2023-03-31-ifop-1105,Ifop,2023-03-30,2023-03-31,1105,2,arthaud,1.0
 1,2023-03-31-ifop-1105,Ifop,2023-03-30,2023-03-31,1105,2,poutou,2.5
-1,2023-03-31-ifop-1105,Ifop,2023-03-30,2023-03-31,1105,2,melenchon,22.0
+1,2023-03-31-ifop-1105,Ifop,2023-03-30,2023-03-31,1105,2,fichier-jean-luc-en-mai-2026-55261894422-cropped-jpg-melenchon,22.0
 1,2023-03-31-ifop-1105,Ifop,2023-03-30,2023-03-31,1105,2,philippe,28.0
 1,2023-03-31-ifop-1105,Ifop,2023-03-30,2023-03-31,1105,2,wauquiez,4.0
 1,2023-03-31-ifop-1105,Ifop,2023-03-30,2023-03-31,1105,2,lassalle,2.5
@@ -3967,7 +3995,7 @@ tour,sondage,institut,debut,fin,echantillon,hypothese,candidat,score
 1,2023-03-31-ifop-1105,Ifop,2023-03-30,2023-03-31,1105,3,arthaud,1.0
 1,2023-03-31-ifop-1105,Ifop,2023-03-30,2023-03-31,1105,3,poutou,2.5
 1,2023-03-31-ifop-1105,Ifop,2023-03-30,2023-03-31,1105,3,roussel,6.0
-1,2023-03-31-ifop-1105,Ifop,2023-03-30,2023-03-31,1105,3,melenchon,20.0
+1,2023-03-31-ifop-1105,Ifop,2023-03-30,2023-03-31,1105,3,fichier-jean-luc-en-mai-2026-55261894422-cropped-jpg-melenchon,20.0
 1,2023-03-31-ifop-1105,Ifop,2023-03-30,2023-03-31,1105,3,faure,2.0
 1,2023-03-31-ifop-1105,Ifop,2023-03-30,2023-03-31,1105,3,tondelier,1.0
 1,2023-03-31-ifop-1105,Ifop,2023-03-30,2023-03-31,1105,3,le-maire,18.0
@@ -3979,7 +4007,7 @@ tour,sondage,institut,debut,fin,echantillon,hypothese,candidat,score
 1,2023-03-31-ifop-1105,Ifop,2023-03-30,2023-03-31,1105,4,arthaud,0.5
 1,2023-03-31-ifop-1105,Ifop,2023-03-30,2023-03-31,1105,4,poutou,2.5
 1,2023-03-31-ifop-1105,Ifop,2023-03-30,2023-03-31,1105,4,roussel,5.0
-1,2023-03-31-ifop-1105,Ifop,2023-03-30,2023-03-31,1105,4,melenchon,20.0
+1,2023-03-31-ifop-1105,Ifop,2023-03-30,2023-03-31,1105,4,fichier-jean-luc-en-mai-2026-55261894422-cropped-jpg-melenchon,20.0
 1,2023-03-31-ifop-1105,Ifop,2023-03-30,2023-03-31,1105,4,faure,3.0
 1,2023-03-31-ifop-1105,Ifop,2023-03-30,2023-03-31,1105,4,tondelier,2.0
 1,2023-03-31-ifop-1105,Ifop,2023-03-30,2023-03-31,1105,4,darmanin,11.0
@@ -3991,7 +4019,7 @@ tour,sondage,institut,debut,fin,echantillon,hypothese,candidat,score
 1,2023-03-31-ifop-1105,Ifop,2023-03-30,2023-03-31,1105,5,arthaud,1.0
 1,2023-03-31-ifop-1105,Ifop,2023-03-30,2023-03-31,1105,5,poutou,1.5
 1,2023-03-31-ifop-1105,Ifop,2023-03-30,2023-03-31,1105,5,roussel,6.5
-1,2023-03-31-ifop-1105,Ifop,2023-03-30,2023-03-31,1105,5,melenchon,20.0
+1,2023-03-31-ifop-1105,Ifop,2023-03-30,2023-03-31,1105,5,fichier-jean-luc-en-mai-2026-55261894422-cropped-jpg-melenchon,20.0
 1,2023-03-31-ifop-1105,Ifop,2023-03-30,2023-03-31,1105,5,faure,2.0
 1,2023-03-31-ifop-1105,Ifop,2023-03-30,2023-03-31,1105,5,tondelier,1.0
 1,2023-03-31-ifop-1105,Ifop,2023-03-30,2023-03-31,1105,5,bayrou,9.0
@@ -4000,6 +4028,8 @@ tour,sondage,institut,debut,fin,echantillon,hypothese,candidat,score
 1,2023-03-31-ifop-1105,Ifop,2023-03-30,2023-03-31,1105,5,dupont-aignan,3.0
 1,2023-03-31-ifop-1105,Ifop,2023-03-30,2023-03-31,1105,5,le-pen,36.0
 1,2023-03-31-ifop-1105,Ifop,2023-03-30,2023-03-31,1105,5,zemmour,7.0
+2,2026-12-03-odoxa-1302,Odoxa,2026-12-02,2026-12-03,1302,le-pen / philippe,le-pen,53.5
+2,2026-12-03-odoxa-1302,Odoxa,2026-12-02,2026-12-03,1302,le-pen / philippe,philippe,46.5
 2,2026-11-30-ifop-1694,Ifop,2026-11-27,2026-11-30,1694,le-pen / philippe,le-pen,57.0
 2,2026-11-30-ifop-1694,Ifop,2026-11-27,2026-11-30,1694,le-pen / philippe,philippe,43.0
 2,2026-11-26-opinonway-912,OpinonWay,2026-11-25,2026-11-26,912,le-pen / philippe,le-pen,59.0
@@ -4064,6 +4094,8 @@ tour,sondage,institut,debut,fin,echantillon,hypothese,candidat,score
 2,2024-04-18-ifop-1090,Ifop,2024-04-16,2024-04-18,1090,le-pen / philippe,philippe,49.0
 2,2024-02-01-ifop-1081,Ifop,2024-01-31,2024-02-01,1081,le-pen / philippe,le-pen,50.0
 2,2024-02-01-ifop-1081,Ifop,2024-01-31,2024-02-01,1081,le-pen / philippe,philippe,50.0
+2,2026-12-03-odoxa-1302,Odoxa,2026-12-02,2026-12-03,1302,le-pen / melenchon,le-pen,64.0
+2,2026-12-03-odoxa-1302,Odoxa,2026-12-02,2026-12-03,1302,le-pen / melenchon,melenchon,36.0
 2,2026-12-03-harris-interactive-2103,Harris Interactive,2026-12-02,2026-12-03,2103,le-pen / melenchon,le-pen,69.0
 2,2026-12-03-harris-interactive-2103,Harris Interactive,2026-12-02,2026-12-03,2103,le-pen / melenchon,melenchon,31.0
 2,2026-11-30-ifop-1694,Ifop,2026-11-27,2026-11-30,1694,le-pen / melenchon,le-pen,68.0
@@ -4162,6 +4194,8 @@ tour,sondage,institut,debut,fin,echantillon,hypothese,candidat,score
 2,2024-04-18-ifop-1093,Ifop,2024-04-16,2024-04-18,1093,attal / le-pen,le-pen,53.0
 2,2024-02-01-ifop-1081,Ifop,2024-01-31,2024-02-01,1081,attal / le-pen,attal,49.0
 2,2024-02-01-ifop-1081,Ifop,2024-01-31,2024-02-01,1081,attal / le-pen,le-pen,51.0
+2,2026-12-03-odoxa-2103,Odoxa,2026-12-02,2026-12-03,2103,glucksmann / le-pen,glucksmann,46.0
+2,2026-12-03-odoxa-2103,Odoxa,2026-12-02,2026-12-03,2103,glucksmann / le-pen,le-pen,54.0
 2,2026-11-30-ifop-1694,Ifop,2026-11-27,2026-11-30,1694,glucksmann / le-pen,glucksmann,41.0
 2,2026-11-30-ifop-1694,Ifop,2026-11-27,2026-11-30,1694,glucksmann / le-pen,le-pen,59.0
 2,2026-11-26-opinonway-912,OpinonWay,2026-11-25,2026-11-26,912,glucksmann / le-pen,glucksmann,42.0
@@ -4220,6 +4254,14 @@ tour,sondage,institut,debut,fin,echantillon,hypothese,candidat,score
 2,2026-09-21-yougov-1103,YouGov,2026-09-17,2026-09-21,1103,hollande / le-pen,le-pen,56.0
 2,2026-08-25-ifop-1598,Ifop,2026-08-24,2026-08-25,1598,hollande / le-pen,hollande,46.0
 2,2026-08-25-ifop-1598,Ifop,2026-08-24,2026-08-25,1598,hollande / le-pen,le-pen,54.0
+2,2026-12-03-odoxa-1302,Odoxa,2026-12-02,2026-12-03,1302,le-pen / lisnard,le-pen,47.0
+2,2026-12-03-odoxa-1302,Odoxa,2026-12-02,2026-12-03,1302,le-pen / lisnard,lisnard,53.0
+2,2026-12-03-harris-interactive-2103,Harris Interactive,2026-12-02,2026-12-03,2103,le-pen / lisnard,le-pen,50.0
+2,2026-12-03-harris-interactive-2103,Harris Interactive,2026-12-02,2026-12-03,2103,le-pen / lisnard,lisnard,50.0
+2,2026-11-30-ifop-1694,Ifop,2026-11-27,2026-11-30,1694,le-pen / lisnard,le-pen,53.0
+2,2026-11-30-ifop-1694,Ifop,2026-11-27,2026-11-30,1694,le-pen / lisnard,lisnard,47.0
+2,2026-11-26-opinonway-912,OpinonWay,2026-11-25,2026-11-26,912,le-pen / lisnard,le-pen,55.0
+2,2026-11-26-opinonway-912,OpinonWay,2026-11-25,2026-11-26,912,le-pen / lisnard,lisnard,45.0
 2,2026-11-30-ifop-1694,Ifop,2026-11-27,2026-11-30,1694,le-pen / retailleau,le-pen,61.0
 2,2026-11-30-ifop-1694,Ifop,2026-11-27,2026-11-30,1694,le-pen / retailleau,retailleau,39.0
 2,2026-08-25-ifop-1598,Ifop,2026-08-24,2026-08-25,1598,le-pen / retailleau,le-pen,58.0
@@ -4244,12 +4286,6 @@ tour,sondage,institut,debut,fin,echantillon,hypothese,candidat,score
 2,2025-11-20-odoxa-689,Odoxa,2025-11-19,2025-11-20,689,bardella / melenchon,melenchon,26.0
 2,2025-04-18-ifop-9128,Ifop,2025-04-11,2025-04-18,9128,bardella / melenchon,bardella,67.0
 2,2025-04-18-ifop-9128,Ifop,2025-04-11,2025-04-18,9128,bardella / melenchon,melenchon,33.0
-2,2026-12-03-harris-interactive-2103,Harris Interactive,2026-12-02,2026-12-03,2103,le-pen / lisnard,le-pen,50.0
-2,2026-12-03-harris-interactive-2103,Harris Interactive,2026-12-02,2026-12-03,2103,le-pen / lisnard,lisnard,50.0
-2,2026-11-30-ifop-1694,Ifop,2026-11-27,2026-11-30,1694,le-pen / lisnard,le-pen,53.0
-2,2026-11-30-ifop-1694,Ifop,2026-11-27,2026-11-30,1694,le-pen / lisnard,lisnard,47.0
-2,2026-11-26-opinonway-912,OpinonWay,2026-11-25,2026-11-26,912,le-pen / lisnard,le-pen,55.0
-2,2026-11-26-opinonway-912,OpinonWay,2026-11-25,2026-11-26,912,le-pen / lisnard,lisnard,45.0
 2,2026-11-17-yougov-952,YouGov,2026-11-12,2026-11-17,952,melenchon / philippe,melenchon,39.0
 2,2026-11-17-yougov-952,YouGov,2026-11-12,2026-11-17,952,melenchon / philippe,philippe,61.0
 2,2026-10-15-yougov-1094,YouGov,2026-10-12,2026-10-15,1094,melenchon / philippe,melenchon,34.0

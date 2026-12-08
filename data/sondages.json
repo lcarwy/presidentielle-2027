@@ -1,10 +1,10 @@
 {
- "mis_a_jour": "2026-12-07T15:11:47+00:00",
+ "mis_a_jour": "2026-12-08T16:38:42+00:00",
  "source": {
   "nom": "Wikipédia — Liste de sondages sur l'élection présidentielle française de 2027",
   "url": "https://fr.wikipedia.org/wiki/Liste_de_sondages_sur_l%27%C3%A9lection_pr%C3%A9sidentielle_fran%C3%A7aise_de_2027",
-  "revision": 242040868,
-  "revision_date": "2026-12-07T14:37:56Z",
+  "revision": 242065178,
+  "revision_date": "2026-12-08T09:35:52Z",
   "licence": "CC BY-SA 4.0"
  },
  "election": {
@@ -12,6 +12,50 @@
   "second_tour": "2027-05-02"
  },
  "sondages": [
+  {
+   "id": "2026-12-03-odoxa-1032",
+   "institut": "Odoxa",
+   "debut": "2026-12-02",
+   "fin": "2026-12-03",
+   "echantillon": 1032,
+   "notice": "https://www.odoxa.fr/sondage/aujourdhui-david-lisnard-battrait-marine-le-pen-au-second-tour/",
+   "hypotheses": [
+    {
+     "arthaud": 0.5,
+     "melenchon": 19.5,
+     "roussel": 1.0,
+     "tondelier": 2.0,
+     "glucksmann": 11.5,
+     "philippe": 9.0,
+     "lisnard": 17.5,
+     "dupont-aignan": 2.0,
+     "le-pen": 30.5,
+     "zemmour": 3.5
+    },
+    {
+     "arthaud": 1.0,
+     "melenchon": 21.0,
+     "roussel": 1.0,
+     "tondelier": 1.5,
+     "glucksmann": 13.0,
+     "philippe": 15.5,
+     "dupont-aignan": 2.0,
+     "le-pen": 37.0,
+     "zemmour": 5.0
+    },
+    {
+     "arthaud": 1.0,
+     "melenchon": 21.0,
+     "roussel": 1.0,
+     "tondelier": 1.5,
+     "glucksmann": 14.0,
+     "lisnard": 20.0,
+     "dupont-aignan": 2.0,
+     "le-pen": 31.5,
+     "zemmour": 4.5
+    }
+   ]
+  },
   {
    "id": "2026-12-03-ipsos-12490",
    "institut": "Ipsos",
@@ -3152,7 +3196,7 @@
    "hypotheses": [
     {
      "arthaud": 0.5,
-     "melenchon": 13.0,
+     "fichier-jean-luc-en-mai-2026-55261894422-cropped-jpg-melenchon": 13.0,
      "roussel": 3.0,
      "tondelier": 2.5,
      "glucksmann": 9.0,
@@ -3165,7 +3209,7 @@
     },
     {
      "arthaud": 0.5,
-     "melenchon": 13.0,
+     "fichier-jean-luc-en-mai-2026-55261894422-cropped-jpg-melenchon": 13.0,
      "roussel": 3.0,
      "tondelier": 3.5,
      "glucksmann": 10.0,
@@ -3177,7 +3221,7 @@
     },
     {
      "arthaud": 0.5,
-     "melenchon": 13.0,
+     "fichier-jean-luc-en-mai-2026-55261894422-cropped-jpg-melenchon": 13.0,
      "roussel": 2.5,
      "tondelier": 3.5,
      "glucksmann": 11.0,
@@ -3189,7 +3233,7 @@
     },
     {
      "arthaud": 1.0,
-     "melenchon": 12.0,
+     "fichier-jean-luc-en-mai-2026-55261894422-cropped-jpg-melenchon": 12.0,
      "roussel": 3.0,
      "tondelier": 4.0,
      "glucksmann": 9.0,
@@ -3201,7 +3245,7 @@
     },
     {
      "arthaud": 1.0,
-     "melenchon": 13.0,
+     "fichier-jean-luc-en-mai-2026-55261894422-cropped-jpg-melenchon": 13.0,
      "roussel": 3.0,
      "tondelier": 3.0,
      "glucksmann": 11.0,
@@ -3213,7 +3257,7 @@
     },
     {
      "arthaud": 1.5,
-     "melenchon": 15.0,
+     "fichier-jean-luc-en-mai-2026-55261894422-cropped-jpg-melenchon": 15.0,
      "hollande": 9.0,
      "philippe": 21.0,
      "retailleau": 10.0,
@@ -3223,7 +3267,7 @@
     },
     {
      "arthaud": 1.5,
-     "melenchon": 14.0,
+     "fichier-jean-luc-en-mai-2026-55261894422-cropped-jpg-melenchon": 14.0,
      "glucksmann": 11.0,
      "philippe": 20.0,
      "retailleau": 11.0,
@@ -3233,7 +3277,7 @@
     },
     {
      "arthaud": 1.0,
-     "melenchon": 13.0,
+     "fichier-jean-luc-en-mai-2026-55261894422-cropped-jpg-melenchon": 13.0,
      "roussel": 2.5,
      "tondelier": 3.5,
      "glucksmann": 8.0,
@@ -3255,7 +3299,7 @@
    "hypotheses": [
     {
      "arthaud": 1.0,
-     "melenchon": 16.0,
+     "fichier-jean-luc-en-mai-2026-55261894422-cropped-jpg-melenchon": 16.0,
      "glucksmann": 16.0,
      "philippe": 19.0,
      "retailleau": 9.0,
@@ -3265,7 +3309,7 @@
     },
     {
      "arthaud": 1.0,
-     "melenchon": 16.0,
+     "fichier-jean-luc-en-mai-2026-55261894422-cropped-jpg-melenchon": 16.0,
      "glucksmann": 16.0,
      "philippe": 19.0,
      "retailleau": 9.0,
@@ -3275,7 +3319,7 @@
     },
     {
      "arthaud": 1.0,
-     "melenchon": 13.0,
+     "fichier-jean-luc-en-mai-2026-55261894422-cropped-jpg-melenchon": 13.0,
      "roussel": 3.0,
      "tondelier": 5.0,
      "glucksmann": 13.0,
@@ -3287,7 +3331,7 @@
     },
     {
      "arthaud": 1.0,
-     "melenchon": 13.0,
+     "fichier-jean-luc-en-mai-2026-55261894422-cropped-jpg-melenchon": 13.0,
      "roussel": 3.0,
      "tondelier": 5.0,
      "glucksmann": 13.0,
@@ -3299,7 +3343,7 @@
     },
     {
      "arthaud": 1.0,
-     "melenchon": 13.0,
+     "fichier-jean-luc-en-mai-2026-55261894422-cropped-jpg-melenchon": 13.0,
      "roussel": 4.0,
      "tondelier": 4.0,
      "glucksmann": 14.0,
@@ -3311,7 +3355,7 @@
     },
     {
      "arthaud": 1.0,
-     "melenchon": 13.0,
+     "fichier-jean-luc-en-mai-2026-55261894422-cropped-jpg-melenchon": 13.0,
      "roussel": 4.0,
      "tondelier": 4.0,
      "glucksmann": 14.0,
@@ -3333,7 +3377,7 @@
    "hypotheses": [
     {
      "arthaud": 1.0,
-     "melenchon": 13.0,
+     "fichier-jean-luc-en-mai-2026-55261894422-cropped-jpg-melenchon": 13.0,
      "roussel": 3.0,
      "tondelier": 4.0,
      "glucksmann": 11.0,
@@ -3346,7 +3390,7 @@
     },
     {
      "arthaud": 1.0,
-     "melenchon": 13.0,
+     "fichier-jean-luc-en-mai-2026-55261894422-cropped-jpg-melenchon": 13.0,
      "roussel": 3.0,
      "tondelier": 4.0,
      "glucksmann": 11.0,
@@ -3359,7 +3403,7 @@
     },
     {
      "arthaud": 1.0,
-     "melenchon": 13.5,
+     "fichier-jean-luc-en-mai-2026-55261894422-cropped-jpg-melenchon": 13.5,
      "roussel": 4.0,
      "tondelier": 4.0,
      "hollande": 7.0,
@@ -3372,7 +3416,7 @@
     },
     {
      "arthaud": 1.0,
-     "melenchon": 13.5,
+     "fichier-jean-luc-en-mai-2026-55261894422-cropped-jpg-melenchon": 13.5,
      "roussel": 4.0,
      "tondelier": 4.0,
      "hollande": 7.0,
@@ -3385,7 +3429,7 @@
     },
     {
      "arthaud": 1.0,
-     "melenchon": 13.0,
+     "fichier-jean-luc-en-mai-2026-55261894422-cropped-jpg-melenchon": 13.0,
      "roussel": 3.0,
      "tondelier": 4.0,
      "glucksmann": 14.0,
@@ -3397,7 +3441,7 @@
     },
     {
      "arthaud": 1.0,
-     "melenchon": 13.0,
+     "fichier-jean-luc-en-mai-2026-55261894422-cropped-jpg-melenchon": 13.0,
      "roussel": 3.0,
      "tondelier": 4.0,
      "glucksmann": 13.0,
@@ -3409,7 +3453,7 @@
     },
     {
      "arthaud": 1.0,
-     "melenchon": 13.5,
+     "fichier-jean-luc-en-mai-2026-55261894422-cropped-jpg-melenchon": 13.5,
      "roussel": 3.5,
      "tondelier": 5.0,
      "hollande": 8.0,
@@ -3421,7 +3465,7 @@
     },
     {
      "arthaud": 1.0,
-     "melenchon": 13.5,
+     "fichier-jean-luc-en-mai-2026-55261894422-cropped-jpg-melenchon": 13.5,
      "roussel": 4.0,
      "tondelier": 5.0,
      "hollande": 7.5,
@@ -3443,7 +3487,7 @@
    "hypotheses": [
     {
      "arthaud": 0.5,
-     "melenchon": 13.0,
+     "fichier-jean-luc-en-mai-2026-55261894422-cropped-jpg-melenchon": 13.0,
      "roussel": 2.5,
      "tondelier": 4.0,
      "glucksmann": 9.0,
@@ -3456,7 +3500,7 @@
     },
     {
      "arthaud": 0.5,
-     "melenchon": 13.0,
+     "fichier-jean-luc-en-mai-2026-55261894422-cropped-jpg-melenchon": 13.0,
      "roussel": 3.5,
      "tondelier": 4.0,
      "glucksmann": 10.0,
@@ -3469,7 +3513,7 @@
     },
     {
      "arthaud": 0.5,
-     "melenchon": 13.0,
+     "fichier-jean-luc-en-mai-2026-55261894422-cropped-jpg-melenchon": 13.0,
      "roussel": 3.0,
      "tondelier": 4.0,
      "glucksmann": 11.0,
@@ -3482,7 +3526,7 @@
     },
     {
      "arthaud": 0.5,
-     "melenchon": 13.0,
+     "fichier-jean-luc-en-mai-2026-55261894422-cropped-jpg-melenchon": 13.0,
      "roussel": 3.0,
      "tondelier": 4.0,
      "glucksmann": 11.0,
@@ -3495,7 +3539,7 @@
     },
     {
      "arthaud": 0.5,
-     "melenchon": 13.0,
+     "fichier-jean-luc-en-mai-2026-55261894422-cropped-jpg-melenchon": 13.0,
      "roussel": 3.0,
      "tondelier": 3.5,
      "glucksmann": 11.5,
@@ -3508,7 +3552,7 @@
     },
     {
      "arthaud": 0.5,
-     "melenchon": 14.0,
+     "fichier-jean-luc-en-mai-2026-55261894422-cropped-jpg-melenchon": 14.0,
      "roussel": 4.0,
      "tondelier": 5.0,
      "hollande": 8.0,
@@ -3520,7 +3564,7 @@
     },
     {
      "arthaud": 1.0,
-     "melenchon": 13.5,
+     "fichier-jean-luc-en-mai-2026-55261894422-cropped-jpg-melenchon": 13.5,
      "roussel": 3.5,
      "tondelier": 5.0,
      "hollande": 8.0,
@@ -3532,7 +3576,7 @@
     },
     {
      "arthaud": 0.5,
-     "melenchon": 12.5,
+     "fichier-jean-luc-en-mai-2026-55261894422-cropped-jpg-melenchon": 12.5,
      "roussel": 3.0,
      "tondelier": 4.0,
      "glucksmann": 9.0,
@@ -3544,7 +3588,7 @@
     },
     {
      "arthaud": 0.5,
-     "melenchon": 13.5,
+     "fichier-jean-luc-en-mai-2026-55261894422-cropped-jpg-melenchon": 13.5,
      "roussel": 6.0,
      "tondelier": 4.0,
      "faure": 4.0,
@@ -3556,7 +3600,7 @@
     },
     {
      "arthaud": 1.5,
-     "melenchon": 15.0,
+     "fichier-jean-luc-en-mai-2026-55261894422-cropped-jpg-melenchon": 15.0,
      "hollande": 11.0,
      "philippe": 22.0,
      "retailleau": 10.0,
@@ -3566,7 +3610,7 @@
     },
     {
      "arthaud": 1.0,
-     "melenchon": 15.0,
+     "fichier-jean-luc-en-mai-2026-55261894422-cropped-jpg-melenchon": 15.0,
      "glucksmann": 12.0,
      "philippe": 22.0,
      "retailleau": 10.0,
@@ -3586,7 +3630,7 @@
    "hypotheses": [
     {
      "arthaud": 1.0,
-     "melenchon": 15.0,
+     "fichier-jean-luc-en-mai-2026-55261894422-cropped-jpg-melenchon": 15.0,
      "roussel": 3.0,
      "tondelier": 3.0,
      "glucksmann": 10.0,
@@ -3598,7 +3642,7 @@
     },
     {
      "arthaud": 1.0,
-     "melenchon": 15.0,
+     "fichier-jean-luc-en-mai-2026-55261894422-cropped-jpg-melenchon": 15.0,
      "roussel": 4.0,
      "tondelier": 3.0,
      "glucksmann": 11.0,
@@ -3610,7 +3654,7 @@
     },
     {
      "arthaud": 1.0,
-     "melenchon": 14.0,
+     "fichier-jean-luc-en-mai-2026-55261894422-cropped-jpg-melenchon": 14.0,
      "roussel": 3.0,
      "tondelier": 3.0,
      "glucksmann": 11.0,
@@ -3622,7 +3666,7 @@
     },
     {
      "arthaud": 1.0,
-     "melenchon": 15.0,
+     "fichier-jean-luc-en-mai-2026-55261894422-cropped-jpg-melenchon": 15.0,
      "roussel": 4.0,
      "tondelier": 3.0,
      "glucksmann": 11.0,
@@ -3634,7 +3678,7 @@
     },
     {
      "arthaud": 1.0,
-     "melenchon": 14.0,
+     "fichier-jean-luc-en-mai-2026-55261894422-cropped-jpg-melenchon": 14.0,
      "roussel": 3.0,
      "tondelier": 3.0,
      "glucksmann": 10.0,
@@ -3657,7 +3701,7 @@
    "hypotheses": [
     {
      "arthaud": 0.5,
-     "melenchon": 16.0,
+     "fichier-jean-luc-en-mai-2026-55261894422-cropped-jpg-melenchon": 16.0,
      "roussel": 2.5,
      "tondelier": 4.0,
      "glucksmann": 11.0,
@@ -3679,7 +3723,7 @@
    "hypotheses": [
     {
      "arthaud": 1.0,
-     "melenchon": 12.0,
+     "fichier-jean-luc-en-mai-2026-55261894422-cropped-jpg-melenchon": 12.0,
      "roussel": 4.0,
      "tondelier": 4.0,
      "glucksmann": 11.0,
@@ -3691,7 +3735,7 @@
     },
     {
      "arthaud": 1.0,
-     "melenchon": 13.0,
+     "fichier-jean-luc-en-mai-2026-55261894422-cropped-jpg-melenchon": 13.0,
      "roussel": 3.0,
      "tondelier": 4.0,
      "glucksmann": 12.0,
@@ -3703,7 +3747,7 @@
     },
     {
      "arthaud": 1.0,
-     "melenchon": 12.0,
+     "fichier-jean-luc-en-mai-2026-55261894422-cropped-jpg-melenchon": 12.0,
      "roussel": 4.0,
      "tondelier": 4.0,
      "glucksmann": 11.0,
@@ -3715,7 +3759,7 @@
     },
     {
      "arthaud": 1.0,
-     "melenchon": 12.0,
+     "fichier-jean-luc-en-mai-2026-55261894422-cropped-jpg-melenchon": 12.0,
      "roussel": 4.0,
      "tondelier": 4.0,
      "glucksmann": 12.0,
@@ -3737,7 +3781,7 @@
    "hypotheses": [
     {
      "arthaud": 0.5,
-     "melenchon": 10.5,
+     "fichier-jean-luc-en-mai-2026-55261894422-cropped-jpg-melenchon": 10.5,
      "roussel": 3.0,
      "tondelier": 4.5,
      "glucksmann": 10.5,
@@ -3750,7 +3794,7 @@
     },
     {
      "arthaud": 0.5,
-     "melenchon": 11.5,
+     "fichier-jean-luc-en-mai-2026-55261894422-cropped-jpg-melenchon": 11.5,
      "roussel": 3.5,
      "tondelier": 5.0,
      "glucksmann": 8.5,
@@ -3763,7 +3807,7 @@
     },
     {
      "arthaud": 1.0,
-     "melenchon": 12.0,
+     "fichier-jean-luc-en-mai-2026-55261894422-cropped-jpg-melenchon": 12.0,
      "roussel": 4.0,
      "tondelier": 4.5,
      "faure": 4.5,
@@ -3775,7 +3819,7 @@
     },
     {
      "arthaud": 1.0,
-     "melenchon": 12.0,
+     "fichier-jean-luc-en-mai-2026-55261894422-cropped-jpg-melenchon": 12.0,
      "roussel": 2.5,
      "tondelier": 4.0,
      "glucksmann": 12.5,
@@ -3788,7 +3832,7 @@
     },
     {
      "arthaud": 0.5,
-     "melenchon": 13.0,
+     "fichier-jean-luc-en-mai-2026-55261894422-cropped-jpg-melenchon": 13.0,
      "roussel": 3.0,
      "tondelier": 5.0,
      "glucksmann": 12.5,
@@ -3801,7 +3845,7 @@
     },
     {
      "arthaud": 1.0,
-     "melenchon": 11.0,
+     "fichier-jean-luc-en-mai-2026-55261894422-cropped-jpg-melenchon": 11.0,
      "roussel": 3.0,
      "ruffin": 8.0,
      "glucksmann": 12.0,
@@ -3824,7 +3868,7 @@
    "hypotheses": [
     {
      "arthaud": 1.0,
-     "melenchon": 12.0,
+     "fichier-jean-luc-en-mai-2026-55261894422-cropped-jpg-melenchon": 12.0,
      "roussel": 2.0,
      "tondelier": 5.0,
      "glucksmann": 10.0,
@@ -3836,7 +3880,7 @@
     },
     {
      "arthaud": 1.0,
-     "melenchon": 13.0,
+     "fichier-jean-luc-en-mai-2026-55261894422-cropped-jpg-melenchon": 13.0,
      "roussel": 2.0,
      "tondelier": 4.0,
      "glucksmann": 10.0,
@@ -3857,7 +3901,7 @@
    "hypotheses": [
     {
      "arthaud": 1.0,
-     "melenchon": 11.0,
+     "fichier-jean-luc-en-mai-2026-55261894422-cropped-jpg-melenchon": 11.0,
      "roussel": 3.0,
      "tondelier": 4.0,
      "glucksmann": 14.0,
@@ -3869,7 +3913,7 @@
     },
     {
      "arthaud": 1.0,
-     "melenchon": 11.0,
+     "fichier-jean-luc-en-mai-2026-55261894422-cropped-jpg-melenchon": 11.0,
      "roussel": 3.0,
      "tondelier": 5.0,
      "glucksmann": 14.0,
@@ -3891,7 +3935,7 @@
    "hypotheses": [
     {
      "arthaud": 1.0,
-     "melenchon": 11.0,
+     "fichier-jean-luc-en-mai-2026-55261894422-cropped-jpg-melenchon": 11.0,
      "roussel": 2.0,
      "tondelier": 4.0,
      "glucksmann": 10.0,
@@ -3904,7 +3948,7 @@
     },
     {
      "arthaud": 1.0,
-     "melenchon": 10.0,
+     "fichier-jean-luc-en-mai-2026-55261894422-cropped-jpg-melenchon": 10.0,
      "roussel": 2.0,
      "tondelier": 4.0,
      "glucksmann": 11.0,
@@ -3917,7 +3961,7 @@
     },
     {
      "arthaud": 2.0,
-     "melenchon": 10.0,
+     "fichier-jean-luc-en-mai-2026-55261894422-cropped-jpg-melenchon": 10.0,
      "roussel": 3.0,
      "tondelier": 4.0,
      "glucksmann": 12.0,
@@ -3930,7 +3974,7 @@
     },
     {
      "arthaud": 2.0,
-     "melenchon": 11.0,
+     "fichier-jean-luc-en-mai-2026-55261894422-cropped-jpg-melenchon": 11.0,
      "roussel": 2.0,
      "tondelier": 4.5,
      "glucksmann": 12.0,
@@ -3943,7 +3987,7 @@
     },
     {
      "arthaud": 1.5,
-     "melenchon": 10.0,
+     "fichier-jean-luc-en-mai-2026-55261894422-cropped-jpg-melenchon": 10.0,
      "roussel": 3.0,
      "tondelier": 4.0,
      "glucksmann": 13.0,
@@ -3956,7 +4000,7 @@
     },
     {
      "arthaud": 2.0,
-     "melenchon": 10.0,
+     "fichier-jean-luc-en-mai-2026-55261894422-cropped-jpg-melenchon": 10.0,
      "roussel": 3.0,
      "tondelier": 4.5,
      "glucksmann": 13.0,
@@ -3969,7 +4013,7 @@
     },
     {
      "arthaud": 2.0,
-     "melenchon": 12.0,
+     "fichier-jean-luc-en-mai-2026-55261894422-cropped-jpg-melenchon": 12.0,
      "roussel": 2.5,
      "tondelier": 4.5,
      "glucksmann": 11.0,
@@ -3980,7 +4024,7 @@
     },
     {
      "arthaud": 2.0,
-     "melenchon": 12.0,
+     "fichier-jean-luc-en-mai-2026-55261894422-cropped-jpg-melenchon": 12.0,
      "roussel": 3.0,
      "tondelier": 5.0,
      "glucksmann": 16.0,
@@ -3991,7 +4035,7 @@
     },
     {
      "arthaud": 2.0,
-     "melenchon": 11.0,
+     "fichier-jean-luc-en-mai-2026-55261894422-cropped-jpg-melenchon": 11.0,
      "roussel": 3.0,
      "tondelier": 5.0,
      "hollande": 8.0,
@@ -4003,7 +4047,7 @@
     },
     {
      "arthaud": 2.0,
-     "melenchon": 11.0,
+     "fichier-jean-luc-en-mai-2026-55261894422-cropped-jpg-melenchon": 11.0,
      "roussel": 3.0,
      "tondelier": 5.0,
      "faure": 5.0,
@@ -4024,7 +4068,7 @@
    "notice": "https://www.commission-des-sondages.fr/files/notices/2025/novembre/10024-pres-verian-lhemicycle-27-novembre.pdf",
    "hypotheses": [
     {
-     "melenchon": 12.0,
+     "fichier-jean-luc-en-mai-2026-55261894422-cropped-jpg-melenchon": 12.0,
      "roussel": 3.0,
      "tondelier": 5.0,
      "glucksmann": 13.0,
@@ -4046,7 +4090,7 @@
    "hypotheses": [
     {
      "arthaud": 1.0,
-     "melenchon": 12.0,
+     "fichier-jean-luc-en-mai-2026-55261894422-cropped-jpg-melenchon": 12.0,
      "roussel": 3.0,
      "tondelier": 6.5,
      "glucksmann": 14.5,
@@ -4058,7 +4102,7 @@
     },
     {
      "arthaud": 1.0,
-     "melenchon": 11.0,
+     "fichier-jean-luc-en-mai-2026-55261894422-cropped-jpg-melenchon": 11.0,
      "roussel": 3.0,
      "tondelier": 6.0,
      "glucksmann": 13.5,
@@ -4080,7 +4124,7 @@
    "hypotheses": [
     {
      "arthaud": 1.0,
-     "melenchon": 12.0,
+     "fichier-jean-luc-en-mai-2026-55261894422-cropped-jpg-melenchon": 12.0,
      "roussel": 3.0,
      "tondelier": 5.5,
      "hollande": 6.5,
@@ -4093,7 +4137,7 @@
     },
     {
      "arthaud": 1.0,
-     "melenchon": 12.5,
+     "fichier-jean-luc-en-mai-2026-55261894422-cropped-jpg-melenchon": 12.5,
      "roussel": 4.5,
      "tondelier": 5.5,
      "faure": 5.5,
@@ -4106,7 +4150,7 @@
     },
     {
      "arthaud": 1.5,
-     "melenchon": 13.0,
+     "fichier-jean-luc-en-mai-2026-55261894422-cropped-jpg-melenchon": 13.0,
      "roussel": 3.0,
      "tondelier": 5.0,
      "glucksmann": 13.0,
@@ -4119,7 +4163,7 @@
     },
     {
      "arthaud": 1.5,
-     "melenchon": 11.5,
+     "fichier-jean-luc-en-mai-2026-55261894422-cropped-jpg-melenchon": 11.5,
      "roussel": 3.0,
      "tondelier": 4.5,
      "glucksmann": 12.0,
@@ -4132,7 +4176,7 @@
     },
     {
      "arthaud": 1.0,
-     "melenchon": 12.5,
+     "fichier-jean-luc-en-mai-2026-55261894422-cropped-jpg-melenchon": 12.5,
      "roussel": 3.0,
      "tondelier": 4.5,
      "glucksmann": 11.0,
@@ -4155,7 +4199,7 @@
    "hypotheses": [
     {
      "arthaud": 1.0,
-     "melenchon": 14.0,
+     "fichier-jean-luc-en-mai-2026-55261894422-cropped-jpg-melenchon": 14.0,
      "roussel": 3.0,
      "tondelier": 3.0,
      "glucksmann": 12.0,
@@ -4167,7 +4211,7 @@
     },
     {
      "arthaud": 1.0,
-     "melenchon": 14.0,
+     "fichier-jean-luc-en-mai-2026-55261894422-cropped-jpg-melenchon": 14.0,
      "roussel": 3.0,
      "tondelier": 3.0,
      "glucksmann": 14.0,
@@ -4179,7 +4223,7 @@
     },
     {
      "arthaud": 1.0,
-     "melenchon": 14.0,
+     "fichier-jean-luc-en-mai-2026-55261894422-cropped-jpg-melenchon": 14.0,
      "roussel": 3.0,
      "tondelier": 3.0,
      "glucksmann": 12.0,
@@ -4191,7 +4235,7 @@
     },
     {
      "arthaud": 1.0,
-     "melenchon": 14.0,
+     "fichier-jean-luc-en-mai-2026-55261894422-cropped-jpg-melenchon": 14.0,
      "roussel": 3.0,
      "tondelier": 3.0,
      "glucksmann": 14.0,
@@ -4213,7 +4257,7 @@
    "hypotheses": [
     {
      "arthaud": 1.5,
-     "melenchon": 14.0,
+     "fichier-jean-luc-en-mai-2026-55261894422-cropped-jpg-melenchon": 14.0,
      "roussel": 4.0,
      "faure": 8.0,
      "philippe": 19.5,
@@ -4224,7 +4268,7 @@
     },
     {
      "arthaud": 1.0,
-     "melenchon": 15.0,
+     "fichier-jean-luc-en-mai-2026-55261894422-cropped-jpg-melenchon": 15.0,
      "roussel": 4.0,
      "tondelier": 7.5,
      "philippe": 19.5,
@@ -4235,7 +4279,7 @@
     },
     {
      "arthaud": 1.5,
-     "melenchon": 15.0,
+     "fichier-jean-luc-en-mai-2026-55261894422-cropped-jpg-melenchon": 15.0,
      "roussel": 3.0,
      "glucksmann": 15.0,
      "attal": 12.0,
@@ -4246,7 +4290,7 @@
     },
     {
      "arthaud": 1.0,
-     "melenchon": 15.0,
+     "fichier-jean-luc-en-mai-2026-55261894422-cropped-jpg-melenchon": 15.0,
      "roussel": 3.0,
      "glucksmann": 15.0,
      "philippe": 15.0,
@@ -4267,7 +4311,7 @@
    "hypotheses": [
     {
      "arthaud": 2.0,
-     "melenchon": 13.0,
+     "fichier-jean-luc-en-mai-2026-55261894422-cropped-jpg-melenchon": 13.0,
      "roussel": 4.0,
      "glucksmann": 16.0,
      "bayrou": 3.0,
@@ -4279,7 +4323,7 @@
     },
     {
      "arthaud": 1.0,
-     "melenchon": 13.0,
+     "fichier-jean-luc-en-mai-2026-55261894422-cropped-jpg-melenchon": 13.0,
      "roussel": 4.0,
      "glucksmann": 16.0,
      "darmanin": 7.0,
@@ -4291,7 +4335,7 @@
     },
     {
      "arthaud": 1.5,
-     "melenchon": 13.0,
+     "fichier-jean-luc-en-mai-2026-55261894422-cropped-jpg-melenchon": 13.0,
      "roussel": 4.0,
      "glucksmann": 14.0,
      "attal": 10.0,
@@ -4303,7 +4347,7 @@
     },
     {
      "arthaud": 1.0,
-     "melenchon": 13.0,
+     "fichier-jean-luc-en-mai-2026-55261894422-cropped-jpg-melenchon": 13.0,
      "roussel": 5.0,
      "faure": 7.0,
      "philippe": 19.0,
@@ -4315,7 +4359,7 @@
     },
     {
      "arthaud": 1.0,
-     "melenchon": 12.0,
+     "fichier-jean-luc-en-mai-2026-55261894422-cropped-jpg-melenchon": 12.0,
      "roussel": 3.5,
      "glucksmann": 15.0,
      "philippe": 16.0,
@@ -4327,7 +4371,7 @@
     },
     {
      "arthaud": 1.0,
-     "melenchon": 12.0,
+     "fichier-jean-luc-en-mai-2026-55261894422-cropped-jpg-melenchon": 12.0,
      "roussel": 3.0,
      "glucksmann": 15.0,
      "philippe": 16.0,
@@ -4349,7 +4393,7 @@
    "hypotheses": [
     {
      "arthaud": 1.0,
-     "melenchon": 13.0,
+     "fichier-jean-luc-en-mai-2026-55261894422-cropped-jpg-melenchon": 13.0,
      "roussel": 3.5,
      "tondelier": 4.5,
      "faure": 4.5,
@@ -4361,7 +4405,7 @@
     },
     {
      "arthaud": 1.0,
-     "melenchon": 13.5,
+     "fichier-jean-luc-en-mai-2026-55261894422-cropped-jpg-melenchon": 13.5,
      "roussel": 3.0,
      "tondelier": 5.0,
      "faure": 4.5,
@@ -4383,7 +4427,7 @@
    "hypotheses": [
     {
      "arthaud": 1.0,
-     "melenchon": 15.0,
+     "fichier-jean-luc-en-mai-2026-55261894422-cropped-jpg-melenchon": 15.0,
      "roussel": 3.0,
      "tondelier": 3.0,
      "glucksmann": 11.0,
@@ -4394,7 +4438,7 @@
     },
     {
      "arthaud": 1.0,
-     "melenchon": 14.0,
+     "fichier-jean-luc-en-mai-2026-55261894422-cropped-jpg-melenchon": 14.0,
      "roussel": 3.0,
      "tondelier": 3.0,
      "glucksmann": 11.0,
@@ -4405,7 +4449,7 @@
     },
     {
      "arthaud": 1.0,
-     "melenchon": 14.0,
+     "fichier-jean-luc-en-mai-2026-55261894422-cropped-jpg-melenchon": 14.0,
      "roussel": 3.0,
      "tondelier": 3.0,
      "glucksmann": 10.0,
@@ -4416,7 +4460,7 @@
     },
     {
      "arthaud": 1.0,
-     "melenchon": 14.0,
+     "fichier-jean-luc-en-mai-2026-55261894422-cropped-jpg-melenchon": 14.0,
      "roussel": 3.0,
      "tondelier": 3.0,
      "glucksmann": 10.0,
@@ -4437,7 +4481,7 @@
    "hypotheses": [
     {
      "arthaud": 0.5,
-     "melenchon": 10.0,
+     "fichier-jean-luc-en-mai-2026-55261894422-cropped-jpg-melenchon": 10.0,
      "roussel": 2.0,
      "tondelier": 4.0,
      "glucksmann": 10.0,
@@ -4449,7 +4493,7 @@
     },
     {
      "arthaud": 1.0,
-     "melenchon": 10.0,
+     "fichier-jean-luc-en-mai-2026-55261894422-cropped-jpg-melenchon": 10.0,
      "roussel": 2.0,
      "tondelier": 4.0,
      "glucksmann": 10.0,
@@ -4472,7 +4516,7 @@
     {
      "arthaud": 1.0,
      "poutou": 2.0,
-     "melenchon": 12.0,
+     "fichier-jean-luc-en-mai-2026-55261894422-cropped-jpg-melenchon": 12.0,
      "roussel": 3.0,
      "tondelier": 4.0,
      "glucksmann": 12.0,
@@ -4485,7 +4529,7 @@
     {
      "arthaud": 1.0,
      "poutou": 2.0,
-     "melenchon": 12.0,
+     "fichier-jean-luc-en-mai-2026-55261894422-cropped-jpg-melenchon": 12.0,
      "roussel": 3.0,
      "tondelier": 3.0,
      "glucksmann": 11.5,
@@ -4507,7 +4551,7 @@
    "hypotheses": [
     {
      "arthaud": 1.0,
-     "melenchon": 10.0,
+     "fichier-jean-luc-en-mai-2026-55261894422-cropped-jpg-melenchon": 10.0,
      "roussel": 2.5,
      "tondelier": 2.0,
      "glucksmann": 9.0,
@@ -4521,7 +4565,7 @@
     },
     {
      "arthaud": 1.0,
-     "melenchon": 10.0,
+     "fichier-jean-luc-en-mai-2026-55261894422-cropped-jpg-melenchon": 10.0,
      "roussel": 2.5,
      "tondelier": 2.5,
      "glucksmann": 10.0,
@@ -4533,7 +4577,7 @@
     },
     {
      "arthaud": 1.0,
-     "melenchon": 10.0,
+     "fichier-jean-luc-en-mai-2026-55261894422-cropped-jpg-melenchon": 10.0,
      "roussel": 2.5,
      "tondelier": 3.0,
      "glucksmann": 10.0,
@@ -4545,7 +4589,7 @@
     },
     {
      "arthaud": 1.0,
-     "melenchon": 10.0,
+     "fichier-jean-luc-en-mai-2026-55261894422-cropped-jpg-melenchon": 10.0,
      "roussel": 2.5,
      "tondelier": 3.0,
      "glucksmann": 11.5,
@@ -4557,7 +4601,7 @@
     },
     {
      "arthaud": 1.5,
-     "melenchon": 13.0,
+     "fichier-jean-luc-en-mai-2026-55261894422-cropped-jpg-melenchon": 13.0,
      "glucksmann": 15.0,
      "philippe": 22.0,
      "retailleau": 9.0,
@@ -4567,7 +4611,7 @@
     },
     {
      "arthaud": 2.0,
-     "melenchon": 12.0,
+     "fichier-jean-luc-en-mai-2026-55261894422-cropped-jpg-melenchon": 12.0,
      "philippe": 26.0,
      "retailleau": 10.0,
      "dupont-aignan": 3.0,
@@ -4587,7 +4631,7 @@
     {
      "arthaud": 1.5,
      "poutou": 2.0,
-     "melenchon": 10.5,
+     "fichier-jean-luc-en-mai-2026-55261894422-cropped-jpg-melenchon": 10.5,
      "roussel": 5.5,
      "tondelier": 4.5,
      "faure": 4.0,
@@ -4601,7 +4645,7 @@
     {
      "arthaud": 1.0,
      "poutou": 1.5,
-     "melenchon": 9.5,
+     "fichier-jean-luc-en-mai-2026-55261894422-cropped-jpg-melenchon": 9.5,
      "roussel": 4.5,
      "tondelier": 3.5,
      "glucksmann": 10.5,
@@ -4615,7 +4659,7 @@
     {
      "arthaud": 1.0,
      "poutou": 1.5,
-     "melenchon": 10.0,
+     "fichier-jean-luc-en-mai-2026-55261894422-cropped-jpg-melenchon": 10.0,
      "roussel": 5.5,
      "tondelier": 6.0,
      "hollande": 6.0,
@@ -4628,7 +4672,7 @@
     {
      "arthaud": 1.0,
      "poutou": 2.0,
-     "melenchon": 11.0,
+     "fichier-jean-luc-en-mai-2026-55261894422-cropped-jpg-melenchon": 11.0,
      "roussel": 5.5,
      "tondelier": 6.0,
      "faure": 4.0,
@@ -4641,7 +4685,7 @@
     {
      "arthaud": 0.5,
      "poutou": 2.0,
-     "melenchon": 9.5,
+     "fichier-jean-luc-en-mai-2026-55261894422-cropped-jpg-melenchon": 9.5,
      "roussel": 5.0,
      "tondelier": 4.0,
      "glucksmann": 10.5,
@@ -4654,7 +4698,7 @@
     {
      "arthaud": 1.0,
      "poutou": 2.0,
-     "melenchon": 10.0,
+     "fichier-jean-luc-en-mai-2026-55261894422-cropped-jpg-melenchon": 10.0,
      "roussel": 6.0,
      "tondelier": 5.5,
      "hollande": 5.5,
@@ -4677,7 +4721,7 @@
     {
      "arthaud": 1.0,
      "poutou": 1.0,
-     "melenchon": 13.0,
+     "fichier-jean-luc-en-mai-2026-55261894422-cropped-jpg-melenchon": 13.0,
      "roussel": 4.0,
      "tondelier": 4.0,
      "faure": 5.0,
@@ -4690,7 +4734,7 @@
     {
      "arthaud": 1.0,
      "poutou": 1.0,
-     "melenchon": 13.0,
+     "fichier-jean-luc-en-mai-2026-55261894422-cropped-jpg-melenchon": 13.0,
      "roussel": 4.0,
      "tondelier": 4.0,
      "faure": 5.0,
@@ -4713,7 +4757,7 @@
     {
      "arthaud": 1.0,
      "poutou": 1.0,
-     "melenchon": 13.0,
+     "fichier-jean-luc-en-mai-2026-55261894422-cropped-jpg-melenchon": 13.0,
      "roussel": 3.0,
      "tondelier": 3.0,
      "faure": 5.0,
@@ -4726,7 +4770,7 @@
     {
      "arthaud": 1.0,
      "poutou": 1.0,
-     "melenchon": 13.0,
+     "fichier-jean-luc-en-mai-2026-55261894422-cropped-jpg-melenchon": 13.0,
      "roussel": 2.0,
      "tondelier": 3.0,
      "glucksmann": 11.0,
@@ -4739,7 +4783,7 @@
     {
      "arthaud": 1.0,
      "poutou": 1.0,
-     "melenchon": 12.0,
+     "fichier-jean-luc-en-mai-2026-55261894422-cropped-jpg-melenchon": 12.0,
      "roussel": 4.0,
      "tondelier": 3.0,
      "faure": 4.0,
@@ -4752,7 +4796,7 @@
     {
      "arthaud": 1.0,
      "poutou": 1.0,
-     "melenchon": 13.0,
+     "fichier-jean-luc-en-mai-2026-55261894422-cropped-jpg-melenchon": 13.0,
      "roussel": 4.0,
      "tondelier": 3.0,
      "faure": 5.0,
@@ -4776,7 +4820,7 @@
      "arthaud": 1.0,
      "poutou": 0.5,
      "roussel": 3.0,
-     "melenchon": 12.0,
+     "fichier-jean-luc-en-mai-2026-55261894422-cropped-jpg-melenchon": 12.0,
      "faure": 5.0,
      "tondelier": 4.5,
      "attal": 20.0,
@@ -4790,7 +4834,7 @@
      "arthaud": 0.5,
      "poutou": 0.5,
      "roussel": 3.0,
-     "melenchon": 12.0,
+     "fichier-jean-luc-en-mai-2026-55261894422-cropped-jpg-melenchon": 12.0,
      "faure": 4.0,
      "tondelier": 4.5,
      "philippe": 25.0,
@@ -4804,7 +4848,7 @@
      "arthaud": 1.0,
      "poutou": 0.5,
      "roussel": 3.0,
-     "melenchon": 11.0,
+     "fichier-jean-luc-en-mai-2026-55261894422-cropped-jpg-melenchon": 11.0,
      "hollande": 7.0,
      "tondelier": 4.0,
      "philippe": 24.0,
@@ -4818,7 +4862,7 @@
      "arthaud": 1.0,
      "poutou": 0.5,
      "roussel": 3.0,
-     "melenchon": 12.0,
+     "fichier-jean-luc-en-mai-2026-55261894422-cropped-jpg-melenchon": 12.0,
      "faure": 4.0,
      "tondelier": 5.0,
      "philippe": 26.0,
@@ -4842,7 +4886,7 @@
      "arthaud": 0.5,
      "poutou": 0.5,
      "roussel": 4.0,
-     "melenchon": 10.0,
+     "fichier-jean-luc-en-mai-2026-55261894422-cropped-jpg-melenchon": 10.0,
      "glucksmann": 14.0,
      "rousseau": 1.0,
      "philippe": 26.0,
@@ -4853,7 +4897,7 @@
     {
      "arthaud": 1.0,
      "poutou": 2.0,
-     "melenchon": 15.0,
+     "fichier-jean-luc-en-mai-2026-55261894422-cropped-jpg-melenchon": 15.0,
      "philippe": 31.0,
      "bertrand": 7.0,
      "le-pen": 40.0,
@@ -4863,7 +4907,7 @@
      "arthaud": 0.5,
      "poutou": 0.5,
      "roussel": 3.0,
-     "melenchon": 10.0,
+     "fichier-jean-luc-en-mai-2026-55261894422-cropped-jpg-melenchon": 10.0,
      "glucksmann": 12.0,
      "rousseau": 1.0,
      "attal": 8.0,
@@ -4875,7 +4919,7 @@
     {
      "arthaud": 1.0,
      "poutou": 2.0,
-     "melenchon": 14.0,
+     "fichier-jean-luc-en-mai-2026-55261894422-cropped-jpg-melenchon": 14.0,
      "attal": 10.0,
      "philippe": 25.0,
      "wauquiez": 6.0,
@@ -4886,7 +4930,7 @@
      "arthaud": 0.5,
      "poutou": 0.5,
      "roussel": 4.0,
-     "melenchon": 10.0,
+     "fichier-jean-luc-en-mai-2026-55261894422-cropped-jpg-melenchon": 10.0,
      "glucksmann": 14.0,
      "rousseau": 1.0,
      "philippe": 28.0,
@@ -4898,7 +4942,7 @@
      "arthaud": 0.5,
      "poutou": 0.5,
      "roussel": 4.0,
-     "melenchon": 10.0,
+     "fichier-jean-luc-en-mai-2026-55261894422-cropped-jpg-melenchon": 10.0,
      "glucksmann": 14.0,
      "rousseau": 1.0,
      "philippe": 27.0,
@@ -4920,7 +4964,7 @@
      "arthaud": 1.0,
      "poutou": 1.0,
      "roussel": 6.0,
-     "melenchon": 10.0,
+     "fichier-jean-luc-en-mai-2026-55261894422-cropped-jpg-melenchon": 10.0,
      "hollande": 7.0,
      "tondelier": 5.0,
      "attal": 22.0,
@@ -4934,7 +4978,7 @@
      "arthaud": 1.0,
      "poutou": 1.0,
      "roussel": 6.0,
-     "melenchon": 10.0,
+     "fichier-jean-luc-en-mai-2026-55261894422-cropped-jpg-melenchon": 10.0,
      "faure": 4.0,
      "tondelier": 6.0,
      "attal": 24.0,
@@ -4948,7 +4992,7 @@
      "arthaud": 0.5,
      "poutou": 1.0,
      "roussel": 5.0,
-     "melenchon": 9.5,
+     "fichier-jean-luc-en-mai-2026-55261894422-cropped-jpg-melenchon": 9.5,
      "hollande": 8.0,
      "tondelier": 5.0,
      "philippe": 26.0,
@@ -4962,7 +5006,7 @@
      "arthaud": 1.0,
      "poutou": 1.5,
      "roussel": 6.0,
-     "melenchon": 9.0,
+     "fichier-jean-luc-en-mai-2026-55261894422-cropped-jpg-melenchon": 9.0,
      "faure": 4.0,
      "tondelier": 5.0,
      "philippe": 27.0,
@@ -4986,7 +5030,7 @@
      "arthaud": 1.0,
      "poutou": 2.0,
      "roussel": 3.0,
-     "melenchon": 15.0,
+     "fichier-jean-luc-en-mai-2026-55261894422-cropped-jpg-melenchon": 15.0,
      "glucksmann": 14.0,
      "tondelier": 3.0,
      "attal": 20.0,
@@ -4999,7 +5043,7 @@
      "arthaud": 1.0,
      "poutou": 1.0,
      "roussel": 3.0,
-     "melenchon": 15.0,
+     "fichier-jean-luc-en-mai-2026-55261894422-cropped-jpg-melenchon": 15.0,
      "glucksmann": 14.0,
      "tondelier": 3.0,
      "philippe": 22.0,
@@ -5012,7 +5056,7 @@
      "arthaud": 1.0,
      "poutou": 2.0,
      "roussel": 5.0,
-     "melenchon": 16.0,
+     "fichier-jean-luc-en-mai-2026-55261894422-cropped-jpg-melenchon": 16.0,
      "faure": 6.0,
      "tondelier": 4.0,
      "attal": 23.0,
@@ -5025,7 +5069,7 @@
      "arthaud": 1.0,
      "poutou": 2.0,
      "roussel": 4.0,
-     "melenchon": 17.0,
+     "fichier-jean-luc-en-mai-2026-55261894422-cropped-jpg-melenchon": 17.0,
      "faure": 5.0,
      "tondelier": 4.0,
      "philippe": 24.0,
@@ -5048,7 +5092,7 @@
      "arthaud": 1.0,
      "poutou": 2.0,
      "roussel": 4.0,
-     "melenchon": 14.0,
+     "fichier-jean-luc-en-mai-2026-55261894422-cropped-jpg-melenchon": 14.0,
      "faure": 4.0,
      "tondelier": 3.0,
      "attal": 20.0,
@@ -5062,7 +5106,7 @@
      "arthaud": 1.5,
      "poutou": 1.5,
      "roussel": 4.5,
-     "melenchon": 13.0,
+     "fichier-jean-luc-en-mai-2026-55261894422-cropped-jpg-melenchon": 13.0,
      "faure": 4.5,
      "tondelier": 2.0,
      "philippe": 24.0,
@@ -5076,7 +5120,7 @@
      "arthaud": 1.5,
      "poutou": 1.5,
      "roussel": 5.0,
-     "melenchon": 16.0,
+     "fichier-jean-luc-en-mai-2026-55261894422-cropped-jpg-melenchon": 16.0,
      "faure": 4.5,
      "tondelier": 2.5,
      "le-maire": 14.0,
@@ -5090,7 +5134,7 @@
      "arthaud": 2.0,
      "poutou": 1.5,
      "roussel": 6.0,
-     "melenchon": 15.0,
+     "fichier-jean-luc-en-mai-2026-55261894422-cropped-jpg-melenchon": 15.0,
      "faure": 5.5,
      "tondelier": 3.0,
      "darmanin": 12.0,
@@ -5118,7 +5162,7 @@
      "arthaud": 1.0,
      "poutou": 2.0,
      "roussel": 5.5,
-     "melenchon": 12.0,
+     "fichier-jean-luc-en-mai-2026-55261894422-cropped-jpg-melenchon": 12.0,
      "hollande": 8.0,
      "philippe": 24.0,
      "wauquiez": 5.0,
@@ -5131,7 +5175,7 @@
      "arthaud": 1.5,
      "poutou": 1.0,
      "roussel": 5.0,
-     "melenchon": 13.0,
+     "fichier-jean-luc-en-mai-2026-55261894422-cropped-jpg-melenchon": 13.0,
      "faure": 4.0,
      "tondelier": 2.5,
      "philippe": 24.0,
@@ -5145,7 +5189,7 @@
      "arthaud": 1.0,
      "poutou": 2.0,
      "roussel": 5.0,
-     "melenchon": 13.0,
+     "fichier-jean-luc-en-mai-2026-55261894422-cropped-jpg-melenchon": 13.0,
      "faure": 3.0,
      "tondelier": 2.0,
      "attal": 22.0,
@@ -5159,7 +5203,7 @@
      "arthaud": 1.5,
      "poutou": 0.5,
      "roussel": 4.5,
-     "melenchon": 14.0,
+     "fichier-jean-luc-en-mai-2026-55261894422-cropped-jpg-melenchon": 14.0,
      "faure": 3.0,
      "tondelier": 2.0,
      "philippe": 26.0,
@@ -5211,7 +5255,7 @@
      "arthaud": 1.5,
      "poutou": 1.5,
      "roussel": 4.0,
-     "melenchon": 14.0,
+     "fichier-jean-luc-en-mai-2026-55261894422-cropped-jpg-melenchon": 14.0,
      "faure": 2.0,
      "tondelier": 2.0,
      "attal": 22.0,
@@ -5225,7 +5269,7 @@
      "arthaud": 1.5,
      "poutou": 1.5,
      "roussel": 4.5,
-     "melenchon": 14.0,
+     "fichier-jean-luc-en-mai-2026-55261894422-cropped-jpg-melenchon": 14.0,
      "faure": 2.0,
      "tondelier": 2.5,
      "philippe": 22.0,
@@ -5249,7 +5293,7 @@
      "arthaud": 1.0,
      "poutou": 2.0,
      "roussel": 5.0,
-     "melenchon": 14.5,
+     "fichier-jean-luc-en-mai-2026-55261894422-cropped-jpg-melenchon": 14.5,
      "faure": 4.0,
      "tondelier": 1.0,
      "attal": 24.0,
@@ -5263,7 +5307,7 @@
      "arthaud": 0.5,
      "poutou": 1.5,
      "roussel": 6.0,
-     "melenchon": 15.0,
+     "fichier-jean-luc-en-mai-2026-55261894422-cropped-jpg-melenchon": 15.0,
      "faure": 3.5,
      "tondelier": 1.5,
      "philippe": 26.0,
@@ -5277,7 +5321,7 @@
      "arthaud": 0.5,
      "poutou": 2.0,
      "roussel": 6.5,
-     "melenchon": 14.0,
+     "fichier-jean-luc-en-mai-2026-55261894422-cropped-jpg-melenchon": 14.0,
      "faure": 3.5,
      "tondelier": 1.5,
      "attal": 23.0,
@@ -5291,7 +5335,7 @@
      "arthaud": 0.5,
      "poutou": 1.5,
      "roussel": 6.0,
-     "melenchon": 13.0,
+     "fichier-jean-luc-en-mai-2026-55261894422-cropped-jpg-melenchon": 13.0,
      "faure": 3.0,
      "tondelier": 2.0,
      "philippe": 25.0,
@@ -5315,7 +5359,7 @@
      "arthaud": 1.0,
      "poutou": 2.0,
      "roussel": 6.0,
-     "melenchon": 14.0,
+     "fichier-jean-luc-en-mai-2026-55261894422-cropped-jpg-melenchon": 14.0,
      "faure": 4.0,
      "tondelier": 1.0,
      "philippe": 25.0,
@@ -5329,7 +5373,7 @@
      "arthaud": 1.0,
      "poutou": 1.0,
      "roussel": 6.0,
-     "melenchon": 14.0,
+     "fichier-jean-luc-en-mai-2026-55261894422-cropped-jpg-melenchon": 14.0,
      "faure": 5.0,
      "tondelier": 2.0,
      "attal": 19.0,
@@ -5343,7 +5387,7 @@
      "arthaud": 1.5,
      "poutou": 1.0,
      "roussel": 7.0,
-     "melenchon": 15.0,
+     "fichier-jean-luc-en-mai-2026-55261894422-cropped-jpg-melenchon": 15.0,
      "faure": 5.5,
      "tondelier": 2.0,
      "le-maire": 18.0,
@@ -5357,7 +5401,7 @@
      "arthaud": 1.5,
      "poutou": 1.5,
      "roussel": 6.0,
-     "melenchon": 15.0,
+     "fichier-jean-luc-en-mai-2026-55261894422-cropped-jpg-melenchon": 15.0,
      "faure": 6.0,
      "tondelier": 2.0,
      "darmanin": 16.0,
@@ -5395,7 +5439,7 @@
      "arthaud": 1.0,
      "poutou": 2.0,
      "roussel": 6.0,
-     "melenchon": 16.0,
+     "fichier-jean-luc-en-mai-2026-55261894422-cropped-jpg-melenchon": 16.0,
      "cazeneuve": 5.0,
      "jadot": 5.0,
      "philippe": 22.0,
@@ -5408,7 +5452,7 @@
      "arthaud": 1.0,
      "poutou": 2.0,
      "roussel": 6.0,
-     "melenchon": 16.0,
+     "fichier-jean-luc-en-mai-2026-55261894422-cropped-jpg-melenchon": 16.0,
      "cazeneuve": 7.0,
      "jadot": 5.0,
      "le-maire": 16.0,
@@ -5421,7 +5465,7 @@
      "arthaud": 1.0,
      "poutou": 2.0,
      "roussel": 6.0,
-     "melenchon": 16.0,
+     "fichier-jean-luc-en-mai-2026-55261894422-cropped-jpg-melenchon": 16.0,
      "cazeneuve": 8.0,
      "jadot": 6.0,
      "darmanin": 14.0,
@@ -5434,7 +5478,7 @@
      "arthaud": 1.0,
      "poutou": 2.0,
      "roussel": 5.0,
-     "melenchon": 16.0,
+     "fichier-jean-luc-en-mai-2026-55261894422-cropped-jpg-melenchon": 16.0,
      "cazeneuve": 8.0,
      "jadot": 7.0,
      "attal": 12.0,
@@ -5447,7 +5491,7 @@
      "arthaud": 1.0,
      "poutou": 2.0,
      "roussel": 6.0,
-     "melenchon": 16.0,
+     "fichier-jean-luc-en-mai-2026-55261894422-cropped-jpg-melenchon": 16.0,
      "cazeneuve": 9.0,
      "jadot": 5.0,
      "borne": 11.0,
@@ -5460,7 +5504,7 @@
      "arthaud": 1.0,
      "poutou": 2.0,
      "roussel": 6.0,
-     "melenchon": 17.0,
+     "fichier-jean-luc-en-mai-2026-55261894422-cropped-jpg-melenchon": 17.0,
      "cazeneuve": 9.0,
      "jadot": 6.0,
      "castex": 9.0,
@@ -5473,7 +5517,7 @@
      "arthaud": 1.0,
      "poutou": 2.0,
      "roussel": 6.0,
-     "melenchon": 16.0,
+     "fichier-jean-luc-en-mai-2026-55261894422-cropped-jpg-melenchon": 16.0,
      "cazeneuve": 10.0,
      "jadot": 6.0,
      "bayrou": 8.0,
@@ -5486,7 +5530,7 @@
      "arthaud": 1.0,
      "poutou": 2.0,
      "roussel": 6.0,
-     "melenchon": 17.0,
+     "fichier-jean-luc-en-mai-2026-55261894422-cropped-jpg-melenchon": 17.0,
      "cazeneuve": 10.0,
      "jadot": 7.0,
      "braun-pivet": 5.0,
@@ -5508,7 +5552,7 @@
     {
      "arthaud": 1.0,
      "poutou": 3.0,
-     "melenchon": 17.0,
+     "fichier-jean-luc-en-mai-2026-55261894422-cropped-jpg-melenchon": 17.0,
      "faure": 6.0,
      "rousseau": 2.0,
      "philippe": 32.0,
@@ -5530,7 +5574,7 @@
      "arthaud": 1.0,
      "poutou": 2.0,
      "roussel": 4.0,
-     "melenchon": 16.0,
+     "fichier-jean-luc-en-mai-2026-55261894422-cropped-jpg-melenchon": 16.0,
      "cazeneuve": 5.0,
      "jadot": 4.0,
      "philippe": 24.0,
@@ -5543,7 +5587,7 @@
      "arthaud": 1.0,
      "poutou": 2.0,
      "roussel": 5.0,
-     "melenchon": 18.0,
+     "fichier-jean-luc-en-mai-2026-55261894422-cropped-jpg-melenchon": 18.0,
      "cazeneuve": 7.0,
      "jadot": 5.0,
      "le-maire": 16.0,
@@ -5556,7 +5600,7 @@
      "arthaud": 1.0,
      "poutou": 2.0,
      "roussel": 5.0,
-     "melenchon": 19.0,
+     "fichier-jean-luc-en-mai-2026-55261894422-cropped-jpg-melenchon": 19.0,
      "cazeneuve": 8.0,
      "jadot": 5.0,
      "darmanin": 10.0,
@@ -5569,7 +5613,7 @@
      "arthaud": 1.0,
      "poutou": 2.0,
      "roussel": 4.0,
-     "melenchon": 17.0,
+     "fichier-jean-luc-en-mai-2026-55261894422-cropped-jpg-melenchon": 17.0,
      "delga": 3.0,
      "jadot": 4.0,
      "philippe": 24.0,
@@ -5592,7 +5636,7 @@
      "arthaud": 1.0,
      "poutou": 2.5,
      "roussel": 5.0,
-     "melenchon": 17.0,
+     "fichier-jean-luc-en-mai-2026-55261894422-cropped-jpg-melenchon": 17.0,
      "faure": 3.0,
      "tondelier": 1.0,
      "philippe": 26.0,
@@ -5605,7 +5649,7 @@
     {
      "arthaud": 1.0,
      "poutou": 2.5,
-     "melenchon": 22.0,
+     "fichier-jean-luc-en-mai-2026-55261894422-cropped-jpg-melenchon": 22.0,
      "philippe": 28.0,
      "wauquiez": 4.0,
      "lassalle": 2.5,
@@ -5617,7 +5661,7 @@
      "arthaud": 1.0,
      "poutou": 2.5,
      "roussel": 6.0,
-     "melenchon": 20.0,
+     "fichier-jean-luc-en-mai-2026-55261894422-cropped-jpg-melenchon": 20.0,
      "faure": 2.0,
      "tondelier": 1.0,
      "le-maire": 18.0,
@@ -5631,7 +5675,7 @@
      "arthaud": 0.5,
      "poutou": 2.5,
      "roussel": 5.0,
-     "melenchon": 20.0,
+     "fichier-jean-luc-en-mai-2026-55261894422-cropped-jpg-melenchon": 20.0,
      "faure": 3.0,
      "tondelier": 2.0,
      "darmanin": 11.0,
@@ -5645,7 +5689,7 @@
      "arthaud": 1.0,
      "poutou": 1.5,
      "roussel": 6.5,
-     "melenchon": 20.0,
+     "fichier-jean-luc-en-mai-2026-55261894422-cropped-jpg-melenchon": 20.0,
      "faure": 2.0,
      "tondelier": 1.0,
      "bayrou": 9.0,
@@ -5663,6 +5707,16 @@
    "a": "le-pen",
    "b": "philippe",
    "sondages": [
+    {
+     "id": "2026-12-03-odoxa-1302",
+     "institut": "Odoxa",
+     "debut": "2026-12-02",
+     "fin": "2026-12-03",
+     "echantillon": 1302,
+     "notice": "https://www.odoxa.fr/sondage/aujourdhui-david-lisnard-battrait-marine-le-pen-au-second-tour/",
+     "a": 53.5,
+     "b": 46.5
+    },
     {
      "id": "2026-11-30-ifop-1694",
      "institut": "Ifop",
@@ -5989,6 +6043,16 @@
    "a": "le-pen",
    "b": "melenchon",
    "sondages": [
+    {
+     "id": "2026-12-03-odoxa-1302",
+     "institut": "Odoxa",
+     "debut": "2026-12-02",
+     "fin": "2026-12-03",
+     "echantillon": 1302,
+     "notice": "https://www.odoxa.fr/sondage/aujourdhui-david-lisnard-battrait-marine-le-pen-au-second-tour/",
+     "a": 64.0,
+     "b": 36.0
+    },
     {
      "id": "2026-12-03-harris-interactive-2103",
      "institut": "Harris Interactive",
@@ -6492,6 +6556,16 @@
    "b": "le-pen",
    "sondages": [
     {
+     "id": "2026-12-03-odoxa-2103",
+     "institut": "Odoxa",
+     "debut": "2026-12-02",
+     "fin": "2026-12-03",
+     "echantillon": 2103,
+     "notice": "https://www.odoxa.fr/sondage/aujourdhui-david-lisnard-battrait-marine-le-pen-au-second-tour/",
+     "a": 46.0,
+     "b": 54.0
+    },
+    {
      "id": "2026-11-30-ifop-1694",
      "institut": "Ifop",
      "debut": "2026-11-27",
@@ -6797,6 +6871,52 @@
   },
   {
    "a": "le-pen",
+   "b": "lisnard",
+   "sondages": [
+    {
+     "id": "2026-12-03-odoxa-1302",
+     "institut": "Odoxa",
+     "debut": "2026-12-02",
+     "fin": "2026-12-03",
+     "echantillon": 1302,
+     "notice": "https://www.odoxa.fr/sondage/aujourdhui-david-lisnard-battrait-marine-le-pen-au-second-tour/",
+     "a": 47.0,
+     "b": 53.0
+    },
+    {
+     "id": "2026-12-03-harris-interactive-2103",
+     "institut": "Harris Interactive",
+     "debut": "2026-12-02",
+     "fin": "2026-12-03",
+     "echantillon": 2103,
+     "notice": "https://tolunacorporate.com/wp-content/uploads/2026/12/Rapport-Toluna-Harris-Interactive-Barometre-Presidentielle-2027-Vague-11-M6-RTL-LExpress-7-decembre-2026-1.pdf",
+     "a": 50.0,
+     "b": 50.0
+    },
+    {
+     "id": "2026-11-30-ifop-1694",
+     "institut": "Ifop",
+     "debut": "2026-11-27",
+     "fin": "2026-11-30",
+     "echantillon": 1694,
+     "notice": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10405-pres-iv-ifop-1er-decembre.pdf",
+     "a": 53.0,
+     "b": 47.0
+    },
+    {
+     "id": "2026-11-26-opinonway-912",
+     "institut": "OpinonWay",
+     "debut": "2026-11-25",
+     "fin": "2026-11-26",
+     "echantillon": 912,
+     "notice": "https://www.commission-des-sondages.fr/files/notices/2026/novembre/10400-pres-iv-vague-5-opinionway-26-novembre.pdf",
+     "a": 55.0,
+     "b": 45.0
+    }
+   ]
+  },
+  {
+   "a": "le-pen",
    "b": "retailleau",
    "sondages": [
     {
@@ -6930,42 +7050,6 @@
      "notice": "https://www.commission-des-sondages.fr/files/notices/2025/mai/9930-pres-ifop-hexagone-5-mai.pdf",
      "a": 67.0,
      "b": 33.0
-    }
-   ]
-  },
-  {
-   "a": "le-pen",
-   "b": "lisnard",
-   "sondages": [
-    {
-     "id": "2026-12-03-harris-interactive-2103",
-     "institut": "Harris Interactive",
-     "debut": "2026-12-02",
-     "fin": "2026-12-03",
-     "echantillon": 2103,
-     "notice": "https://tolunacorporate.com/wp-content/uploads/2026/12/Rapport-Toluna-Harris-Interactive-Barometre-Presidentielle-2027-Vague-11-M6-RTL-LExpress-7-decembre-2026-1.pdf",
-     "a": 50.0,
-     "b": 50.0
-    },
-    {
-     "id": "2026-11-30-ifop-1694",
-     "institut": "Ifop",
-     "debut": "2026-11-27",
-     "fin": "2026-11-30",
-     "echantillon": 1694,
-     "notice": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10405-pres-iv-ifop-1er-decembre.pdf",
-     "a": 53.0,
-     "b": 47.0
-    },
-    {
-     "id": "2026-11-26-opinonway-912",
-     "institut": "OpinonWay",
-     "debut": "2026-11-25",
-     "fin": "2026-11-26",
-     "echantillon": 912,
-     "notice": "https://www.commission-des-sondages.fr/files/notices/2026/novembre/10400-pres-iv-vague-5-opinionway-26-novembre.pdf",
-     "a": 55.0,
-     "b": 45.0
     }
    ]
   },
@@ -7130,6 +7214,10 @@
   "faure": {
    "nom": "Olivier Faure",
    "parti": "PS"
+  },
+  "fichier-jean-luc-en-mai-2026-55261894422-cropped-jpg-melenchon": {
+   "nom": "Fichier Jean Luc En Mai 2026 55261894422 Cropped Jpg Melenchon",
+   "parti": "LFI"
   },
   "glucksmann": {
    "nom": "Raphaël Glucksmann",
