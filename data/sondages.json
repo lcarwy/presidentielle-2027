@@ -1,10 +1,10 @@
 {
- "mis_a_jour": "2026-12-08T16:38:42+00:00",
+ "mis_a_jour": "2026-12-09T16:32:42+00:00",
  "source": {
   "nom": "Wikipédia — Liste de sondages sur l'élection présidentielle française de 2027",
   "url": "https://fr.wikipedia.org/wiki/Liste_de_sondages_sur_l%27%C3%A9lection_pr%C3%A9sidentielle_fran%C3%A7aise_de_2027",
-  "revision": 242065178,
-  "revision_date": "2026-12-08T09:35:52Z",
+  "revision": 242107356,
+  "revision_date": "2026-12-09T14:33:43Z",
   "licence": "CC BY-SA 4.0"
  },
  "election": {
@@ -13,8 +13,8 @@
  },
  "sondages": [
   {
-   "id": "2026-12-03-odoxa-1032",
-   "institut": "Odoxa",
+   "id": "2026-12-03-odoxa-pour-la-presse-regionale-public-senat-et-le-nouvel-obs-1032",
+   "institut": "Odoxa pour La Presse régionale, Public Sénat et Le Nouvel Obs",
    "debut": "2026-12-02",
    "fin": "2026-12-03",
    "echantillon": 1032,
@@ -57,8 +57,8 @@
    ]
   },
   {
-   "id": "2026-12-03-ipsos-12490",
-   "institut": "Ipsos",
+   "id": "2026-12-03-ipsos-pour-le-monde-le-cevipof-la-fondation-jean-jaures-et-l-institut-montaigne-12490",
+   "institut": "Ipsos pour Le Monde, le CEVIPOF, la Fondation Jean-Jaurès et l'Institut Montaigne",
    "debut": "2026-11-26",
    "fin": "2026-12-03",
    "echantillon": 12490,
@@ -134,8 +134,8 @@
    ]
   },
   {
-   "id": "2026-12-03-harris-interactive-2103",
-   "institut": "Harris Interactive",
+   "id": "2026-12-03-harris-pour-m6-rtl-et-l-express-2103",
+   "institut": "Harris pour M6, RTL et L'Express",
    "debut": "2026-12-02",
    "fin": "2026-12-03",
    "echantillon": 2103,
@@ -227,8 +227,8 @@
    ]
   },
   {
-   "id": "2026-11-30-ifop-1694",
-   "institut": "Ifop",
+   "id": "2026-11-30-ifop-pour-lci-le-figaro-et-sud-radio-1694",
+   "institut": "Ifop pour LCI, Le Figaro et Sud Radio",
    "debut": "2026-11-27",
    "fin": "2026-11-30",
    "echantillon": 1694,
@@ -320,8 +320,8 @@
    ]
   },
   {
-   "id": "2026-11-26-opinionway-912",
-   "institut": "OpinionWay",
+   "id": "2026-11-26-opinionway-pour-rcf-et-la-vie-912",
+   "institut": "OpinionWay pour RCF et La Vie",
    "debut": "2026-11-25",
    "fin": "2026-11-26",
    "echantillon": 912,
@@ -341,7 +341,17 @@
      "dupont-aignan": 1.0,
      "le-pen": 33.0,
      "zemmour": 3.0
-    },
+    }
+   ]
+  },
+  {
+   "id": "2026-11-26-opinionway-pour-cnews-912",
+   "institut": "OpinionWay pour CNews",
+   "debut": "2026-11-25",
+   "fin": "2026-11-26",
+   "echantillon": 912,
+   "notice": "https://www.commission-des-sondages.fr/files/notices/2026/novembre/10400-pres-iv-vague-5-opinionway-26-novembre.pdf",
+   "hypotheses": [
     {
      "arthaud": 1.0,
      "melenchon": 16.0,
@@ -360,8 +370,8 @@
    ]
   },
   {
-   "id": "2026-11-26-cluster17-1534",
-   "institut": "Cluster17",
+   "id": "2026-11-26-cluster-17-pour-politico-1534",
+   "institut": "Cluster 17 pour Politico",
    "debut": "2026-11-24",
    "fin": "2026-11-26",
    "echantillon": 1534,
@@ -434,8 +444,8 @@
    ]
   },
   {
-   "id": "2026-11-19-harris-interactive-2088",
-   "institut": "Harris Interactive",
+   "id": "2026-11-19-harris-pour-m6-rtl-et-l-express-2088",
+   "institut": "Harris pour M6, RTL et L'Express",
    "debut": "2026-11-18",
    "fin": "2026-11-19",
    "echantillon": 2088,
@@ -487,8 +497,8 @@
    ]
   },
   {
-   "id": "2026-11-17-yougov-952",
-   "institut": "YouGov",
+   "id": "2026-11-17-yougov-pour-le-huffpost-952",
+   "institut": "YouGov pour Le HuffPost",
    "debut": "2026-11-12",
    "fin": "2026-11-17",
    "echantillon": 952,
@@ -562,8 +572,8 @@
    ]
   },
   {
-   "id": "2026-11-16-ifop-1690",
-   "institut": "Ifop",
+   "id": "2026-11-16-ifop-pour-tf1-lci-le-figaro-et-sud-radio-1690",
+   "institut": "Ifop pour TF1-LCI, Le Figaro et Sud Radio",
    "debut": "2026-11-13",
    "fin": "2026-11-16",
    "echantillon": 1690,
@@ -651,8 +661,8 @@
    ]
   },
   {
-   "id": "2026-11-13-elabe-1500",
-   "institut": "Elabe",
+   "id": "2026-11-13-elabe-pour-bfm-tv-et-la-tribune-dimanche-1500",
+   "institut": "Elabe pour BFM TV et La Tribune Dimanche",
    "debut": "2026-11-12",
    "fin": "2026-11-13",
    "echantillon": 1500,
@@ -738,8 +748,8 @@
    ]
   },
   {
-   "id": "2026-11-12-opinionway-964",
-   "institut": "OpinionWay",
+   "id": "2026-11-12-opinionway-pour-cnews-964",
+   "institut": "OpinionWay pour CNews",
    "debut": "2026-11-10",
    "fin": "2026-11-12",
    "echantillon": 964,
@@ -776,8 +786,8 @@
    ]
   },
   {
-   "id": "2026-11-10-opinionway-982",
-   "institut": "OpinionWay",
+   "id": "2026-11-10-opinionway-pour-les-echos-et-radio-classique-982",
+   "institut": "OpinionWay pour Les Échos et Radio Classique",
    "debut": "2026-11-09",
    "fin": "2026-11-10",
    "echantillon": 982,
@@ -826,8 +836,8 @@
    ]
   },
   {
-   "id": "2026-11-10-cluster17-1164",
-   "institut": "Cluster17",
+   "id": "2026-11-10-cluster17-pour-politico-1164",
+   "institut": "Cluster17 pour Politico",
    "debut": "2026-11-09",
    "fin": "2026-11-10",
    "echantillon": 1164,
@@ -889,8 +899,62 @@
    ]
   },
   {
-   "id": "2026-11-05-harris-interactive-2101",
-   "institut": "Harris Interactive",
+   "id": "2026-11-05-ifop-pour-sud-radio-1834",
+   "institut": "Ifop pour Sud Radio",
+   "debut": "2026-11-04",
+   "fin": "2026-11-05",
+   "echantillon": 1834,
+   "notice": "https://www.commission-des-sondages.fr/files/notices/2026/novembre/10392-pres-iv-ifop-sud-radio-20-novembre.pdf",
+   "hypotheses": [
+    {
+     "arthaud": 0.5,
+     "melenchon": 18.0,
+     "roussel": 3.0,
+     "tondelier": 3.0,
+     "glucksmann": 13.0,
+     "philippe": 19.0,
+     "dupont-aignan": 1.5,
+     "le-pen": 37.0,
+     "zemmour": 5.0
+    },
+    {
+     "arthaud": 0.5,
+     "melenchon": 18.0,
+     "roussel": 3.0,
+     "tondelier": 3.5,
+     "glucksmann": 17.0,
+     "retailleau": 14.0,
+     "dupont-aignan": 2.0,
+     "le-pen": 38.0,
+     "zemmour": 4.0
+    },
+    {
+     "arthaud": 1.0,
+     "melenchon": 17.0,
+     "roussel": 3.5,
+     "tondelier": 3.5,
+     "glucksmann": 18.0,
+     "lisnard": 14.0,
+     "dupont-aignan": 2.0,
+     "le-pen": 37.0,
+     "zemmour": 4.0
+    },
+    {
+     "arthaud": 1.0,
+     "melenchon": 18.0,
+     "roussel": 3.0,
+     "tondelier": 3.0,
+     "glucksmann": 16.0,
+     "attal": 13.0,
+     "dupont-aignan": 3.0,
+     "le-pen": 38.0,
+     "zemmour": 5.0
+    }
+   ]
+  },
+  {
+   "id": "2026-11-05-harris-pour-m6-et-rtl-2101",
+   "institut": "Harris pour M6 et RTL",
    "debut": "2026-11-03",
    "fin": "2026-11-05",
    "echantillon": 2101,
@@ -964,62 +1028,8 @@
    ]
   },
   {
-   "id": "2026-11-04-ifop-1834",
-   "institut": "Ifop",
-   "debut": "2026-11-02",
-   "fin": "2026-11-04",
-   "echantillon": 1834,
-   "notice": "https://www.commission-des-sondages.fr/files/notices/2026/novembre/10392-pres-iv-ifop-sud-radio-20-novembre.pdf",
-   "hypotheses": [
-    {
-     "arthaud": 0.5,
-     "melenchon": 18.0,
-     "roussel": 3.0,
-     "tondelier": 3.0,
-     "glucksmann": 13.0,
-     "philippe": 19.0,
-     "dupont-aignan": 1.5,
-     "le-pen": 37.0,
-     "zemmour": 5.0
-    },
-    {
-     "arthaud": 0.5,
-     "melenchon": 18.0,
-     "roussel": 3.0,
-     "tondelier": 3.5,
-     "glucksmann": 17.0,
-     "retailleau": 14.0,
-     "dupont-aignan": 2.0,
-     "le-pen": 38.0,
-     "zemmour": 4.0
-    },
-    {
-     "arthaud": 1.0,
-     "melenchon": 17.0,
-     "roussel": 3.5,
-     "tondelier": 3.5,
-     "glucksmann": 18.0,
-     "lisnard": 14.0,
-     "dupont-aignan": 2.0,
-     "le-pen": 37.0,
-     "zemmour": 4.0
-    },
-    {
-     "arthaud": 1.0,
-     "melenchon": 18.0,
-     "roussel": 3.0,
-     "tondelier": 3.0,
-     "glucksmann": 16.0,
-     "attal": 13.0,
-     "dupont-aignan": 3.0,
-     "le-pen": 38.0,
-     "zemmour": 5.0
-    }
-   ]
-  },
-  {
-   "id": "2026-10-29-ifop-1501",
-   "institut": "Ifop",
+   "id": "2026-10-29-ifop-pour-lci-1501",
+   "institut": "Ifop pour LCI",
    "debut": "2026-10-27",
    "fin": "2026-10-29",
    "echantillon": 1501,
@@ -1079,8 +1089,8 @@
    ]
   },
   {
-   "id": "2026-10-22-opinionway-973",
-   "institut": "OpinionWay",
+   "id": "2026-10-22-opinionway-pour-cnews-973",
+   "institut": "OpinionWay pour CNews",
    "debut": "2026-10-21",
    "fin": "2026-10-22",
    "echantillon": 973,
@@ -1103,8 +1113,8 @@
    ]
   },
   {
-   "id": "2026-10-22-ipsos-1500",
-   "institut": "Ipsos",
+   "id": "2026-10-22-ipsos-pour-le-parisien-1500",
+   "institut": "Ipsos pour Le Parisien",
    "debut": "2026-10-21",
    "fin": "2026-10-22",
    "echantillon": 1500,
@@ -1163,8 +1173,8 @@
    ]
   },
   {
-   "id": "2026-10-22-cluster17-2817",
-   "institut": "Cluster17",
+   "id": "2026-10-22-cluster17-pour-politico-2817",
+   "institut": "Cluster17 pour Politico",
    "debut": "2026-10-19",
    "fin": "2026-10-22",
    "echantillon": 2817,
@@ -1210,8 +1220,8 @@
    ]
   },
   {
-   "id": "2026-10-21-harris-interactive-2094",
-   "institut": "Harris Interactive",
+   "id": "2026-10-21-harris-pour-m6-et-rtl-2094",
+   "institut": "Harris pour M6 et RTL",
    "debut": "2026-10-19",
    "fin": "2026-10-21",
    "echantillon": 2094,
@@ -1285,8 +1295,8 @@
    ]
   },
   {
-   "id": "2026-10-19-ifop-1928",
-   "institut": "Ifop",
+   "id": "2026-10-19-ifop-pour-lci-le-figaro-et-sud-radio-1928",
+   "institut": "Ifop pour LCI, Le Figaro et Sud Radio",
    "debut": "2026-10-17",
    "fin": "2026-10-19",
    "echantillon": 1928,
@@ -1394,8 +1404,8 @@
    ]
   },
   {
-   "id": "2026-10-16-elabe-1701",
-   "institut": "Elabe",
+   "id": "2026-10-16-elabe-pour-bfm-tv-et-la-tribune-dimanche-1701",
+   "institut": "Elabe pour BFM TV et La Tribune Dimanche",
    "debut": "2026-10-14",
    "fin": "2026-10-16",
    "echantillon": 1701,
@@ -1480,8 +1490,8 @@
    ]
   },
   {
-   "id": "2026-10-15-yougov-1094",
-   "institut": "YouGov",
+   "id": "2026-10-15-yougov-pour-le-huffpost-1094",
+   "institut": "YouGov pour Le HuffPost",
    "debut": "2026-10-12",
    "fin": "2026-10-15",
    "echantillon": 1094,
@@ -1554,8 +1564,8 @@
    ]
   },
   {
-   "id": "2026-10-15-cluster17-1263",
-   "institut": "Cluster17",
+   "id": "2026-10-15-cluster17-pour-le-point-1263",
+   "institut": "Cluster17 pour Le Point",
    "debut": "2026-10-14",
    "fin": "2026-10-15",
    "echantillon": 1263,
@@ -1621,32 +1631,8 @@
    ]
   },
   {
-   "id": "2026-10-14-opinionway-1043",
-   "institut": "OpinionWay",
-   "debut": "2026-10-13",
-   "fin": "2026-10-14",
-   "echantillon": 1043,
-   "notice": "https://www.commission-des-sondages.fr/files/notices/2026/octobre/10319-pres-iv-opinionway-cnews-15-octobre.pdf",
-   "hypotheses": [
-    {
-     "arthaud": 1.0,
-     "melenchon": 15.0,
-     "roussel": 1.0,
-     "tondelier": 2.0,
-     "glucksmann": 13.0,
-     "attal": 5.0,
-     "philippe": 12.0,
-     "retailleau": 6.0,
-     "lisnard": 4.0,
-     "dupont-aignan": 1.0,
-     "le-pen": 35.0,
-     "zemmour": 5.0
-    }
-   ]
-  },
-  {
-   "id": "2026-10-14-opinionway-1001",
-   "institut": "OpinionWay",
+   "id": "2026-10-14-opinionway-pour-les-echos-et-radio-classique-1001",
+   "institut": "OpinionWay pour Les Échos et Radio Classique",
    "debut": "2026-10-13",
    "fin": "2026-10-14",
    "echantillon": 1001,
@@ -1692,8 +1678,32 @@
    ]
   },
   {
-   "id": "2026-10-14-ifop-1390",
-   "institut": "Ifop",
+   "id": "2026-10-14-opinionway-pour-cnews-1043",
+   "institut": "OpinionWay pour CNews",
+   "debut": "2026-10-13",
+   "fin": "2026-10-14",
+   "echantillon": 1043,
+   "notice": "https://www.commission-des-sondages.fr/files/notices/2026/octobre/10319-pres-iv-opinionway-cnews-15-octobre.pdf",
+   "hypotheses": [
+    {
+     "arthaud": 1.0,
+     "melenchon": 15.0,
+     "roussel": 1.0,
+     "tondelier": 2.0,
+     "glucksmann": 13.0,
+     "attal": 5.0,
+     "philippe": 12.0,
+     "retailleau": 6.0,
+     "lisnard": 4.0,
+     "dupont-aignan": 1.0,
+     "le-pen": 35.0,
+     "zemmour": 5.0
+    }
+   ]
+  },
+  {
+   "id": "2026-10-14-ifop-pour-lci-et-sud-radio-1390",
+   "institut": "Ifop pour LCI et Sud Radio",
    "debut": "2026-10-12",
    "fin": "2026-10-14",
    "echantillon": 1390,
@@ -1754,8 +1764,8 @@
    ]
   },
   {
-   "id": "2026-10-08-harris-interactive-2004",
-   "institut": "Harris Interactive",
+   "id": "2026-10-08-harris-pour-m6-et-rtl-2004",
+   "institut": "Harris pour M6 et RTL",
    "debut": "2026-10-05",
    "fin": "2026-10-08",
    "echantillon": 2004,
@@ -1825,8 +1835,8 @@
    ]
   },
   {
-   "id": "2026-10-07-odoxa-12005",
-   "institut": "Odoxa",
+   "id": "2026-10-07-odoxa-pour-la-presse-regionale-public-senat-et-le-nouvel-obs-12005",
+   "institut": "Odoxa pour La Presse régionale, Public Sénat et Le Nouvel Obs",
    "debut": "2026-09-24",
    "fin": "2026-10-07",
    "echantillon": 12005,
@@ -1859,8 +1869,8 @@
    ]
   },
   {
-   "id": "2026-09-29-ifop-1527",
-   "institut": "Ifop",
+   "id": "2026-09-29-ifop-pour-lci-le-figaro-et-sud-radio-1527",
+   "institut": "Ifop pour LCI, Le Figaro et Sud Radio",
    "debut": "2026-09-25",
    "fin": "2026-09-29",
    "echantillon": 1527,
@@ -1991,8 +2001,8 @@
    ]
   },
   {
-   "id": "2026-09-24-harris-interactive-1974",
-   "institut": "Harris Interactive",
+   "id": "2026-09-24-harris-pour-m6-et-rtl-1974",
+   "institut": "Harris pour M6 et RTL",
    "debut": "2026-09-22",
    "fin": "2026-09-24",
    "echantillon": 1974,
@@ -2062,8 +2072,8 @@
    ]
   },
   {
-   "id": "2026-09-21-yougov-1103",
-   "institut": "YouGov",
+   "id": "2026-09-21-yougov-pour-le-huffpost-1103",
+   "institut": "YouGov pour Le HuffPost",
    "debut": "2026-09-17",
    "fin": "2026-09-21",
    "echantillon": 1103,
@@ -2148,8 +2158,8 @@
    ]
   },
   {
-   "id": "2026-09-16-cluster17-1943",
-   "institut": "Cluster17",
+   "id": "2026-09-16-cluster17-pour-politico-1943",
+   "institut": "Cluster17 pour Politico",
    "debut": "2026-09-15",
    "fin": "2026-09-16",
    "echantillon": 1943,
@@ -2193,8 +2203,8 @@
    ]
   },
   {
-   "id": "2026-09-11-ifop-1548",
-   "institut": "Ifop",
+   "id": "2026-09-11-ifop-pour-le-parti-du-vote-blanc-1548",
+   "institut": "Ifop pour le Parti du vote blanc",
    "debut": "2026-09-09",
    "fin": "2026-09-11",
    "echantillon": 1548,
@@ -2216,8 +2226,8 @@
    ]
   },
   {
-   "id": "2026-09-10-opinionway-1001",
-   "institut": "OpinionWay",
+   "id": "2026-09-10-opinionway-pour-cnews-1001",
+   "institut": "OpinionWay pour CNews",
    "debut": "2026-09-09",
    "fin": "2026-09-10",
    "echantillon": 1001,
@@ -2265,8 +2275,8 @@
    ]
   },
   {
-   "id": "2026-09-10-harris-interactive-2052",
-   "institut": "Harris Interactive",
+   "id": "2026-09-10-harris-pour-m6-et-rtl-2052",
+   "institut": "Harris pour M6 et RTL",
    "debut": "2026-09-08",
    "fin": "2026-09-10",
    "echantillon": 2052,
@@ -2336,8 +2346,8 @@
    ]
   },
   {
-   "id": "2026-09-09-opinionway-1001",
-   "institut": "OpinionWay",
+   "id": "2026-09-09-opinionway-pour-les-echos-et-radio-classique-1001",
+   "institut": "OpinionWay pour Les Échos et Radio Classique",
    "debut": "2026-09-08",
    "fin": "2026-09-09",
    "echantillon": 1001,
@@ -2383,8 +2393,8 @@
    ]
   },
   {
-   "id": "2026-09-09-ipsos-13060",
-   "institut": "Ipsos",
+   "id": "2026-09-09-ipsos-pour-le-cevipof-le-monde-la-fondation-jean-jaures-et-l-institut-montaigne-13060",
+   "institut": "Ipsos pour le CEVIPOF, Le Monde, la Fondation Jean-Jaurès et l'Institut Montaigne",
    "debut": "2026-09-03",
    "fin": "2026-09-09",
    "echantillon": 13060,
@@ -2467,8 +2477,8 @@
    ]
   },
   {
-   "id": "2026-09-04-opinionway-1034",
-   "institut": "OpinionWay",
+   "id": "2026-09-04-opinionway-pour-sebastien-bonnal-1034",
+   "institut": "OpinionWay pour Sébastien Bonnal",
    "debut": "2026-09-02",
    "fin": "2026-09-04",
    "echantillon": 1034,
@@ -2489,8 +2499,8 @@
    ]
   },
   {
-   "id": "2026-09-03-opinionway-1003",
-   "institut": "OpinionWay",
+   "id": "2026-09-03-opinionway-pour-le-journal-du-dimanche-1003",
+   "institut": "OpinionWay pour Le Journal du dimanche",
    "debut": "2026-09-02",
    "fin": "2026-09-03",
    "echantillon": 1003,
@@ -2533,8 +2543,8 @@
    ]
   },
   {
-   "id": "2026-09-02-ipsos-1500",
-   "institut": "Ipsos",
+   "id": "2026-09-02-ipsos-pour-le-parisien-1500",
+   "institut": "Ipsos pour Le Parisien",
    "debut": "2026-08-31",
    "fin": "2026-09-02",
    "echantillon": 1500,
@@ -2617,8 +2627,8 @@
    ]
   },
   {
-   "id": "2026-09-01-cluster17-1711",
-   "institut": "Cluster17",
+   "id": "2026-09-01-cluster17-pour-le-point-1711",
+   "institut": "Cluster17 pour Le Point",
    "debut": "2026-08-31",
    "fin": "2026-09-01",
    "echantillon": 1711,
@@ -2662,8 +2672,8 @@
    ]
   },
   {
-   "id": "2026-08-28-elabe-1501",
-   "institut": "Elabe",
+   "id": "2026-08-28-elabe-pour-bfm-tv-et-la-tribune-dimanche-1501",
+   "institut": "Elabe pour BFM TV et La Tribune Dimanche",
    "debut": "2026-08-26",
    "fin": "2026-08-28",
    "echantillon": 1501,
@@ -2743,8 +2753,8 @@
    ]
   },
   {
-   "id": "2026-08-25-ifop-1598",
-   "institut": "Ifop",
+   "id": "2026-08-25-ifop-pour-lci-le-figaro-et-sud-radio-1598",
+   "institut": "Ifop pour LCI, Le Figaro et Sud Radio",
    "debut": "2026-08-24",
    "fin": "2026-08-25",
    "echantillon": 1598,
@@ -2832,8 +2842,8 @@
    ]
   },
   {
-   "id": "2026-08-19-harris-interactive-1764",
-   "institut": "Harris Interactive",
+   "id": "2026-08-19-harris-pour-m6-et-rtl-1764",
+   "institut": "Harris pour M6 et RTL",
    "debut": "2026-08-18",
    "fin": "2026-08-19",
    "echantillon": 1764,
@@ -2903,8 +2913,8 @@
    ]
   },
   {
-   "id": "2026-07-24-cluster17-1506",
-   "institut": "Cluster17",
+   "id": "2026-07-24-cluster17-pour-le-grand-continent-1506",
+   "institut": "Cluster17 pour Le Grand Continent",
    "debut": "2026-07-22",
    "fin": "2026-07-24",
    "echantillon": 1506,
@@ -2937,8 +2947,8 @@
    ]
   },
   {
-   "id": "2026-07-10-verian-1047",
-   "institut": "Verian",
+   "id": "2026-07-10-verian-pour-l-hemicycle-1047",
+   "institut": "Verian pour L'Hémicycle",
    "debut": "2026-07-08",
    "fin": "2026-07-10",
    "echantillon": 1047,
@@ -2957,8 +2967,8 @@
    ]
   },
   {
-   "id": "2026-07-10-elabe-1503",
-   "institut": "Elabe",
+   "id": "2026-07-10-elabe-pour-bfm-tv-et-la-tribune-dimanche-1503",
+   "institut": "Elabe pour BFM TV et La Tribune Dimanche",
    "debut": "2026-07-09",
    "fin": "2026-07-10",
    "echantillon": 1503,
@@ -3038,8 +3048,8 @@
    ]
   },
   {
-   "id": "2026-07-09-opinionway-963",
-   "institut": "OpinionWay",
+   "id": "2026-07-09-opinionway-pour-les-echos-et-radio-classique-963",
+   "institut": "OpinionWay pour Les Échos et Radio Classique",
    "debut": "2026-07-08",
    "fin": "2026-07-09",
    "echantillon": 963,
@@ -3082,8 +3092,8 @@
    ]
   },
   {
-   "id": "2026-07-08-ifop-984",
-   "institut": "Ifop",
+   "id": "2026-07-08-ifop-pour-lci-et-le-figaro-984",
+   "institut": "Ifop pour LCI et Le Figaro",
    "debut": "2026-07-07",
    "fin": "2026-07-08",
    "echantillon": 984,
@@ -3116,8 +3126,8 @@
    ]
   },
   {
-   "id": "2026-07-08-harris-interactive-1592",
-   "institut": "Harris Interactive",
+   "id": "2026-07-08-harris-pour-m6-et-rtl-1592",
+   "institut": "Harris pour M6 et RTL",
    "debut": "2026-07-07",
    "fin": "2026-07-08",
    "echantillon": 1592,
@@ -3187,8 +3197,8 @@
    ]
   },
   {
-   "id": "2026-06-24-ifop-1415",
-   "institut": "Ifop",
+   "id": "2026-06-24-ifop-pour-lci-le-figaro-et-sud-radio-1415",
+   "institut": "Ifop pour LCI, Le Figaro et Sud Radio",
    "debut": "2026-06-22",
    "fin": "2026-06-24",
    "echantillon": 1415,
@@ -3196,7 +3206,7 @@
    "hypotheses": [
     {
      "arthaud": 0.5,
-     "fichier-jean-luc-en-mai-2026-55261894422-cropped-jpg-melenchon": 13.0,
+     "melenchon": 13.0,
      "roussel": 3.0,
      "tondelier": 2.5,
      "glucksmann": 9.0,
@@ -3209,7 +3219,7 @@
     },
     {
      "arthaud": 0.5,
-     "fichier-jean-luc-en-mai-2026-55261894422-cropped-jpg-melenchon": 13.0,
+     "melenchon": 13.0,
      "roussel": 3.0,
      "tondelier": 3.5,
      "glucksmann": 10.0,
@@ -3221,7 +3231,7 @@
     },
     {
      "arthaud": 0.5,
-     "fichier-jean-luc-en-mai-2026-55261894422-cropped-jpg-melenchon": 13.0,
+     "melenchon": 13.0,
      "roussel": 2.5,
      "tondelier": 3.5,
      "glucksmann": 11.0,
@@ -3233,7 +3243,7 @@
     },
     {
      "arthaud": 1.0,
-     "fichier-jean-luc-en-mai-2026-55261894422-cropped-jpg-melenchon": 12.0,
+     "melenchon": 12.0,
      "roussel": 3.0,
      "tondelier": 4.0,
      "glucksmann": 9.0,
@@ -3245,7 +3255,7 @@
     },
     {
      "arthaud": 1.0,
-     "fichier-jean-luc-en-mai-2026-55261894422-cropped-jpg-melenchon": 13.0,
+     "melenchon": 13.0,
      "roussel": 3.0,
      "tondelier": 3.0,
      "glucksmann": 11.0,
@@ -3257,7 +3267,7 @@
     },
     {
      "arthaud": 1.5,
-     "fichier-jean-luc-en-mai-2026-55261894422-cropped-jpg-melenchon": 15.0,
+     "melenchon": 15.0,
      "hollande": 9.0,
      "philippe": 21.0,
      "retailleau": 10.0,
@@ -3267,7 +3277,7 @@
     },
     {
      "arthaud": 1.5,
-     "fichier-jean-luc-en-mai-2026-55261894422-cropped-jpg-melenchon": 14.0,
+     "melenchon": 14.0,
      "glucksmann": 11.0,
      "philippe": 20.0,
      "retailleau": 11.0,
@@ -3277,7 +3287,7 @@
     },
     {
      "arthaud": 1.0,
-     "fichier-jean-luc-en-mai-2026-55261894422-cropped-jpg-melenchon": 13.0,
+     "melenchon": 13.0,
      "roussel": 2.5,
      "tondelier": 3.5,
      "glucksmann": 8.0,
@@ -3290,8 +3300,8 @@
    ]
   },
   {
-   "id": "2026-06-11-opinionway-1001",
-   "institut": "OpinionWay",
+   "id": "2026-06-11-opinionway-pour-le-journal-du-dimanche-1001",
+   "institut": "OpinionWay pour Le Journal du dimanche",
    "debut": "2026-06-10",
    "fin": "2026-06-11",
    "echantillon": 1001,
@@ -3299,7 +3309,7 @@
    "hypotheses": [
     {
      "arthaud": 1.0,
-     "fichier-jean-luc-en-mai-2026-55261894422-cropped-jpg-melenchon": 16.0,
+     "melenchon": 16.0,
      "glucksmann": 16.0,
      "philippe": 19.0,
      "retailleau": 9.0,
@@ -3309,7 +3319,7 @@
     },
     {
      "arthaud": 1.0,
-     "fichier-jean-luc-en-mai-2026-55261894422-cropped-jpg-melenchon": 16.0,
+     "melenchon": 16.0,
      "glucksmann": 16.0,
      "philippe": 19.0,
      "retailleau": 9.0,
@@ -3319,7 +3329,7 @@
     },
     {
      "arthaud": 1.0,
-     "fichier-jean-luc-en-mai-2026-55261894422-cropped-jpg-melenchon": 13.0,
+     "melenchon": 13.0,
      "roussel": 3.0,
      "tondelier": 5.0,
      "glucksmann": 13.0,
@@ -3331,7 +3341,7 @@
     },
     {
      "arthaud": 1.0,
-     "fichier-jean-luc-en-mai-2026-55261894422-cropped-jpg-melenchon": 13.0,
+     "melenchon": 13.0,
      "roussel": 3.0,
      "tondelier": 5.0,
      "glucksmann": 13.0,
@@ -3343,7 +3353,7 @@
     },
     {
      "arthaud": 1.0,
-     "fichier-jean-luc-en-mai-2026-55261894422-cropped-jpg-melenchon": 13.0,
+     "melenchon": 13.0,
      "roussel": 4.0,
      "tondelier": 4.0,
      "glucksmann": 14.0,
@@ -3355,7 +3365,7 @@
     },
     {
      "arthaud": 1.0,
-     "fichier-jean-luc-en-mai-2026-55261894422-cropped-jpg-melenchon": 13.0,
+     "melenchon": 13.0,
      "roussel": 4.0,
      "tondelier": 4.0,
      "glucksmann": 14.0,
@@ -3368,8 +3378,8 @@
    ]
   },
   {
-   "id": "2026-05-28-ipsos-1500",
-   "institut": "Ipsos",
+   "id": "2026-05-28-ipsos-pour-le-parisien-1500",
+   "institut": "Ipsos pour Le Parisien",
    "debut": "2026-05-27",
    "fin": "2026-05-28",
    "echantillon": 1500,
@@ -3377,7 +3387,7 @@
    "hypotheses": [
     {
      "arthaud": 1.0,
-     "fichier-jean-luc-en-mai-2026-55261894422-cropped-jpg-melenchon": 13.0,
+     "melenchon": 13.0,
      "roussel": 3.0,
      "tondelier": 4.0,
      "glucksmann": 11.0,
@@ -3390,7 +3400,7 @@
     },
     {
      "arthaud": 1.0,
-     "fichier-jean-luc-en-mai-2026-55261894422-cropped-jpg-melenchon": 13.0,
+     "melenchon": 13.0,
      "roussel": 3.0,
      "tondelier": 4.0,
      "glucksmann": 11.0,
@@ -3403,7 +3413,7 @@
     },
     {
      "arthaud": 1.0,
-     "fichier-jean-luc-en-mai-2026-55261894422-cropped-jpg-melenchon": 13.5,
+     "melenchon": 13.5,
      "roussel": 4.0,
      "tondelier": 4.0,
      "hollande": 7.0,
@@ -3416,7 +3426,7 @@
     },
     {
      "arthaud": 1.0,
-     "fichier-jean-luc-en-mai-2026-55261894422-cropped-jpg-melenchon": 13.5,
+     "melenchon": 13.5,
      "roussel": 4.0,
      "tondelier": 4.0,
      "hollande": 7.0,
@@ -3429,7 +3439,7 @@
     },
     {
      "arthaud": 1.0,
-     "fichier-jean-luc-en-mai-2026-55261894422-cropped-jpg-melenchon": 13.0,
+     "melenchon": 13.0,
      "roussel": 3.0,
      "tondelier": 4.0,
      "glucksmann": 14.0,
@@ -3441,7 +3451,7 @@
     },
     {
      "arthaud": 1.0,
-     "fichier-jean-luc-en-mai-2026-55261894422-cropped-jpg-melenchon": 13.0,
+     "melenchon": 13.0,
      "roussel": 3.0,
      "tondelier": 4.0,
      "glucksmann": 13.0,
@@ -3453,7 +3463,7 @@
     },
     {
      "arthaud": 1.0,
-     "fichier-jean-luc-en-mai-2026-55261894422-cropped-jpg-melenchon": 13.5,
+     "melenchon": 13.5,
      "roussel": 3.5,
      "tondelier": 5.0,
      "hollande": 8.0,
@@ -3465,7 +3475,7 @@
     },
     {
      "arthaud": 1.0,
-     "fichier-jean-luc-en-mai-2026-55261894422-cropped-jpg-melenchon": 13.5,
+     "melenchon": 13.5,
      "roussel": 4.0,
      "tondelier": 5.0,
      "hollande": 7.5,
@@ -3478,8 +3488,8 @@
    ]
   },
   {
-   "id": "2026-05-28-ifop-1501",
-   "institut": "Ifop",
+   "id": "2026-05-28-ifop-pour-lci-le-figaro-et-sud-radio-1501",
+   "institut": "Ifop pour LCI, Le Figaro et Sud Radio",
    "debut": "2026-05-26",
    "fin": "2026-05-28",
    "echantillon": 1501,
@@ -3487,7 +3497,7 @@
    "hypotheses": [
     {
      "arthaud": 0.5,
-     "fichier-jean-luc-en-mai-2026-55261894422-cropped-jpg-melenchon": 13.0,
+     "melenchon": 13.0,
      "roussel": 2.5,
      "tondelier": 4.0,
      "glucksmann": 9.0,
@@ -3500,7 +3510,7 @@
     },
     {
      "arthaud": 0.5,
-     "fichier-jean-luc-en-mai-2026-55261894422-cropped-jpg-melenchon": 13.0,
+     "melenchon": 13.0,
      "roussel": 3.5,
      "tondelier": 4.0,
      "glucksmann": 10.0,
@@ -3513,7 +3523,7 @@
     },
     {
      "arthaud": 0.5,
-     "fichier-jean-luc-en-mai-2026-55261894422-cropped-jpg-melenchon": 13.0,
+     "melenchon": 13.0,
      "roussel": 3.0,
      "tondelier": 4.0,
      "glucksmann": 11.0,
@@ -3526,7 +3536,7 @@
     },
     {
      "arthaud": 0.5,
-     "fichier-jean-luc-en-mai-2026-55261894422-cropped-jpg-melenchon": 13.0,
+     "melenchon": 13.0,
      "roussel": 3.0,
      "tondelier": 4.0,
      "glucksmann": 11.0,
@@ -3539,7 +3549,7 @@
     },
     {
      "arthaud": 0.5,
-     "fichier-jean-luc-en-mai-2026-55261894422-cropped-jpg-melenchon": 13.0,
+     "melenchon": 13.0,
      "roussel": 3.0,
      "tondelier": 3.5,
      "glucksmann": 11.5,
@@ -3552,7 +3562,7 @@
     },
     {
      "arthaud": 0.5,
-     "fichier-jean-luc-en-mai-2026-55261894422-cropped-jpg-melenchon": 14.0,
+     "melenchon": 14.0,
      "roussel": 4.0,
      "tondelier": 5.0,
      "hollande": 8.0,
@@ -3564,7 +3574,7 @@
     },
     {
      "arthaud": 1.0,
-     "fichier-jean-luc-en-mai-2026-55261894422-cropped-jpg-melenchon": 13.5,
+     "melenchon": 13.5,
      "roussel": 3.5,
      "tondelier": 5.0,
      "hollande": 8.0,
@@ -3576,7 +3586,7 @@
     },
     {
      "arthaud": 0.5,
-     "fichier-jean-luc-en-mai-2026-55261894422-cropped-jpg-melenchon": 12.5,
+     "melenchon": 12.5,
      "roussel": 3.0,
      "tondelier": 4.0,
      "glucksmann": 9.0,
@@ -3588,7 +3598,7 @@
     },
     {
      "arthaud": 0.5,
-     "fichier-jean-luc-en-mai-2026-55261894422-cropped-jpg-melenchon": 13.5,
+     "melenchon": 13.5,
      "roussel": 6.0,
      "tondelier": 4.0,
      "faure": 4.0,
@@ -3600,7 +3610,7 @@
     },
     {
      "arthaud": 1.5,
-     "fichier-jean-luc-en-mai-2026-55261894422-cropped-jpg-melenchon": 15.0,
+     "melenchon": 15.0,
      "hollande": 11.0,
      "philippe": 22.0,
      "retailleau": 10.0,
@@ -3610,7 +3620,7 @@
     },
     {
      "arthaud": 1.0,
-     "fichier-jean-luc-en-mai-2026-55261894422-cropped-jpg-melenchon": 15.0,
+     "melenchon": 15.0,
      "glucksmann": 12.0,
      "philippe": 22.0,
      "retailleau": 10.0,
@@ -3621,8 +3631,8 @@
    ]
   },
   {
-   "id": "2026-05-27-harris-interactive-1744",
-   "institut": "Harris Interactive",
+   "id": "2026-05-27-harris-pour-m6-et-rtl-1744",
+   "institut": "Harris pour M6 et RTL",
    "debut": "2026-05-25",
    "fin": "2026-05-27",
    "echantillon": 1744,
@@ -3630,7 +3640,7 @@
    "hypotheses": [
     {
      "arthaud": 1.0,
-     "fichier-jean-luc-en-mai-2026-55261894422-cropped-jpg-melenchon": 15.0,
+     "melenchon": 15.0,
      "roussel": 3.0,
      "tondelier": 3.0,
      "glucksmann": 10.0,
@@ -3642,7 +3652,7 @@
     },
     {
      "arthaud": 1.0,
-     "fichier-jean-luc-en-mai-2026-55261894422-cropped-jpg-melenchon": 15.0,
+     "melenchon": 15.0,
      "roussel": 4.0,
      "tondelier": 3.0,
      "glucksmann": 11.0,
@@ -3654,7 +3664,7 @@
     },
     {
      "arthaud": 1.0,
-     "fichier-jean-luc-en-mai-2026-55261894422-cropped-jpg-melenchon": 14.0,
+     "melenchon": 14.0,
      "roussel": 3.0,
      "tondelier": 3.0,
      "glucksmann": 11.0,
@@ -3666,7 +3676,7 @@
     },
     {
      "arthaud": 1.0,
-     "fichier-jean-luc-en-mai-2026-55261894422-cropped-jpg-melenchon": 15.0,
+     "melenchon": 15.0,
      "roussel": 4.0,
      "tondelier": 3.0,
      "glucksmann": 11.0,
@@ -3678,7 +3688,7 @@
     },
     {
      "arthaud": 1.0,
-     "fichier-jean-luc-en-mai-2026-55261894422-cropped-jpg-melenchon": 14.0,
+     "melenchon": 14.0,
      "roussel": 3.0,
      "tondelier": 3.0,
      "glucksmann": 10.0,
@@ -3692,8 +3702,8 @@
    ]
   },
   {
-   "id": "2026-05-21-odoxa-1005",
-   "institut": "Odoxa",
+   "id": "2026-05-21-odoxa-pour-public-senat-et-la-presse-regionale-1005",
+   "institut": "Odoxa pour Public Sénat et La Presse régionale",
    "debut": "2026-05-20",
    "fin": "2026-05-21",
    "echantillon": 1005,
@@ -3701,7 +3711,7 @@
    "hypotheses": [
     {
      "arthaud": 0.5,
-     "fichier-jean-luc-en-mai-2026-55261894422-cropped-jpg-melenchon": 16.0,
+     "melenchon": 16.0,
      "roussel": 2.5,
      "tondelier": 4.0,
      "glucksmann": 11.0,
@@ -3714,8 +3724,8 @@
    ]
   },
   {
-   "id": "2026-04-30-harris-interactive-1725",
-   "institut": "Harris Interactive",
+   "id": "2026-04-30-harris-pour-m6-et-rtl-1725",
+   "institut": "Harris pour M6 et RTL",
    "debut": "2026-04-28",
    "fin": "2026-04-30",
    "echantillon": 1725,
@@ -3723,7 +3733,7 @@
    "hypotheses": [
     {
      "arthaud": 1.0,
-     "fichier-jean-luc-en-mai-2026-55261894422-cropped-jpg-melenchon": 12.0,
+     "melenchon": 12.0,
      "roussel": 4.0,
      "tondelier": 4.0,
      "glucksmann": 11.0,
@@ -3735,7 +3745,7 @@
     },
     {
      "arthaud": 1.0,
-     "fichier-jean-luc-en-mai-2026-55261894422-cropped-jpg-melenchon": 13.0,
+     "melenchon": 13.0,
      "roussel": 3.0,
      "tondelier": 4.0,
      "glucksmann": 12.0,
@@ -3747,7 +3757,7 @@
     },
     {
      "arthaud": 1.0,
-     "fichier-jean-luc-en-mai-2026-55261894422-cropped-jpg-melenchon": 12.0,
+     "melenchon": 12.0,
      "roussel": 4.0,
      "tondelier": 4.0,
      "glucksmann": 11.0,
@@ -3759,7 +3769,7 @@
     },
     {
      "arthaud": 1.0,
-     "fichier-jean-luc-en-mai-2026-55261894422-cropped-jpg-melenchon": 12.0,
+     "melenchon": 12.0,
      "roussel": 4.0,
      "tondelier": 4.0,
      "glucksmann": 12.0,
@@ -3772,8 +3782,8 @@
    ]
   },
   {
-   "id": "2026-03-27-elabe-1504",
-   "institut": "Elabe",
+   "id": "2026-03-27-elabe-pour-bfm-tv-et-la-tribune-dimanche-1504",
+   "institut": "Elabe pour BFM TV et La Tribune Dimanche",
    "debut": "2026-03-25",
    "fin": "2026-03-27",
    "echantillon": 1504,
@@ -3781,7 +3791,7 @@
    "hypotheses": [
     {
      "arthaud": 0.5,
-     "fichier-jean-luc-en-mai-2026-55261894422-cropped-jpg-melenchon": 10.5,
+     "melenchon": 10.5,
      "roussel": 3.0,
      "tondelier": 4.5,
      "glucksmann": 10.5,
@@ -3794,7 +3804,7 @@
     },
     {
      "arthaud": 0.5,
-     "fichier-jean-luc-en-mai-2026-55261894422-cropped-jpg-melenchon": 11.5,
+     "melenchon": 11.5,
      "roussel": 3.5,
      "tondelier": 5.0,
      "glucksmann": 8.5,
@@ -3807,7 +3817,7 @@
     },
     {
      "arthaud": 1.0,
-     "fichier-jean-luc-en-mai-2026-55261894422-cropped-jpg-melenchon": 12.0,
+     "melenchon": 12.0,
      "roussel": 4.0,
      "tondelier": 4.5,
      "faure": 4.5,
@@ -3819,7 +3829,7 @@
     },
     {
      "arthaud": 1.0,
-     "fichier-jean-luc-en-mai-2026-55261894422-cropped-jpg-melenchon": 12.0,
+     "melenchon": 12.0,
      "roussel": 2.5,
      "tondelier": 4.0,
      "glucksmann": 12.5,
@@ -3832,7 +3842,7 @@
     },
     {
      "arthaud": 0.5,
-     "fichier-jean-luc-en-mai-2026-55261894422-cropped-jpg-melenchon": 13.0,
+     "melenchon": 13.0,
      "roussel": 3.0,
      "tondelier": 5.0,
      "glucksmann": 12.5,
@@ -3845,7 +3855,7 @@
     },
     {
      "arthaud": 1.0,
-     "fichier-jean-luc-en-mai-2026-55261894422-cropped-jpg-melenchon": 11.0,
+     "melenchon": 11.0,
      "roussel": 3.0,
      "ruffin": 8.0,
      "glucksmann": 12.0,
@@ -3859,8 +3869,8 @@
    ]
   },
   {
-   "id": "2026-03-26-odoxa-1299",
-   "institut": "Odoxa",
+   "id": "2026-03-26-odoxa-pour-public-senat-et-la-presse-regionale-1299",
+   "institut": "Odoxa pour Public Sénat et La Presse régionale",
    "debut": "2026-03-25",
    "fin": "2026-03-26",
    "echantillon": 1299,
@@ -3868,7 +3878,7 @@
    "hypotheses": [
     {
      "arthaud": 1.0,
-     "fichier-jean-luc-en-mai-2026-55261894422-cropped-jpg-melenchon": 12.0,
+     "melenchon": 12.0,
      "roussel": 2.0,
      "tondelier": 5.0,
      "glucksmann": 10.0,
@@ -3880,7 +3890,7 @@
     },
     {
      "arthaud": 1.0,
-     "fichier-jean-luc-en-mai-2026-55261894422-cropped-jpg-melenchon": 13.0,
+     "melenchon": 13.0,
      "roussel": 2.0,
      "tondelier": 4.0,
      "glucksmann": 10.0,
@@ -3892,8 +3902,8 @@
    ]
   },
   {
-   "id": "2026-03-22-harris-interactive-1062",
-   "institut": "Harris Interactive",
+   "id": "2026-03-22-harris-pour-m6-et-rtl-1062",
+   "institut": "Harris pour M6 et RTL",
    "debut": "2026-03-22",
    "fin": "2026-03-22",
    "echantillon": 1062,
@@ -3901,7 +3911,7 @@
    "hypotheses": [
     {
      "arthaud": 1.0,
-     "fichier-jean-luc-en-mai-2026-55261894422-cropped-jpg-melenchon": 11.0,
+     "melenchon": 11.0,
      "roussel": 3.0,
      "tondelier": 4.0,
      "glucksmann": 14.0,
@@ -3913,7 +3923,7 @@
     },
     {
      "arthaud": 1.0,
-     "fichier-jean-luc-en-mai-2026-55261894422-cropped-jpg-melenchon": 11.0,
+     "melenchon": 11.0,
      "roussel": 3.0,
      "tondelier": 5.0,
      "glucksmann": 14.0,
@@ -3926,8 +3936,8 @@
    ]
   },
   {
-   "id": "2026-02-27-ifop-1393",
-   "institut": "Ifop",
+   "id": "2026-02-27-ifop-pour-sud-radio-et-le-figaro-1393",
+   "institut": "Ifop pour Sud Radio et Le Figaro",
    "debut": "2026-02-26",
    "fin": "2026-02-27",
    "echantillon": 1393,
@@ -3935,7 +3945,7 @@
    "hypotheses": [
     {
      "arthaud": 1.0,
-     "fichier-jean-luc-en-mai-2026-55261894422-cropped-jpg-melenchon": 11.0,
+     "melenchon": 11.0,
      "roussel": 2.0,
      "tondelier": 4.0,
      "glucksmann": 10.0,
@@ -3948,7 +3958,7 @@
     },
     {
      "arthaud": 1.0,
-     "fichier-jean-luc-en-mai-2026-55261894422-cropped-jpg-melenchon": 10.0,
+     "melenchon": 10.0,
      "roussel": 2.0,
      "tondelier": 4.0,
      "glucksmann": 11.0,
@@ -3961,7 +3971,7 @@
     },
     {
      "arthaud": 2.0,
-     "fichier-jean-luc-en-mai-2026-55261894422-cropped-jpg-melenchon": 10.0,
+     "melenchon": 10.0,
      "roussel": 3.0,
      "tondelier": 4.0,
      "glucksmann": 12.0,
@@ -3974,7 +3984,7 @@
     },
     {
      "arthaud": 2.0,
-     "fichier-jean-luc-en-mai-2026-55261894422-cropped-jpg-melenchon": 11.0,
+     "melenchon": 11.0,
      "roussel": 2.0,
      "tondelier": 4.5,
      "glucksmann": 12.0,
@@ -3987,7 +3997,7 @@
     },
     {
      "arthaud": 1.5,
-     "fichier-jean-luc-en-mai-2026-55261894422-cropped-jpg-melenchon": 10.0,
+     "melenchon": 10.0,
      "roussel": 3.0,
      "tondelier": 4.0,
      "glucksmann": 13.0,
@@ -4000,7 +4010,7 @@
     },
     {
      "arthaud": 2.0,
-     "fichier-jean-luc-en-mai-2026-55261894422-cropped-jpg-melenchon": 10.0,
+     "melenchon": 10.0,
      "roussel": 3.0,
      "tondelier": 4.5,
      "glucksmann": 13.0,
@@ -4013,7 +4023,7 @@
     },
     {
      "arthaud": 2.0,
-     "fichier-jean-luc-en-mai-2026-55261894422-cropped-jpg-melenchon": 12.0,
+     "melenchon": 12.0,
      "roussel": 2.5,
      "tondelier": 4.5,
      "glucksmann": 11.0,
@@ -4024,7 +4034,7 @@
     },
     {
      "arthaud": 2.0,
-     "fichier-jean-luc-en-mai-2026-55261894422-cropped-jpg-melenchon": 12.0,
+     "melenchon": 12.0,
      "roussel": 3.0,
      "tondelier": 5.0,
      "glucksmann": 16.0,
@@ -4035,7 +4045,7 @@
     },
     {
      "arthaud": 2.0,
-     "fichier-jean-luc-en-mai-2026-55261894422-cropped-jpg-melenchon": 11.0,
+     "melenchon": 11.0,
      "roussel": 3.0,
      "tondelier": 5.0,
      "hollande": 8.0,
@@ -4047,7 +4057,7 @@
     },
     {
      "arthaud": 2.0,
-     "fichier-jean-luc-en-mai-2026-55261894422-cropped-jpg-melenchon": 11.0,
+     "melenchon": 11.0,
      "roussel": 3.0,
      "tondelier": 5.0,
      "faure": 5.0,
@@ -4060,15 +4070,15 @@
    ]
   },
   {
-   "id": "2025-11-20-verian-938",
-   "institut": "Verian",
+   "id": "2025-11-20-verian-pour-l-hemicycle-938",
+   "institut": "Verian pour L'Hémicycle",
    "debut": "2025-11-18",
    "fin": "2025-11-20",
    "echantillon": 938,
    "notice": "https://www.commission-des-sondages.fr/files/notices/2025/novembre/10024-pres-verian-lhemicycle-27-novembre.pdf",
    "hypotheses": [
     {
-     "fichier-jean-luc-en-mai-2026-55261894422-cropped-jpg-melenchon": 12.0,
+     "melenchon": 12.0,
      "roussel": 3.0,
      "tondelier": 5.0,
      "glucksmann": 13.0,
@@ -4081,8 +4091,8 @@
    ]
   },
   {
-   "id": "2025-11-20-odoxa-1300",
-   "institut": "Odoxa",
+   "id": "2025-11-20-odoxa-pour-public-senat-et-la-presse-regionale-1300",
+   "institut": "Odoxa pour Public Sénat et La Presse régionale",
    "debut": "2025-11-19",
    "fin": "2025-11-20",
    "echantillon": 1300,
@@ -4090,7 +4100,7 @@
    "hypotheses": [
     {
      "arthaud": 1.0,
-     "fichier-jean-luc-en-mai-2026-55261894422-cropped-jpg-melenchon": 12.0,
+     "melenchon": 12.0,
      "roussel": 3.0,
      "tondelier": 6.5,
      "glucksmann": 14.5,
@@ -4102,7 +4112,7 @@
     },
     {
      "arthaud": 1.0,
-     "fichier-jean-luc-en-mai-2026-55261894422-cropped-jpg-melenchon": 11.0,
+     "melenchon": 11.0,
      "roussel": 3.0,
      "tondelier": 6.0,
      "glucksmann": 13.5,
@@ -4115,8 +4125,8 @@
    ]
   },
   {
-   "id": "2025-10-31-elabe-1396",
-   "institut": "Elabe",
+   "id": "2025-10-31-elabe-pour-bfm-tv-et-la-tribune-dimanche-1396",
+   "institut": "Elabe pour BFM TV et La Tribune Dimanche",
    "debut": "2025-10-30",
    "fin": "2025-10-31",
    "echantillon": 1396,
@@ -4124,7 +4134,7 @@
    "hypotheses": [
     {
      "arthaud": 1.0,
-     "fichier-jean-luc-en-mai-2026-55261894422-cropped-jpg-melenchon": 12.0,
+     "melenchon": 12.0,
      "roussel": 3.0,
      "tondelier": 5.5,
      "hollande": 6.5,
@@ -4137,7 +4147,7 @@
     },
     {
      "arthaud": 1.0,
-     "fichier-jean-luc-en-mai-2026-55261894422-cropped-jpg-melenchon": 12.5,
+     "melenchon": 12.5,
      "roussel": 4.5,
      "tondelier": 5.5,
      "faure": 5.5,
@@ -4150,7 +4160,7 @@
     },
     {
      "arthaud": 1.5,
-     "fichier-jean-luc-en-mai-2026-55261894422-cropped-jpg-melenchon": 13.0,
+     "melenchon": 13.0,
      "roussel": 3.0,
      "tondelier": 5.0,
      "glucksmann": 13.0,
@@ -4163,7 +4173,7 @@
     },
     {
      "arthaud": 1.5,
-     "fichier-jean-luc-en-mai-2026-55261894422-cropped-jpg-melenchon": 11.5,
+     "melenchon": 11.5,
      "roussel": 3.0,
      "tondelier": 4.5,
      "glucksmann": 12.0,
@@ -4176,7 +4186,7 @@
     },
     {
      "arthaud": 1.0,
-     "fichier-jean-luc-en-mai-2026-55261894422-cropped-jpg-melenchon": 12.5,
+     "melenchon": 12.5,
      "roussel": 3.0,
      "tondelier": 4.5,
      "glucksmann": 11.0,
@@ -4190,8 +4200,8 @@
    ]
   },
   {
-   "id": "2025-10-07-harris-interactive-1289",
-   "institut": "Harris Interactive",
+   "id": "2025-10-07-harris-pour-rtl-1289",
+   "institut": "Harris pour RTL",
    "debut": "2025-10-07",
    "fin": "2025-10-07",
    "echantillon": 1289,
@@ -4199,7 +4209,7 @@
    "hypotheses": [
     {
      "arthaud": 1.0,
-     "fichier-jean-luc-en-mai-2026-55261894422-cropped-jpg-melenchon": 14.0,
+     "melenchon": 14.0,
      "roussel": 3.0,
      "tondelier": 3.0,
      "glucksmann": 12.0,
@@ -4211,7 +4221,7 @@
     },
     {
      "arthaud": 1.0,
-     "fichier-jean-luc-en-mai-2026-55261894422-cropped-jpg-melenchon": 14.0,
+     "melenchon": 14.0,
      "roussel": 3.0,
      "tondelier": 3.0,
      "glucksmann": 14.0,
@@ -4223,7 +4233,7 @@
     },
     {
      "arthaud": 1.0,
-     "fichier-jean-luc-en-mai-2026-55261894422-cropped-jpg-melenchon": 14.0,
+     "melenchon": 14.0,
      "roussel": 3.0,
      "tondelier": 3.0,
      "glucksmann": 12.0,
@@ -4235,7 +4245,7 @@
     },
     {
      "arthaud": 1.0,
-     "fichier-jean-luc-en-mai-2026-55261894422-cropped-jpg-melenchon": 14.0,
+     "melenchon": 14.0,
      "roussel": 3.0,
      "tondelier": 3.0,
      "glucksmann": 14.0,
@@ -4248,8 +4258,8 @@
    ]
   },
   {
-   "id": "2025-10-01-cluster17-1531",
-   "institut": "Cluster17",
+   "id": "2025-10-01-cluster17-pour-le-point-1531",
+   "institut": "Cluster17 pour Le Point",
    "debut": "2025-09-30",
    "fin": "2025-10-01",
    "echantillon": 1531,
@@ -4257,7 +4267,7 @@
    "hypotheses": [
     {
      "arthaud": 1.5,
-     "fichier-jean-luc-en-mai-2026-55261894422-cropped-jpg-melenchon": 14.0,
+     "melenchon": 14.0,
      "roussel": 4.0,
      "faure": 8.0,
      "philippe": 19.5,
@@ -4268,7 +4278,7 @@
     },
     {
      "arthaud": 1.0,
-     "fichier-jean-luc-en-mai-2026-55261894422-cropped-jpg-melenchon": 15.0,
+     "melenchon": 15.0,
      "roussel": 4.0,
      "tondelier": 7.5,
      "philippe": 19.5,
@@ -4279,7 +4289,7 @@
     },
     {
      "arthaud": 1.5,
-     "fichier-jean-luc-en-mai-2026-55261894422-cropped-jpg-melenchon": 15.0,
+     "melenchon": 15.0,
      "roussel": 3.0,
      "glucksmann": 15.0,
      "attal": 12.0,
@@ -4290,7 +4300,7 @@
     },
     {
      "arthaud": 1.0,
-     "fichier-jean-luc-en-mai-2026-55261894422-cropped-jpg-melenchon": 15.0,
+     "melenchon": 15.0,
      "roussel": 3.0,
      "glucksmann": 15.0,
      "philippe": 15.0,
@@ -4302,8 +4312,8 @@
    ]
   },
   {
-   "id": "2025-09-25-ifop-1127",
-   "institut": "Ifop",
+   "id": "2025-09-25-ifop-pour-l-opinion-et-sud-radio-1127",
+   "institut": "Ifop pour L'Opinion et Sud Radio",
    "debut": "2025-09-24",
    "fin": "2025-09-25",
    "echantillon": 1127,
@@ -4311,7 +4321,7 @@
    "hypotheses": [
     {
      "arthaud": 2.0,
-     "fichier-jean-luc-en-mai-2026-55261894422-cropped-jpg-melenchon": 13.0,
+     "melenchon": 13.0,
      "roussel": 4.0,
      "glucksmann": 16.0,
      "bayrou": 3.0,
@@ -4323,7 +4333,7 @@
     },
     {
      "arthaud": 1.0,
-     "fichier-jean-luc-en-mai-2026-55261894422-cropped-jpg-melenchon": 13.0,
+     "melenchon": 13.0,
      "roussel": 4.0,
      "glucksmann": 16.0,
      "darmanin": 7.0,
@@ -4335,7 +4345,7 @@
     },
     {
      "arthaud": 1.5,
-     "fichier-jean-luc-en-mai-2026-55261894422-cropped-jpg-melenchon": 13.0,
+     "melenchon": 13.0,
      "roussel": 4.0,
      "glucksmann": 14.0,
      "attal": 10.0,
@@ -4347,7 +4357,7 @@
     },
     {
      "arthaud": 1.0,
-     "fichier-jean-luc-en-mai-2026-55261894422-cropped-jpg-melenchon": 13.0,
+     "melenchon": 13.0,
      "roussel": 5.0,
      "faure": 7.0,
      "philippe": 19.0,
@@ -4359,7 +4369,7 @@
     },
     {
      "arthaud": 1.0,
-     "fichier-jean-luc-en-mai-2026-55261894422-cropped-jpg-melenchon": 12.0,
+     "melenchon": 12.0,
      "roussel": 3.5,
      "glucksmann": 15.0,
      "philippe": 16.0,
@@ -4371,7 +4381,7 @@
     },
     {
      "arthaud": 1.0,
-     "fichier-jean-luc-en-mai-2026-55261894422-cropped-jpg-melenchon": 12.0,
+     "melenchon": 12.0,
      "roussel": 3.0,
      "glucksmann": 15.0,
      "philippe": 16.0,
@@ -4384,8 +4394,8 @@
    ]
   },
   {
-   "id": "2025-05-20-ifop-1114",
-   "institut": "Ifop",
+   "id": "2025-05-20-ifop-pour-le-figaro-et-sud-radio-1114",
+   "institut": "Ifop pour Le Figaro et Sud Radio",
    "debut": "2025-05-19",
    "fin": "2025-05-20",
    "echantillon": 1114,
@@ -4393,7 +4403,7 @@
    "hypotheses": [
     {
      "arthaud": 1.0,
-     "fichier-jean-luc-en-mai-2026-55261894422-cropped-jpg-melenchon": 13.0,
+     "melenchon": 13.0,
      "roussel": 3.5,
      "tondelier": 4.5,
      "faure": 4.5,
@@ -4405,7 +4415,7 @@
     },
     {
      "arthaud": 1.0,
-     "fichier-jean-luc-en-mai-2026-55261894422-cropped-jpg-melenchon": 13.5,
+     "melenchon": 13.5,
      "roussel": 3.0,
      "tondelier": 5.0,
      "faure": 4.5,
@@ -4418,8 +4428,8 @@
    ]
   },
   {
-   "id": "2025-05-19-harris-interactive-1217",
-   "institut": "Harris Interactive",
+   "id": "2025-05-19-harris-pour-lci-1217",
+   "institut": "Harris pour LCI",
    "debut": "2025-05-19",
    "fin": "2025-05-19",
    "echantillon": 1217,
@@ -4427,7 +4437,7 @@
    "hypotheses": [
     {
      "arthaud": 1.0,
-     "fichier-jean-luc-en-mai-2026-55261894422-cropped-jpg-melenchon": 15.0,
+     "melenchon": 15.0,
      "roussel": 3.0,
      "tondelier": 3.0,
      "glucksmann": 11.0,
@@ -4438,7 +4448,7 @@
     },
     {
      "arthaud": 1.0,
-     "fichier-jean-luc-en-mai-2026-55261894422-cropped-jpg-melenchon": 14.0,
+     "melenchon": 14.0,
      "roussel": 3.0,
      "tondelier": 3.0,
      "glucksmann": 11.0,
@@ -4449,7 +4459,7 @@
     },
     {
      "arthaud": 1.0,
-     "fichier-jean-luc-en-mai-2026-55261894422-cropped-jpg-melenchon": 14.0,
+     "melenchon": 14.0,
      "roussel": 3.0,
      "tondelier": 3.0,
      "glucksmann": 10.0,
@@ -4460,7 +4470,7 @@
     },
     {
      "arthaud": 1.0,
-     "fichier-jean-luc-en-mai-2026-55261894422-cropped-jpg-melenchon": 14.0,
+     "melenchon": 14.0,
      "roussel": 3.0,
      "tondelier": 3.0,
      "glucksmann": 10.0,
@@ -4472,8 +4482,8 @@
    ]
   },
   {
-   "id": "2025-04-30-ifop-1838",
-   "institut": "Ifop",
+   "id": "2025-04-30-ifop-pour-hexagone-1838",
+   "institut": "Ifop pour Hexagone",
    "debut": "2025-04-29",
    "fin": "2025-04-30",
    "echantillon": 1838,
@@ -4481,7 +4491,7 @@
    "hypotheses": [
     {
      "arthaud": 0.5,
-     "fichier-jean-luc-en-mai-2026-55261894422-cropped-jpg-melenchon": 10.0,
+     "melenchon": 10.0,
      "roussel": 2.0,
      "tondelier": 4.0,
      "glucksmann": 10.0,
@@ -4493,7 +4503,7 @@
     },
     {
      "arthaud": 1.0,
-     "fichier-jean-luc-en-mai-2026-55261894422-cropped-jpg-melenchon": 10.0,
+     "melenchon": 10.0,
      "roussel": 2.0,
      "tondelier": 4.0,
      "glucksmann": 10.0,
@@ -4506,8 +4516,8 @@
    ]
   },
   {
-   "id": "2025-04-24-odoxa-1005",
-   "institut": "Odoxa",
+   "id": "2025-04-24-odoxa-pour-public-senat-et-la-presse-regionale-1005",
+   "institut": "Odoxa pour Public Sénat et La Presse régionale",
    "debut": "2025-04-23",
    "fin": "2025-04-24",
    "echantillon": 1005,
@@ -4516,7 +4526,7 @@
     {
      "arthaud": 1.0,
      "poutou": 2.0,
-     "fichier-jean-luc-en-mai-2026-55261894422-cropped-jpg-melenchon": 12.0,
+     "melenchon": 12.0,
      "roussel": 3.0,
      "tondelier": 4.0,
      "glucksmann": 12.0,
@@ -4529,7 +4539,7 @@
     {
      "arthaud": 1.0,
      "poutou": 2.0,
-     "fichier-jean-luc-en-mai-2026-55261894422-cropped-jpg-melenchon": 12.0,
+     "melenchon": 12.0,
      "roussel": 3.0,
      "tondelier": 3.0,
      "glucksmann": 11.5,
@@ -4542,8 +4552,8 @@
    ]
   },
   {
-   "id": "2025-04-18-ifop-9128",
-   "institut": "Ifop",
+   "id": "2025-04-18-ifop-pour-hexagone-9128",
+   "institut": "Ifop pour Hexagone",
    "debut": "2025-04-11",
    "fin": "2025-04-18",
    "echantillon": 9128,
@@ -4551,7 +4561,7 @@
    "hypotheses": [
     {
      "arthaud": 1.0,
-     "fichier-jean-luc-en-mai-2026-55261894422-cropped-jpg-melenchon": 10.0,
+     "melenchon": 10.0,
      "roussel": 2.5,
      "tondelier": 2.0,
      "glucksmann": 9.0,
@@ -4565,7 +4575,7 @@
     },
     {
      "arthaud": 1.0,
-     "fichier-jean-luc-en-mai-2026-55261894422-cropped-jpg-melenchon": 10.0,
+     "melenchon": 10.0,
      "roussel": 2.5,
      "tondelier": 2.5,
      "glucksmann": 10.0,
@@ -4577,7 +4587,7 @@
     },
     {
      "arthaud": 1.0,
-     "fichier-jean-luc-en-mai-2026-55261894422-cropped-jpg-melenchon": 10.0,
+     "melenchon": 10.0,
      "roussel": 2.5,
      "tondelier": 3.0,
      "glucksmann": 10.0,
@@ -4589,7 +4599,7 @@
     },
     {
      "arthaud": 1.0,
-     "fichier-jean-luc-en-mai-2026-55261894422-cropped-jpg-melenchon": 10.0,
+     "melenchon": 10.0,
      "roussel": 2.5,
      "tondelier": 3.0,
      "glucksmann": 11.5,
@@ -4601,7 +4611,7 @@
     },
     {
      "arthaud": 1.5,
-     "fichier-jean-luc-en-mai-2026-55261894422-cropped-jpg-melenchon": 13.0,
+     "melenchon": 13.0,
      "glucksmann": 15.0,
      "philippe": 22.0,
      "retailleau": 9.0,
@@ -4611,7 +4621,7 @@
     },
     {
      "arthaud": 2.0,
-     "fichier-jean-luc-en-mai-2026-55261894422-cropped-jpg-melenchon": 12.0,
+     "melenchon": 12.0,
      "philippe": 26.0,
      "retailleau": 10.0,
      "dupont-aignan": 3.0,
@@ -4621,8 +4631,8 @@
    ]
   },
   {
-   "id": "2025-04-04-elabe-1413",
-   "institut": "Elabe",
+   "id": "2025-04-04-elabe-pour-bfm-tv-et-la-tribune-dimanche-1413",
+   "institut": "Elabe pour BFM TV et La Tribune Dimanche",
    "debut": "2025-04-02",
    "fin": "2025-04-04",
    "echantillon": 1413,
@@ -4631,7 +4641,7 @@
     {
      "arthaud": 1.5,
      "poutou": 2.0,
-     "fichier-jean-luc-en-mai-2026-55261894422-cropped-jpg-melenchon": 10.5,
+     "melenchon": 10.5,
      "roussel": 5.5,
      "tondelier": 4.5,
      "faure": 4.0,
@@ -4645,7 +4655,7 @@
     {
      "arthaud": 1.0,
      "poutou": 1.5,
-     "fichier-jean-luc-en-mai-2026-55261894422-cropped-jpg-melenchon": 9.5,
+     "melenchon": 9.5,
      "roussel": 4.5,
      "tondelier": 3.5,
      "glucksmann": 10.5,
@@ -4659,7 +4669,7 @@
     {
      "arthaud": 1.0,
      "poutou": 1.5,
-     "fichier-jean-luc-en-mai-2026-55261894422-cropped-jpg-melenchon": 10.0,
+     "melenchon": 10.0,
      "roussel": 5.5,
      "tondelier": 6.0,
      "hollande": 6.0,
@@ -4672,7 +4682,7 @@
     {
      "arthaud": 1.0,
      "poutou": 2.0,
-     "fichier-jean-luc-en-mai-2026-55261894422-cropped-jpg-melenchon": 11.0,
+     "melenchon": 11.0,
      "roussel": 5.5,
      "tondelier": 6.0,
      "faure": 4.0,
@@ -4685,7 +4695,7 @@
     {
      "arthaud": 0.5,
      "poutou": 2.0,
-     "fichier-jean-luc-en-mai-2026-55261894422-cropped-jpg-melenchon": 9.5,
+     "melenchon": 9.5,
      "roussel": 5.0,
      "tondelier": 4.0,
      "glucksmann": 10.5,
@@ -4698,7 +4708,7 @@
     {
      "arthaud": 1.0,
      "poutou": 2.0,
-     "fichier-jean-luc-en-mai-2026-55261894422-cropped-jpg-melenchon": 10.0,
+     "melenchon": 10.0,
      "roussel": 6.0,
      "tondelier": 5.5,
      "hollande": 5.5,
@@ -4711,8 +4721,8 @@
    ]
   },
   {
-   "id": "2025-03-31-harris-interactive-1162",
-   "institut": "Harris Interactive",
+   "id": "2025-03-31-harris-pour-rtl-1162",
+   "institut": "Harris pour RTL",
    "debut": "2025-03-31",
    "fin": "2025-03-31",
    "echantillon": 1162,
@@ -4721,7 +4731,7 @@
     {
      "arthaud": 1.0,
      "poutou": 1.0,
-     "fichier-jean-luc-en-mai-2026-55261894422-cropped-jpg-melenchon": 13.0,
+     "melenchon": 13.0,
      "roussel": 4.0,
      "tondelier": 4.0,
      "faure": 5.0,
@@ -4734,7 +4744,7 @@
     {
      "arthaud": 1.0,
      "poutou": 1.0,
-     "fichier-jean-luc-en-mai-2026-55261894422-cropped-jpg-melenchon": 13.0,
+     "melenchon": 13.0,
      "roussel": 4.0,
      "tondelier": 4.0,
      "faure": 5.0,
@@ -4747,8 +4757,8 @@
    ]
   },
   {
-   "id": "2025-03-26-ifop-1119",
-   "institut": "Ifop",
+   "id": "2025-03-26-ifop-pour-le-journal-du-dimanche-1119",
+   "institut": "Ifop pour Le Journal du dimanche",
    "debut": "2025-03-21",
    "fin": "2025-03-26",
    "echantillon": 1119,
@@ -4757,7 +4767,7 @@
     {
      "arthaud": 1.0,
      "poutou": 1.0,
-     "fichier-jean-luc-en-mai-2026-55261894422-cropped-jpg-melenchon": 13.0,
+     "melenchon": 13.0,
      "roussel": 3.0,
      "tondelier": 3.0,
      "faure": 5.0,
@@ -4770,7 +4780,7 @@
     {
      "arthaud": 1.0,
      "poutou": 1.0,
-     "fichier-jean-luc-en-mai-2026-55261894422-cropped-jpg-melenchon": 13.0,
+     "melenchon": 13.0,
      "roussel": 2.0,
      "tondelier": 3.0,
      "glucksmann": 11.0,
@@ -4783,7 +4793,7 @@
     {
      "arthaud": 1.0,
      "poutou": 1.0,
-     "fichier-jean-luc-en-mai-2026-55261894422-cropped-jpg-melenchon": 12.0,
+     "melenchon": 12.0,
      "roussel": 4.0,
      "tondelier": 3.0,
      "faure": 4.0,
@@ -4796,7 +4806,7 @@
     {
      "arthaud": 1.0,
      "poutou": 1.0,
-     "fichier-jean-luc-en-mai-2026-55261894422-cropped-jpg-melenchon": 13.0,
+     "melenchon": 13.0,
      "roussel": 4.0,
      "tondelier": 3.0,
      "faure": 5.0,
@@ -4809,8 +4819,8 @@
    ]
   },
   {
-   "id": "2024-12-09-ifop-1101",
-   "institut": "Ifop",
+   "id": "2024-12-09-ifop-pour-le-figaro-magazine-et-sud-radio-1101",
+   "institut": "Ifop pour Le Figaro Magazine et Sud Radio",
    "debut": "2024-12-06",
    "fin": "2024-12-09",
    "echantillon": 1101,
@@ -4820,7 +4830,7 @@
      "arthaud": 1.0,
      "poutou": 0.5,
      "roussel": 3.0,
-     "fichier-jean-luc-en-mai-2026-55261894422-cropped-jpg-melenchon": 12.0,
+     "melenchon": 12.0,
      "faure": 5.0,
      "tondelier": 4.5,
      "attal": 20.0,
@@ -4834,7 +4844,7 @@
      "arthaud": 0.5,
      "poutou": 0.5,
      "roussel": 3.0,
-     "fichier-jean-luc-en-mai-2026-55261894422-cropped-jpg-melenchon": 12.0,
+     "melenchon": 12.0,
      "faure": 4.0,
      "tondelier": 4.5,
      "philippe": 25.0,
@@ -4848,7 +4858,7 @@
      "arthaud": 1.0,
      "poutou": 0.5,
      "roussel": 3.0,
-     "fichier-jean-luc-en-mai-2026-55261894422-cropped-jpg-melenchon": 11.0,
+     "melenchon": 11.0,
      "hollande": 7.0,
      "tondelier": 4.0,
      "philippe": 24.0,
@@ -4862,7 +4872,7 @@
      "arthaud": 1.0,
      "poutou": 0.5,
      "roussel": 3.0,
-     "fichier-jean-luc-en-mai-2026-55261894422-cropped-jpg-melenchon": 12.0,
+     "melenchon": 12.0,
      "faure": 4.0,
      "tondelier": 5.0,
      "philippe": 26.0,
@@ -4875,8 +4885,8 @@
    ]
   },
   {
-   "id": "2024-09-12-opinionway-1009",
-   "institut": "OpinionWay",
+   "id": "2024-09-12-opinionway-pour-pollitics-1009",
+   "institut": "OpinionWay pour POLLitics",
    "debut": "2024-09-11",
    "fin": "2024-09-12",
    "echantillon": 1009,
@@ -4886,7 +4896,7 @@
      "arthaud": 0.5,
      "poutou": 0.5,
      "roussel": 4.0,
-     "fichier-jean-luc-en-mai-2026-55261894422-cropped-jpg-melenchon": 10.0,
+     "melenchon": 10.0,
      "glucksmann": 14.0,
      "rousseau": 1.0,
      "philippe": 26.0,
@@ -4897,7 +4907,7 @@
     {
      "arthaud": 1.0,
      "poutou": 2.0,
-     "fichier-jean-luc-en-mai-2026-55261894422-cropped-jpg-melenchon": 15.0,
+     "melenchon": 15.0,
      "philippe": 31.0,
      "bertrand": 7.0,
      "le-pen": 40.0,
@@ -4907,7 +4917,7 @@
      "arthaud": 0.5,
      "poutou": 0.5,
      "roussel": 3.0,
-     "fichier-jean-luc-en-mai-2026-55261894422-cropped-jpg-melenchon": 10.0,
+     "melenchon": 10.0,
      "glucksmann": 12.0,
      "rousseau": 1.0,
      "attal": 8.0,
@@ -4919,7 +4929,7 @@
     {
      "arthaud": 1.0,
      "poutou": 2.0,
-     "fichier-jean-luc-en-mai-2026-55261894422-cropped-jpg-melenchon": 14.0,
+     "melenchon": 14.0,
      "attal": 10.0,
      "philippe": 25.0,
      "wauquiez": 6.0,
@@ -4930,7 +4940,7 @@
      "arthaud": 0.5,
      "poutou": 0.5,
      "roussel": 4.0,
-     "fichier-jean-luc-en-mai-2026-55261894422-cropped-jpg-melenchon": 10.0,
+     "melenchon": 10.0,
      "glucksmann": 14.0,
      "rousseau": 1.0,
      "philippe": 28.0,
@@ -4942,7 +4952,7 @@
      "arthaud": 0.5,
      "poutou": 0.5,
      "roussel": 4.0,
-     "fichier-jean-luc-en-mai-2026-55261894422-cropped-jpg-melenchon": 10.0,
+     "melenchon": 10.0,
      "glucksmann": 14.0,
      "rousseau": 1.0,
      "philippe": 27.0,
@@ -4953,8 +4963,8 @@
    ]
   },
   {
-   "id": "2024-09-09-ifop-1204",
-   "institut": "Ifop",
+   "id": "2024-09-09-ifop-pour-sud-radio-et-le-figaro-magazine-1204",
+   "institut": "Ifop pour Sud Radio et Le Figaro Magazine",
    "debut": "2024-09-06",
    "fin": "2024-09-09",
    "echantillon": 1204,
@@ -4964,7 +4974,7 @@
      "arthaud": 1.0,
      "poutou": 1.0,
      "roussel": 6.0,
-     "fichier-jean-luc-en-mai-2026-55261894422-cropped-jpg-melenchon": 10.0,
+     "melenchon": 10.0,
      "hollande": 7.0,
      "tondelier": 5.0,
      "attal": 22.0,
@@ -4978,7 +4988,7 @@
      "arthaud": 1.0,
      "poutou": 1.0,
      "roussel": 6.0,
-     "fichier-jean-luc-en-mai-2026-55261894422-cropped-jpg-melenchon": 10.0,
+     "melenchon": 10.0,
      "faure": 4.0,
      "tondelier": 6.0,
      "attal": 24.0,
@@ -4992,7 +5002,7 @@
      "arthaud": 0.5,
      "poutou": 1.0,
      "roussel": 5.0,
-     "fichier-jean-luc-en-mai-2026-55261894422-cropped-jpg-melenchon": 9.5,
+     "melenchon": 9.5,
      "hollande": 8.0,
      "tondelier": 5.0,
      "philippe": 26.0,
@@ -5006,7 +5016,7 @@
      "arthaud": 1.0,
      "poutou": 1.5,
      "roussel": 6.0,
-     "fichier-jean-luc-en-mai-2026-55261894422-cropped-jpg-melenchon": 9.0,
+     "melenchon": 9.0,
      "faure": 4.0,
      "tondelier": 5.0,
      "philippe": 27.0,
@@ -5019,8 +5029,8 @@
    ]
   },
   {
-   "id": "2024-07-08-harris-interactive-2496",
-   "institut": "Harris Interactive",
+   "id": "2024-07-08-harris-pour-challenges-m6-et-rtl-2496",
+   "institut": "Harris pour Challenges, M6 et RTL",
    "debut": "2024-07-07",
    "fin": "2024-07-08",
    "echantillon": 2496,
@@ -5030,7 +5040,7 @@
      "arthaud": 1.0,
      "poutou": 2.0,
      "roussel": 3.0,
-     "fichier-jean-luc-en-mai-2026-55261894422-cropped-jpg-melenchon": 15.0,
+     "melenchon": 15.0,
      "glucksmann": 14.0,
      "tondelier": 3.0,
      "attal": 20.0,
@@ -5043,7 +5053,7 @@
      "arthaud": 1.0,
      "poutou": 1.0,
      "roussel": 3.0,
-     "fichier-jean-luc-en-mai-2026-55261894422-cropped-jpg-melenchon": 15.0,
+     "melenchon": 15.0,
      "glucksmann": 14.0,
      "tondelier": 3.0,
      "philippe": 22.0,
@@ -5056,7 +5066,7 @@
      "arthaud": 1.0,
      "poutou": 2.0,
      "roussel": 5.0,
-     "fichier-jean-luc-en-mai-2026-55261894422-cropped-jpg-melenchon": 16.0,
+     "melenchon": 16.0,
      "faure": 6.0,
      "tondelier": 4.0,
      "attal": 23.0,
@@ -5069,7 +5079,7 @@
      "arthaud": 1.0,
      "poutou": 2.0,
      "roussel": 4.0,
-     "fichier-jean-luc-en-mai-2026-55261894422-cropped-jpg-melenchon": 17.0,
+     "melenchon": 17.0,
      "faure": 5.0,
      "tondelier": 4.0,
      "philippe": 24.0,
@@ -5081,8 +5091,8 @@
    ]
   },
   {
-   "id": "2024-04-18-ifop-1090",
-   "institut": "Ifop",
+   "id": "2024-04-18-ifop-pour-le-figaro-magazine-et-sud-radio-1090",
+   "institut": "Ifop pour Le Figaro Magazine et Sud Radio",
    "debut": "2024-04-16",
    "fin": "2024-04-18",
    "echantillon": 1090,
@@ -5092,7 +5102,7 @@
      "arthaud": 1.0,
      "poutou": 2.0,
      "roussel": 4.0,
-     "fichier-jean-luc-en-mai-2026-55261894422-cropped-jpg-melenchon": 14.0,
+     "melenchon": 14.0,
      "faure": 4.0,
      "tondelier": 3.0,
      "attal": 20.0,
@@ -5106,7 +5116,7 @@
      "arthaud": 1.5,
      "poutou": 1.5,
      "roussel": 4.5,
-     "fichier-jean-luc-en-mai-2026-55261894422-cropped-jpg-melenchon": 13.0,
+     "melenchon": 13.0,
      "faure": 4.5,
      "tondelier": 2.0,
      "philippe": 24.0,
@@ -5120,7 +5130,7 @@
      "arthaud": 1.5,
      "poutou": 1.5,
      "roussel": 5.0,
-     "fichier-jean-luc-en-mai-2026-55261894422-cropped-jpg-melenchon": 16.0,
+     "melenchon": 16.0,
      "faure": 4.5,
      "tondelier": 2.5,
      "le-maire": 14.0,
@@ -5134,7 +5144,7 @@
      "arthaud": 2.0,
      "poutou": 1.5,
      "roussel": 6.0,
-     "fichier-jean-luc-en-mai-2026-55261894422-cropped-jpg-melenchon": 15.0,
+     "melenchon": 15.0,
      "faure": 5.5,
      "tondelier": 3.0,
      "darmanin": 12.0,
@@ -5162,7 +5172,7 @@
      "arthaud": 1.0,
      "poutou": 2.0,
      "roussel": 5.5,
-     "fichier-jean-luc-en-mai-2026-55261894422-cropped-jpg-melenchon": 12.0,
+     "melenchon": 12.0,
      "hollande": 8.0,
      "philippe": 24.0,
      "wauquiez": 5.0,
@@ -5175,7 +5185,7 @@
      "arthaud": 1.5,
      "poutou": 1.0,
      "roussel": 5.0,
-     "fichier-jean-luc-en-mai-2026-55261894422-cropped-jpg-melenchon": 13.0,
+     "melenchon": 13.0,
      "faure": 4.0,
      "tondelier": 2.5,
      "philippe": 24.0,
@@ -5189,7 +5199,7 @@
      "arthaud": 1.0,
      "poutou": 2.0,
      "roussel": 5.0,
-     "fichier-jean-luc-en-mai-2026-55261894422-cropped-jpg-melenchon": 13.0,
+     "melenchon": 13.0,
      "faure": 3.0,
      "tondelier": 2.0,
      "attal": 22.0,
@@ -5203,7 +5213,7 @@
      "arthaud": 1.5,
      "poutou": 0.5,
      "roussel": 4.5,
-     "fichier-jean-luc-en-mai-2026-55261894422-cropped-jpg-melenchon": 14.0,
+     "melenchon": 14.0,
      "faure": 3.0,
      "tondelier": 2.0,
      "philippe": 26.0,
@@ -5216,8 +5226,8 @@
    ]
   },
   {
-   "id": "2024-04-05-cluster17-1713",
-   "institut": "Cluster17",
+   "id": "2024-04-05-cluster17-pour-picardie-debout-1713",
+   "institut": "Cluster17 pour Picardie Debout",
    "debut": "2024-04-02",
    "fin": "2024-04-05",
    "echantillon": 1713,
@@ -5244,8 +5254,8 @@
    ]
   },
   {
-   "id": "2024-02-01-ifop-1081",
-   "institut": "Ifop",
+   "id": "2024-02-01-ifop-pour-valeurs-actuelles-1081",
+   "institut": "Ifop pour Valeurs actuelles",
    "debut": "2024-01-31",
    "fin": "2024-02-01",
    "echantillon": 1081,
@@ -5255,7 +5265,7 @@
      "arthaud": 1.5,
      "poutou": 1.5,
      "roussel": 4.0,
-     "fichier-jean-luc-en-mai-2026-55261894422-cropped-jpg-melenchon": 14.0,
+     "melenchon": 14.0,
      "faure": 2.0,
      "tondelier": 2.0,
      "attal": 22.0,
@@ -5269,7 +5279,7 @@
      "arthaud": 1.5,
      "poutou": 1.5,
      "roussel": 4.5,
-     "fichier-jean-luc-en-mai-2026-55261894422-cropped-jpg-melenchon": 14.0,
+     "melenchon": 14.0,
      "faure": 2.0,
      "tondelier": 2.5,
      "philippe": 22.0,
@@ -5282,8 +5292,8 @@
    ]
   },
   {
-   "id": "2024-01-10-ifop-1144",
-   "institut": "Ifop",
+   "id": "2024-01-10-ifop-pour-le-journal-du-dimanche-1144",
+   "institut": "Ifop pour Le Journal du dimanche",
    "debut": "2024-01-09",
    "fin": "2024-01-10",
    "echantillon": 1144,
@@ -5293,7 +5303,7 @@
      "arthaud": 1.0,
      "poutou": 2.0,
      "roussel": 5.0,
-     "fichier-jean-luc-en-mai-2026-55261894422-cropped-jpg-melenchon": 14.5,
+     "melenchon": 14.5,
      "faure": 4.0,
      "tondelier": 1.0,
      "attal": 24.0,
@@ -5307,7 +5317,7 @@
      "arthaud": 0.5,
      "poutou": 1.5,
      "roussel": 6.0,
-     "fichier-jean-luc-en-mai-2026-55261894422-cropped-jpg-melenchon": 15.0,
+     "melenchon": 15.0,
      "faure": 3.5,
      "tondelier": 1.5,
      "philippe": 26.0,
@@ -5321,7 +5331,7 @@
      "arthaud": 0.5,
      "poutou": 2.0,
      "roussel": 6.5,
-     "fichier-jean-luc-en-mai-2026-55261894422-cropped-jpg-melenchon": 14.0,
+     "melenchon": 14.0,
      "faure": 3.5,
      "tondelier": 1.5,
      "attal": 23.0,
@@ -5335,7 +5345,7 @@
      "arthaud": 0.5,
      "poutou": 1.5,
      "roussel": 6.0,
-     "fichier-jean-luc-en-mai-2026-55261894422-cropped-jpg-melenchon": 13.0,
+     "melenchon": 13.0,
      "faure": 3.0,
      "tondelier": 2.0,
      "philippe": 25.0,
@@ -5348,8 +5358,8 @@
    ]
   },
   {
-   "id": "2023-10-25-ifop-1084",
-   "institut": "Ifop",
+   "id": "2023-10-25-ifop-pour-le-figaro-magazine-et-sud-radio-1084",
+   "institut": "Ifop pour Le Figaro Magazine et Sud Radio",
    "debut": "2023-10-24",
    "fin": "2023-10-25",
    "echantillon": 1084,
@@ -5359,7 +5369,7 @@
      "arthaud": 1.0,
      "poutou": 2.0,
      "roussel": 6.0,
-     "fichier-jean-luc-en-mai-2026-55261894422-cropped-jpg-melenchon": 14.0,
+     "melenchon": 14.0,
      "faure": 4.0,
      "tondelier": 1.0,
      "philippe": 25.0,
@@ -5373,7 +5383,7 @@
      "arthaud": 1.0,
      "poutou": 1.0,
      "roussel": 6.0,
-     "fichier-jean-luc-en-mai-2026-55261894422-cropped-jpg-melenchon": 14.0,
+     "melenchon": 14.0,
      "faure": 5.0,
      "tondelier": 2.0,
      "attal": 19.0,
@@ -5387,7 +5397,7 @@
      "arthaud": 1.5,
      "poutou": 1.0,
      "roussel": 7.0,
-     "fichier-jean-luc-en-mai-2026-55261894422-cropped-jpg-melenchon": 15.0,
+     "melenchon": 15.0,
      "faure": 5.5,
      "tondelier": 2.0,
      "le-maire": 18.0,
@@ -5401,7 +5411,7 @@
      "arthaud": 1.5,
      "poutou": 1.5,
      "roussel": 6.0,
-     "fichier-jean-luc-en-mai-2026-55261894422-cropped-jpg-melenchon": 15.0,
+     "melenchon": 15.0,
      "faure": 6.0,
      "tondelier": 2.0,
      "darmanin": 16.0,
@@ -5428,8 +5438,8 @@
    ]
   },
   {
-   "id": "2023-09-04-harris-interactive-2525",
-   "institut": "Harris Interactive",
+   "id": "2023-09-04-harris-pour-challenges-2525",
+   "institut": "Harris pour Challenges",
    "debut": "2023-09-01",
    "fin": "2023-09-04",
    "echantillon": 2525,
@@ -5439,7 +5449,7 @@
      "arthaud": 1.0,
      "poutou": 2.0,
      "roussel": 6.0,
-     "fichier-jean-luc-en-mai-2026-55261894422-cropped-jpg-melenchon": 16.0,
+     "melenchon": 16.0,
      "cazeneuve": 5.0,
      "jadot": 5.0,
      "philippe": 22.0,
@@ -5452,7 +5462,7 @@
      "arthaud": 1.0,
      "poutou": 2.0,
      "roussel": 6.0,
-     "fichier-jean-luc-en-mai-2026-55261894422-cropped-jpg-melenchon": 16.0,
+     "melenchon": 16.0,
      "cazeneuve": 7.0,
      "jadot": 5.0,
      "le-maire": 16.0,
@@ -5465,7 +5475,7 @@
      "arthaud": 1.0,
      "poutou": 2.0,
      "roussel": 6.0,
-     "fichier-jean-luc-en-mai-2026-55261894422-cropped-jpg-melenchon": 16.0,
+     "melenchon": 16.0,
      "cazeneuve": 8.0,
      "jadot": 6.0,
      "darmanin": 14.0,
@@ -5478,7 +5488,7 @@
      "arthaud": 1.0,
      "poutou": 2.0,
      "roussel": 5.0,
-     "fichier-jean-luc-en-mai-2026-55261894422-cropped-jpg-melenchon": 16.0,
+     "melenchon": 16.0,
      "cazeneuve": 8.0,
      "jadot": 7.0,
      "attal": 12.0,
@@ -5491,7 +5501,7 @@
      "arthaud": 1.0,
      "poutou": 2.0,
      "roussel": 6.0,
-     "fichier-jean-luc-en-mai-2026-55261894422-cropped-jpg-melenchon": 16.0,
+     "melenchon": 16.0,
      "cazeneuve": 9.0,
      "jadot": 5.0,
      "borne": 11.0,
@@ -5504,7 +5514,7 @@
      "arthaud": 1.0,
      "poutou": 2.0,
      "roussel": 6.0,
-     "fichier-jean-luc-en-mai-2026-55261894422-cropped-jpg-melenchon": 17.0,
+     "melenchon": 17.0,
      "cazeneuve": 9.0,
      "jadot": 6.0,
      "castex": 9.0,
@@ -5517,7 +5527,7 @@
      "arthaud": 1.0,
      "poutou": 2.0,
      "roussel": 6.0,
-     "fichier-jean-luc-en-mai-2026-55261894422-cropped-jpg-melenchon": 16.0,
+     "melenchon": 16.0,
      "cazeneuve": 10.0,
      "jadot": 6.0,
      "bayrou": 8.0,
@@ -5530,7 +5540,7 @@
      "arthaud": 1.0,
      "poutou": 2.0,
      "roussel": 6.0,
-     "fichier-jean-luc-en-mai-2026-55261894422-cropped-jpg-melenchon": 17.0,
+     "melenchon": 17.0,
      "cazeneuve": 10.0,
      "jadot": 7.0,
      "braun-pivet": 5.0,
@@ -5542,8 +5552,8 @@
    ]
   },
   {
-   "id": "2023-04-13-opinionway-965",
-   "institut": "OpinionWay",
+   "id": "2023-04-13-opinionway-pour-pollitics-965",
+   "institut": "OpinionWay pour POLLitics",
    "debut": "2023-04-12",
    "fin": "2023-04-13",
    "echantillon": 965,
@@ -5552,7 +5562,7 @@
     {
      "arthaud": 1.0,
      "poutou": 3.0,
-     "fichier-jean-luc-en-mai-2026-55261894422-cropped-jpg-melenchon": 17.0,
+     "melenchon": 17.0,
      "faure": 6.0,
      "rousseau": 2.0,
      "philippe": 32.0,
@@ -5563,8 +5573,8 @@
    ]
   },
   {
-   "id": "2023-04-07-harris-interactive-1320",
-   "institut": "Harris Interactive",
+   "id": "2023-04-07-harris-pour-challenges-1320",
+   "institut": "Harris pour Challenges",
    "debut": "2023-04-06",
    "fin": "2023-04-07",
    "echantillon": 1320,
@@ -5574,7 +5584,7 @@
      "arthaud": 1.0,
      "poutou": 2.0,
      "roussel": 4.0,
-     "fichier-jean-luc-en-mai-2026-55261894422-cropped-jpg-melenchon": 16.0,
+     "melenchon": 16.0,
      "cazeneuve": 5.0,
      "jadot": 4.0,
      "philippe": 24.0,
@@ -5587,7 +5597,7 @@
      "arthaud": 1.0,
      "poutou": 2.0,
      "roussel": 5.0,
-     "fichier-jean-luc-en-mai-2026-55261894422-cropped-jpg-melenchon": 18.0,
+     "melenchon": 18.0,
      "cazeneuve": 7.0,
      "jadot": 5.0,
      "le-maire": 16.0,
@@ -5600,7 +5610,7 @@
      "arthaud": 1.0,
      "poutou": 2.0,
      "roussel": 5.0,
-     "fichier-jean-luc-en-mai-2026-55261894422-cropped-jpg-melenchon": 19.0,
+     "melenchon": 19.0,
      "cazeneuve": 8.0,
      "jadot": 5.0,
      "darmanin": 10.0,
@@ -5613,7 +5623,7 @@
      "arthaud": 1.0,
      "poutou": 2.0,
      "roussel": 4.0,
-     "fichier-jean-luc-en-mai-2026-55261894422-cropped-jpg-melenchon": 17.0,
+     "melenchon": 17.0,
      "delga": 3.0,
      "jadot": 4.0,
      "philippe": 24.0,
@@ -5625,8 +5635,8 @@
    ]
   },
   {
-   "id": "2023-03-31-ifop-1105",
-   "institut": "Ifop",
+   "id": "2023-03-31-ifop-pour-le-figaro-magazine-et-sud-radio-1105",
+   "institut": "Ifop pour Le Figaro Magazine et Sud Radio",
    "debut": "2023-03-30",
    "fin": "2023-03-31",
    "echantillon": 1105,
@@ -5636,7 +5646,7 @@
      "arthaud": 1.0,
      "poutou": 2.5,
      "roussel": 5.0,
-     "fichier-jean-luc-en-mai-2026-55261894422-cropped-jpg-melenchon": 17.0,
+     "melenchon": 17.0,
      "faure": 3.0,
      "tondelier": 1.0,
      "philippe": 26.0,
@@ -5649,7 +5659,7 @@
     {
      "arthaud": 1.0,
      "poutou": 2.5,
-     "fichier-jean-luc-en-mai-2026-55261894422-cropped-jpg-melenchon": 22.0,
+     "melenchon": 22.0,
      "philippe": 28.0,
      "wauquiez": 4.0,
      "lassalle": 2.5,
@@ -5661,7 +5671,7 @@
      "arthaud": 1.0,
      "poutou": 2.5,
      "roussel": 6.0,
-     "fichier-jean-luc-en-mai-2026-55261894422-cropped-jpg-melenchon": 20.0,
+     "melenchon": 20.0,
      "faure": 2.0,
      "tondelier": 1.0,
      "le-maire": 18.0,
@@ -5675,7 +5685,7 @@
      "arthaud": 0.5,
      "poutou": 2.5,
      "roussel": 5.0,
-     "fichier-jean-luc-en-mai-2026-55261894422-cropped-jpg-melenchon": 20.0,
+     "melenchon": 20.0,
      "faure": 3.0,
      "tondelier": 2.0,
      "darmanin": 11.0,
@@ -5689,7 +5699,7 @@
      "arthaud": 1.0,
      "poutou": 1.5,
      "roussel": 6.5,
-     "fichier-jean-luc-en-mai-2026-55261894422-cropped-jpg-melenchon": 20.0,
+     "melenchon": 20.0,
      "faure": 2.0,
      "tondelier": 1.0,
      "bayrou": 9.0,
@@ -6059,7 +6069,7 @@
      "debut": "2026-12-02",
      "fin": "2026-12-03",
      "echantillon": 2103,
-     "notice": "https://tolunacorporate.com/wp-content/uploads/2026/12/Rapport-Toluna-Harris-Interactive-Barometre-Presidentielle-2027-Vague-11-M6-RTL-LExpress-7-decembre-2026-1.pdf",
+     "notice": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10414-pres-iv-toluna-harris-interactive-rtl-6-decembre.pdf",
      "a": 69.0,
      "b": 31.0
     },
@@ -6889,7 +6899,7 @@
      "debut": "2026-12-02",
      "fin": "2026-12-03",
      "echantillon": 2103,
-     "notice": "https://tolunacorporate.com/wp-content/uploads/2026/12/Rapport-Toluna-Harris-Interactive-Barometre-Presidentielle-2027-Vague-11-M6-RTL-LExpress-7-decembre-2026-1.pdf",
+     "notice": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10414-pres-iv-toluna-harris-interactive-rtl-6-decembre.pdf",
      "a": 50.0,
      "b": 50.0
     },
@@ -7214,10 +7224,6 @@
   "faure": {
    "nom": "Olivier Faure",
    "parti": "PS"
-  },
-  "fichier-jean-luc-en-mai-2026-55261894422-cropped-jpg-melenchon": {
-   "nom": "Fichier Jean Luc En Mai 2026 55261894422 Cropped Jpg Melenchon",
-   "parti": "LFI"
   },
   "glucksmann": {
    "nom": "Raphaël Glucksmann",
