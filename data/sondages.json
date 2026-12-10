@@ -1,10 +1,10 @@
 {
- "mis_a_jour": "2026-12-09T16:32:42+00:00",
+ "mis_a_jour": "2026-12-10T06:49:57+00:00",
  "source": {
   "nom": "Wikipédia — Liste de sondages sur l'élection présidentielle française de 2027",
   "url": "https://fr.wikipedia.org/wiki/Liste_de_sondages_sur_l%27%C3%A9lection_pr%C3%A9sidentielle_fran%C3%A7aise_de_2027",
-  "revision": 242107356,
-  "revision_date": "2026-12-09T14:33:43Z",
+  "revision": 242115201,
+  "revision_date": "2026-12-09T18:41:45Z",
   "licence": "CC BY-SA 4.0"
  },
  "election": {
@@ -14,7 +14,7 @@
  "sondages": [
   {
    "id": "2026-12-03-odoxa-pour-la-presse-regionale-public-senat-et-le-nouvel-obs-1032",
-   "institut": "Odoxa pour La Presse régionale, Public Sénat et Le Nouvel Obs",
+   "institut": "Odoxa pour la presse régionale, Public Sénat et Le Nouvel Obs",
    "debut": "2026-12-02",
    "fin": "2026-12-03",
    "echantillon": 1032,
@@ -1836,7 +1836,7 @@
   },
   {
    "id": "2026-10-07-odoxa-pour-la-presse-regionale-public-senat-et-le-nouvel-obs-12005",
-   "institut": "Odoxa pour La Presse régionale, Public Sénat et Le Nouvel Obs",
+   "institut": "Odoxa pour la presse régionale, Public Sénat et Le Nouvel Obs",
    "debut": "2026-09-24",
    "fin": "2026-10-07",
    "echantillon": 12005,
@@ -3703,7 +3703,7 @@
   },
   {
    "id": "2026-05-21-odoxa-pour-public-senat-et-la-presse-regionale-1005",
-   "institut": "Odoxa pour Public Sénat et La Presse régionale",
+   "institut": "Odoxa pour Public Sénat et la presse régionale",
    "debut": "2026-05-20",
    "fin": "2026-05-21",
    "echantillon": 1005,
@@ -3870,7 +3870,7 @@
   },
   {
    "id": "2026-03-26-odoxa-pour-public-senat-et-la-presse-regionale-1299",
-   "institut": "Odoxa pour Public Sénat et La Presse régionale",
+   "institut": "Odoxa pour Public Sénat et la presse régionale",
    "debut": "2026-03-25",
    "fin": "2026-03-26",
    "echantillon": 1299,
@@ -4092,7 +4092,7 @@
   },
   {
    "id": "2025-11-20-odoxa-pour-public-senat-et-la-presse-regionale-1300",
-   "institut": "Odoxa pour Public Sénat et La Presse régionale",
+   "institut": "Odoxa pour Public Sénat et la presse régionale",
    "debut": "2025-11-19",
    "fin": "2025-11-20",
    "echantillon": 1300,
@@ -4517,7 +4517,7 @@
   },
   {
    "id": "2025-04-24-odoxa-pour-public-senat-et-la-presse-regionale-1005",
-   "institut": "Odoxa pour Public Sénat et La Presse régionale",
+   "institut": "Odoxa pour Public Sénat et la presse régionale",
    "debut": "2025-04-23",
    "fin": "2025-04-24",
    "echantillon": 1005,
