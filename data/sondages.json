@@ -1,10 +1,10 @@
 {
- "mis_a_jour": "2026-12-11T00:04:44+00:00",
+ "mis_a_jour": "2026-12-13T00:02:09+00:00",
  "source": {
   "nom": "Wikipédia — Liste de sondages sur l'élection présidentielle française de 2027",
   "url": "https://fr.wikipedia.org/wiki/Liste_de_sondages_sur_l%27%C3%A9lection_pr%C3%A9sidentielle_fran%C3%A7aise_de_2027",
-  "revision": 242153209,
-  "revision_date": "2026-12-10T19:20:24Z",
+  "revision": 242227225,
+  "revision_date": "2026-12-12T20:38:50Z",
   "licence": "CC BY-SA 4.0"
  },
  "election": {
@@ -12,6 +12,73 @@
   "second_tour": "2027-05-02"
  },
  "sondages": [
+  {
+   "id": "2026-12-11-elabe-pour-bfm-tv-et-la-tribune-dimanche-1420",
+   "institut": "Elabe pour BFM TV et La Tribune Dimanche",
+   "debut": "2026-12-10",
+   "fin": "2026-12-11",
+   "echantillon": 1420,
+   "notice": "https://elabe.fr/fichier-pdf/13479-20261212_elabe_bfmtv_la-tribune-dimanche_les-francais-et-lelection-presidentielle-2027/",
+   "hypotheses": [
+    {
+     "arthaud": 1.0,
+     "melenchon": 17.0,
+     "roussel": 1.5,
+     "tondelier": 1.5,
+     "glucksmann": 11.5,
+     "attal": 3.0,
+     "philippe": 6.5,
+     "villepin": 2.0,
+     "retailleau": 2.5,
+     "lisnard": 14.5,
+     "dupont-aignan": 3.0,
+     "le-pen": 30.0,
+     "zemmour": 3.0
+    },
+    {
+     "arthaud": 1.5,
+     "melenchon": 18.5,
+     "roussel": 2.0,
+     "glucksmann": 13.0,
+     "philippe": 9.5,
+     "lisnard": 18.0,
+     "dupont-aignan": 3.0,
+     "le-pen": 31.0,
+     "zemmour": 3.5
+    },
+    {
+     "arthaud": 1.0,
+     "melenchon": 20.0,
+     "roussel": 3.0,
+     "hollande": 8.0,
+     "philippe": 10.5,
+     "lisnard": 19.5,
+     "dupont-aignan": 3.0,
+     "le-pen": 32.0,
+     "zemmour": 3.0
+    },
+    {
+     "arthaud": 1.0,
+     "melenchon": 19.0,
+     "roussel": 2.5,
+     "glucksmann": 17.0,
+     "lisnard": 21.0,
+     "dupont-aignan": 3.5,
+     "le-pen": 33.0,
+     "zemmour": 3.0
+    },
+    {
+     "arthaud": 1.0,
+     "melenchon": 19.0,
+     "roussel": 3.0,
+     "glucksmann": 15.5,
+     "philippe": 15.5,
+     "dupont-aignan": 3.5,
+     "le-pen": 38.5,
+     "zemmour": 4.0
+    }
+   ]
+  },
   {
    "id": "2026-12-09-opinionway-pour-les-echos-et-radio-classique-945",
    "institut": "OpinionWay pour Les Échos et Radio Classique",
@@ -5840,6 +5907,16 @@
    "b": "philippe",
    "sondages": [
     {
+     "id": "2026-12-11-elabe-1420",
+     "institut": "Elabe",
+     "debut": "2026-12-10",
+     "fin": "2026-12-11",
+     "echantillon": 1420,
+     "notice": "https://elabe.fr/fichier-pdf/13479-20261212_elabe_bfmtv_la-tribune-dimanche_les-francais-et-lelection-presidentielle-2027/",
+     "a": 56.0,
+     "b": 44.0
+    },
+    {
      "id": "2026-12-09-ifop-1884",
      "institut": "Ifop",
      "debut": "2026-12-07",
@@ -6186,6 +6263,16 @@
    "b": "melenchon",
    "sondages": [
     {
+     "id": "2026-12-11-elabe-1420",
+     "institut": "Elabe",
+     "debut": "2026-12-10",
+     "fin": "2026-12-11",
+     "echantillon": 1420,
+     "notice": "https://elabe.fr/fichier-pdf/13479-20261212_elabe_bfmtv_la-tribune-dimanche_les-francais-et-lelection-presidentielle-2027/",
+     "a": 67.5,
+     "b": 32.5
+    },
+    {
      "id": "2026-12-09-ifop-1884",
      "institut": "Ifop",
      "debut": "2026-12-07",
@@ -6521,6 +6608,16 @@
    "a": "glucksmann",
    "b": "le-pen",
    "sondages": [
+    {
+     "id": "2026-12-11-elabe-1420",
+     "institut": "Elabe",
+     "debut": "2026-12-10",
+     "fin": "2026-12-11",
+     "echantillon": 1420,
+     "notice": "https://elabe.fr/fichier-pdf/13479-20261212_elabe_bfmtv_la-tribune-dimanche_les-francais-et-lelection-presidentielle-2027/",
+     "a": 44.0,
+     "b": 56.0
+    },
     {
      "id": "2026-12-09-ifop-1884",
      "institut": "Ifop",
@@ -6989,6 +7086,16 @@
    "a": "le-pen",
    "b": "lisnard",
    "sondages": [
+    {
+     "id": "2026-12-11-elabe-1420",
+     "institut": "Elabe",
+     "debut": "2026-12-10",
+     "fin": "2026-12-11",
+     "echantillon": 1420,
+     "notice": "https://elabe.fr/fichier-pdf/13479-20261212_elabe_bfmtv_la-tribune-dimanche_les-francais-et-lelection-presidentielle-2027/",
+     "a": 49.5,
+     "b": 50.5
+    },
     {
      "id": "2026-12-09-ifop-1884",
      "institut": "Ifop",
