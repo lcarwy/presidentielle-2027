@@ -1,10 +1,10 @@
 {
- "mis_a_jour": "2026-12-13T00:02:09+00:00",
+ "mis_a_jour": "2026-12-13T13:21:46+00:00",
  "source": {
   "nom": "Wikipédia — Liste de sondages sur l'élection présidentielle française de 2027",
   "url": "https://fr.wikipedia.org/wiki/Liste_de_sondages_sur_l%27%C3%A9lection_pr%C3%A9sidentielle_fran%C3%A7aise_de_2027",
-  "revision": 242227225,
-  "revision_date": "2026-12-12T20:38:50Z",
+  "revision": 242248623,
+  "revision_date": "2026-12-13T10:07:22Z",
   "licence": "CC BY-SA 4.0"
  },
  "election": {
@@ -18,7 +18,7 @@
    "debut": "2026-12-10",
    "fin": "2026-12-11",
    "echantillon": 1420,
-   "notice": "https://elabe.fr/fichier-pdf/13479-20261212_elabe_bfmtv_la-tribune-dimanche_les-francais-et-lelection-presidentielle-2027/",
+   "notice": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10430-pres-les-francais-et-l-election-presidentielle-elabe-12-decembre.pdf",
    "hypotheses": [
     {
      "arthaud": 1.0,
@@ -85,7 +85,7 @@
    "debut": "2026-12-08",
    "fin": "2026-12-09",
    "echantillon": 945,
-   "notice": "https://www.lesechos.fr/elections/presidentielle/sondage-presidentielle-2027-tous-les-resultats-du-barometre-presitrack-2250959",
+   "notice": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10424-pres-presitrack-vague-5-opinionway-10-decembre.pdf",
    "hypotheses": [
     {
      "arthaud": 1.0,
@@ -136,7 +136,7 @@
    "debut": "2026-12-07",
    "fin": "2026-12-09",
    "echantillon": 1884,
-   "notice": "https://www.ifopgroup.com/article/les-intentions-de-vote-a-lelection-presidentielle-6/",
+   "notice": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10423-pres-iv-ifop-lci-10-decembre.pdf",
    "hypotheses": [
     {
      "arthaud": 0.0,
@@ -5912,7 +5912,7 @@
      "debut": "2026-12-10",
      "fin": "2026-12-11",
      "echantillon": 1420,
-     "notice": "https://elabe.fr/fichier-pdf/13479-20261212_elabe_bfmtv_la-tribune-dimanche_les-francais-et-lelection-presidentielle-2027/",
+     "notice": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10430-pres-les-francais-et-l-election-presidentielle-elabe-12-decembre.pdf",
      "a": 56.0,
      "b": 44.0
     },
@@ -5922,7 +5922,7 @@
      "debut": "2026-12-07",
      "fin": "2026-12-09",
      "echantillon": 1884,
-     "notice": "https://www.ifopgroup.com/article/les-intentions-de-vote-a-lelection-presidentielle-6/",
+     "notice": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10423-pres-iv-ifop-lci-10-decembre.pdf",
      "a": 57.0,
      "b": 43.0
     },
@@ -6268,7 +6268,7 @@
      "debut": "2026-12-10",
      "fin": "2026-12-11",
      "echantillon": 1420,
-     "notice": "https://elabe.fr/fichier-pdf/13479-20261212_elabe_bfmtv_la-tribune-dimanche_les-francais-et-lelection-presidentielle-2027/",
+     "notice": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10430-pres-les-francais-et-l-election-presidentielle-elabe-12-decembre.pdf",
      "a": 67.5,
      "b": 32.5
     },
@@ -6278,7 +6278,7 @@
      "debut": "2026-12-07",
      "fin": "2026-12-09",
      "echantillon": 1884,
-     "notice": "https://www.ifopgroup.com/article/les-intentions-de-vote-a-lelection-presidentielle-6/",
+     "notice": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10423-pres-iv-ifop-lci-10-decembre.pdf",
      "a": 67.0,
      "b": 33.0
     },
@@ -6614,7 +6614,7 @@
      "debut": "2026-12-10",
      "fin": "2026-12-11",
      "echantillon": 1420,
-     "notice": "https://elabe.fr/fichier-pdf/13479-20261212_elabe_bfmtv_la-tribune-dimanche_les-francais-et-lelection-presidentielle-2027/",
+     "notice": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10430-pres-les-francais-et-l-election-presidentielle-elabe-12-decembre.pdf",
      "a": 44.0,
      "b": 56.0
     },
@@ -6624,7 +6624,7 @@
      "debut": "2026-12-07",
      "fin": "2026-12-09",
      "echantillon": 1884,
-     "notice": "https://www.ifopgroup.com/article/les-intentions-de-vote-a-lelection-presidentielle-6/",
+     "notice": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10423-pres-iv-ifop-lci-10-decembre.pdf",
      "a": 44.0,
      "b": 56.0
     },
@@ -7092,7 +7092,7 @@
      "debut": "2026-12-10",
      "fin": "2026-12-11",
      "echantillon": 1420,
-     "notice": "https://elabe.fr/fichier-pdf/13479-20261212_elabe_bfmtv_la-tribune-dimanche_les-francais-et-lelection-presidentielle-2027/",
+     "notice": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10430-pres-les-francais-et-l-election-presidentielle-elabe-12-decembre.pdf",
      "a": 49.5,
      "b": 50.5
     },
@@ -7102,7 +7102,7 @@
      "debut": "2026-12-07",
      "fin": "2026-12-09",
      "echantillon": 1884,
-     "notice": "https://www.ifopgroup.com/article/les-intentions-de-vote-a-lelection-presidentielle-6/",
+     "notice": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10423-pres-iv-ifop-lci-10-decembre.pdf",
      "a": 50.0,
      "b": 50.0
     },
