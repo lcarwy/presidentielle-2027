@@ -1,10 +1,10 @@
 {
- "mis_a_jour": "2026-12-13T13:21:46+00:00",
+ "mis_a_jour": "2026-12-14T22:29:48+00:00",
  "source": {
   "nom": "Wikipédia — Liste de sondages sur l'élection présidentielle française de 2027",
   "url": "https://fr.wikipedia.org/wiki/Liste_de_sondages_sur_l%27%C3%A9lection_pr%C3%A9sidentielle_fran%C3%A7aise_de_2027",
-  "revision": 242248623,
-  "revision_date": "2026-12-13T10:07:22Z",
+  "revision": 242306329,
+  "revision_date": "2026-12-14T16:45:18Z",
   "licence": "CC BY-SA 4.0"
  },
  "election": {
@@ -5907,8 +5907,8 @@
    "b": "philippe",
    "sondages": [
     {
-     "id": "2026-12-11-elabe-1420",
-     "institut": "Elabe",
+     "id": "2026-12-11-elabe-pour-bfm-tv-et-la-tribune-dimanche-1420",
+     "institut": "Elabe pour BFM TV et La Tribune Dimanche",
      "debut": "2026-12-10",
      "fin": "2026-12-11",
      "echantillon": 1420,
@@ -5917,8 +5917,8 @@
      "b": 44.0
     },
     {
-     "id": "2026-12-09-ifop-1884",
-     "institut": "Ifop",
+     "id": "2026-12-09-ifop-pour-lci-et-sud-radio-1884",
+     "institut": "Ifop pour LCI et Sud Radio",
      "debut": "2026-12-07",
      "fin": "2026-12-09",
      "echantillon": 1884,
@@ -5927,8 +5927,8 @@
      "b": 43.0
     },
     {
-     "id": "2026-12-03-odoxa-1302",
-     "institut": "Odoxa",
+     "id": "2026-12-03-odoxa-pour-la-presse-regionale-public-senat-et-le-nouvel-obs-1302",
+     "institut": "Odoxa pour la presse régionale, Public Sénat et Le Nouvel Obs",
      "debut": "2026-12-02",
      "fin": "2026-12-03",
      "echantillon": 1302,
@@ -5937,8 +5937,8 @@
      "b": 46.5
     },
     {
-     "id": "2026-11-30-ifop-1694",
-     "institut": "Ifop",
+     "id": "2026-11-30-ifop-pour-lci-le-figaro-et-sud-radio-1694",
+     "institut": "Ifop pour LCI, Le Figaro et Sud Radio",
      "debut": "2026-11-27",
      "fin": "2026-11-30",
      "echantillon": 1694,
@@ -5947,8 +5947,8 @@
      "b": 43.0
     },
     {
-     "id": "2026-11-26-opinonway-912",
-     "institut": "OpinonWay",
+     "id": "2026-11-26-opinonway-pour-cnews-912",
+     "institut": "OpinonWay pour CNews",
      "debut": "2026-11-25",
      "fin": "2026-11-26",
      "echantillon": 912,
@@ -5957,8 +5957,8 @@
      "b": 41.0
     },
     {
-     "id": "2026-11-17-yougov-952",
-     "institut": "YouGov",
+     "id": "2026-11-17-yougov-pour-le-huffpost-952",
+     "institut": "YouGov pour Le HuffPost",
      "debut": "2026-11-12",
      "fin": "2026-11-17",
      "echantillon": 952,
@@ -5967,8 +5967,8 @@
      "b": 46.0
     },
     {
-     "id": "2026-11-13-elabe-1500",
-     "institut": "Elabe",
+     "id": "2026-11-13-elabe-pour-bfm-tv-et-la-tribune-dimanche-1500",
+     "institut": "Elabe pour BFM TV et La Tribune Dimanche",
      "debut": "2026-11-12",
      "fin": "2026-11-13",
      "echantillon": 1500,
@@ -5977,8 +5977,8 @@
      "b": 45.0
     },
     {
-     "id": "2026-11-12-opinionway-964",
-     "institut": "OpinionWay",
+     "id": "2026-11-12-opinionway-pour-cnews-964",
+     "institut": "OpinionWay pour CNews",
      "debut": "2026-11-10",
      "fin": "2026-11-12",
      "echantillon": 964,
@@ -5987,8 +5987,8 @@
      "b": 44.0
     },
     {
-     "id": "2026-11-05-harris-interactive-2101",
-     "institut": "Harris Interactive",
+     "id": "2026-11-05-harris-pour-m6-et-rtl-2101",
+     "institut": "Harris pour M6 et RTL",
      "debut": "2026-11-03",
      "fin": "2026-11-05",
      "echantillon": 2101,
@@ -5997,8 +5997,8 @@
      "b": 42.0
     },
     {
-     "id": "2026-10-22-opinionway-973",
-     "institut": "OpinionWay",
+     "id": "2026-10-22-opinionway-pour-cnews-973",
+     "institut": "OpinionWay pour CNews",
      "debut": "2026-10-21",
      "fin": "2026-10-22",
      "echantillon": 973,
@@ -6007,8 +6007,8 @@
      "b": 44.0
     },
     {
-     "id": "2026-10-21-harris-interactive-2094",
-     "institut": "Harris Interactive",
+     "id": "2026-10-21-harris-pour-m6-et-rtl-2094",
+     "institut": "Harris pour M6 et RTL",
      "debut": "2026-10-19",
      "fin": "2026-10-21",
      "echantillon": 2094,
@@ -6017,8 +6017,8 @@
      "b": 43.0
     },
     {
-     "id": "2026-10-19-ifop-2081",
-     "institut": "Ifop",
+     "id": "2026-10-19-ifop-pour-lci-le-figaro-et-sud-radio-2081",
+     "institut": "Ifop pour LCI, Le Figaro et Sud Radio",
      "debut": "2026-10-17",
      "fin": "2026-10-19",
      "echantillon": 2081,
@@ -6027,8 +6027,8 @@
      "b": 44.0
     },
     {
-     "id": "2026-10-16-elabe-1701",
-     "institut": "Elabe",
+     "id": "2026-10-16-elabe-pour-bfm-tv-et-la-tribune-dimanche-1701",
+     "institut": "Elabe pour BFM TV et La Tribune Dimanche",
      "debut": "2026-10-14",
      "fin": "2026-10-16",
      "echantillon": 1701,
@@ -6037,8 +6037,8 @@
      "b": 47.5
     },
     {
-     "id": "2026-10-15-yougov-1094",
-     "institut": "YouGov",
+     "id": "2026-10-15-yougov-pour-le-huffpost-1094",
+     "institut": "YouGov pour Le HuffPost",
      "debut": "2026-10-12",
      "fin": "2026-10-15",
      "echantillon": 1094,
@@ -6047,8 +6047,8 @@
      "b": 48.0
     },
     {
-     "id": "2026-10-14-opinionway-1043",
-     "institut": "OpinionWay",
+     "id": "2026-10-14-opinionway-pour-cnews-1043",
+     "institut": "OpinionWay pour CNews",
      "debut": "2026-10-13",
      "fin": "2026-10-14",
      "echantillon": 1043,
@@ -6057,8 +6057,8 @@
      "b": 44.0
     },
     {
-     "id": "2026-10-08-harris-interactive-2004",
-     "institut": "Harris Interactive",
+     "id": "2026-10-08-harris-pour-m6-et-rtl-2004",
+     "institut": "Harris pour M6 et RTL",
      "debut": "2026-10-05",
      "fin": "2026-10-08",
      "echantillon": 2004,
@@ -6067,8 +6067,8 @@
      "b": 44.0
     },
     {
-     "id": "2026-10-07-odoxa-12005",
-     "institut": "Odoxa",
+     "id": "2026-10-07-odoxa-pour-la-presse-regionale-public-senat-et-le-nouvel-obs-12005",
+     "institut": "Odoxa pour la presse régionale, Public Sénat et Le Nouvel Obs",
      "debut": "2026-09-24",
      "fin": "2026-10-07",
      "echantillon": 12005,
@@ -6077,8 +6077,8 @@
      "b": 47.0
     },
     {
-     "id": "2026-09-24-harris-interactive-1974",
-     "institut": "Harris Interactive",
+     "id": "2026-09-24-harris-pour-m6-et-rtl-1974",
+     "institut": "Harris pour M6 et RTL",
      "debut": "2026-09-22",
      "fin": "2026-09-24",
      "echantillon": 1974,
@@ -6087,8 +6087,8 @@
      "b": 43.0
     },
     {
-     "id": "2026-09-21-yougov-1103",
-     "institut": "YouGov",
+     "id": "2026-09-21-yougov-pour-le-huffpost-1103",
+     "institut": "YouGov pour Le HuffPost",
      "debut": "2026-09-17",
      "fin": "2026-09-21",
      "echantillon": 1103,
@@ -6097,8 +6097,8 @@
      "b": 45.0
     },
     {
-     "id": "2026-09-10-opinionway-1001",
-     "institut": "OpinionWay",
+     "id": "2026-09-10-opinionway-pour-cnews-1001",
+     "institut": "OpinionWay pour CNews",
      "debut": "2026-09-09",
      "fin": "2026-09-10",
      "echantillon": 1001,
@@ -6107,8 +6107,8 @@
      "b": 45.0
     },
     {
-     "id": "2026-09-10-harris-interactive-2052",
-     "institut": "Harris Interactive",
+     "id": "2026-09-10-harris-pour-m6-et-rtl-2052",
+     "institut": "Harris pour M6 et RTL",
      "debut": "2026-09-08",
      "fin": "2026-09-10",
      "echantillon": 2052,
@@ -6117,8 +6117,8 @@
      "b": 45.0
     },
     {
-     "id": "2026-09-03-opinionway-1003",
-     "institut": "OpinionWay",
+     "id": "2026-09-03-opinionway-pour-le-journal-du-dimanche-1003",
+     "institut": "OpinionWay pour Le Journal du dimanche",
      "debut": "2026-09-02",
      "fin": "2026-09-03",
      "echantillon": 1003,
@@ -6127,8 +6127,8 @@
      "b": 48.0
     },
     {
-     "id": "2026-08-28-elabe-1503",
-     "institut": "Elabe",
+     "id": "2026-08-28-elabe-pour-bfm-tv-et-la-tribune-dimanche-1503",
+     "institut": "Elabe pour BFM TV et La Tribune Dimanche",
      "debut": "2026-08-26",
      "fin": "2026-08-28",
      "echantillon": 1503,
@@ -6137,8 +6137,8 @@
      "b": 47.5
     },
     {
-     "id": "2026-08-25-ifop-1598",
-     "institut": "Ifop",
+     "id": "2026-08-25-ifop-pour-lci-le-figaro-et-sud-radio-1598",
+     "institut": "Ifop pour LCI, Le Figaro et Sud Radio",
      "debut": "2026-08-24",
      "fin": "2026-08-25",
      "echantillon": 1598,
@@ -6147,8 +6147,8 @@
      "b": 48.0
     },
     {
-     "id": "2026-08-19-harris-interactive-1764",
-     "institut": "Harris Interactive",
+     "id": "2026-08-19-harris-pour-m6-et-rtl-1764",
+     "institut": "Harris pour M6 et RTL",
      "debut": "2026-08-18",
      "fin": "2026-08-19",
      "echantillon": 1764,
@@ -6157,8 +6157,8 @@
      "b": 45.0
     },
     {
-     "id": "2026-07-24-cluster17-1506",
-     "institut": "Cluster17",
+     "id": "2026-07-24-cluster17-pour-le-grand-continent-1506",
+     "institut": "Cluster17 pour Le Grand Continent",
      "debut": "2026-07-22",
      "fin": "2026-07-24",
      "echantillon": 1506,
@@ -6167,8 +6167,8 @@
      "b": 48.0
     },
     {
-     "id": "2026-07-10-elabe-1503",
-     "institut": "Elabe",
+     "id": "2026-07-10-elabe-pour-bfm-tv-et-la-tribune-dimanche-1503",
+     "institut": "Elabe pour BFM TV et La Tribune Dimanche",
      "debut": "2026-07-09",
      "fin": "2026-07-10",
      "echantillon": 1503,
@@ -6177,8 +6177,8 @@
      "b": 48.0
     },
     {
-     "id": "2026-07-08-ifop-984",
-     "institut": "Ifop",
+     "id": "2026-07-08-ifop-pour-lci-et-le-figaro-984",
+     "institut": "Ifop pour LCI et Le Figaro",
      "debut": "2026-07-07",
      "fin": "2026-07-08",
      "echantillon": 984,
@@ -6187,8 +6187,8 @@
      "b": 46.0
     },
     {
-     "id": "2026-07-08-harris-interactive-1592",
-     "institut": "Harris Interactive",
+     "id": "2026-07-08-harris-pour-m6-et-rtl-1592",
+     "institut": "Harris pour M6 et RTL",
      "debut": "2026-07-07",
      "fin": "2026-07-08",
      "echantillon": 1592,
@@ -6197,8 +6197,8 @@
      "b": 49.0
     },
     {
-     "id": "2026-05-27-harris-interactive-1744",
-     "institut": "Harris Interactive",
+     "id": "2026-05-27-harris-pour-m6-et-rtl-1744",
+     "institut": "Harris pour M6 et RTL",
      "debut": "2026-05-25",
      "fin": "2026-05-27",
      "echantillon": 1744,
@@ -6207,8 +6207,8 @@
      "b": 48.0
     },
     {
-     "id": "2026-03-27-elabe-1504",
-     "institut": "Elabe",
+     "id": "2026-03-27-elabe-pour-bfm-tv-et-la-tribune-dimanche-1504",
+     "institut": "Elabe pour BFM TV et La Tribune Dimanche",
      "debut": "2026-03-25",
      "fin": "2026-03-27",
      "echantillon": 1504,
@@ -6217,8 +6217,8 @@
      "b": 53.0
     },
     {
-     "id": "2025-04-30-ifop-1838",
-     "institut": "Ifop",
+     "id": "2025-04-30-ifop-pour-hexagone-1838",
+     "institut": "Ifop pour Hexagone",
      "debut": "2025-04-29",
      "fin": "2025-04-30",
      "echantillon": 1838,
@@ -6227,8 +6227,8 @@
      "b": 52.0
     },
     {
-     "id": "2025-04-24-odoxa-1005",
-     "institut": "Odoxa",
+     "id": "2025-04-24-odoxa-pour-public-senat-et-la-presse-regionale-1005",
+     "institut": "Odoxa pour Public Sénat et la presse régionale",
      "debut": "2025-04-23",
      "fin": "2025-04-24",
      "echantillon": 1005,
@@ -6237,8 +6237,8 @@
      "b": 54.0
     },
     {
-     "id": "2024-04-18-ifop-1090",
-     "institut": "Ifop",
+     "id": "2024-04-18-ifop-pour-le-figaro-magazine-et-sud-radio-1090",
+     "institut": "Ifop pour Le Figaro Magazine et Sud Radio",
      "debut": "2024-04-16",
      "fin": "2024-04-18",
      "echantillon": 1090,
@@ -6247,8 +6247,8 @@
      "b": 49.0
     },
     {
-     "id": "2024-02-01-ifop-1081",
-     "institut": "Ifop",
+     "id": "2024-02-01-ifop-pour-valeurs-actuelles-1081",
+     "institut": "Ifop pour Valeurs actuelles",
      "debut": "2024-01-31",
      "fin": "2024-02-01",
      "echantillon": 1081,
@@ -6263,8 +6263,8 @@
    "b": "melenchon",
    "sondages": [
     {
-     "id": "2026-12-11-elabe-1420",
-     "institut": "Elabe",
+     "id": "2026-12-11-elabe-pour-bfm-tv-et-la-tribune-dimanche-1420",
+     "institut": "Elabe pour BFM TV et La Tribune Dimanche",
      "debut": "2026-12-10",
      "fin": "2026-12-11",
      "echantillon": 1420,
@@ -6273,8 +6273,8 @@
      "b": 32.5
     },
     {
-     "id": "2026-12-09-ifop-1884",
-     "institut": "Ifop",
+     "id": "2026-12-09-ifop-pour-lci-et-sud-radio-1884",
+     "institut": "Ifop pour LCI et Sud Radio",
      "debut": "2026-12-07",
      "fin": "2026-12-09",
      "echantillon": 1884,
@@ -6283,8 +6283,8 @@
      "b": 33.0
     },
     {
-     "id": "2026-12-03-odoxa-1302",
-     "institut": "Odoxa",
+     "id": "2026-12-03-odoxa-pour-la-presse-regionale-public-senat-et-le-nouvel-obs-1302",
+     "institut": "Odoxa pour la presse régionale, Public Sénat et Le Nouvel Obs",
      "debut": "2026-12-02",
      "fin": "2026-12-03",
      "echantillon": 1302,
@@ -6293,8 +6293,8 @@
      "b": 36.0
     },
     {
-     "id": "2026-12-03-harris-interactive-2103",
-     "institut": "Harris Interactive",
+     "id": "2026-12-03-harris-pour-m6-et-rtl-2103",
+     "institut": "Harris pour M6 et RTL",
      "debut": "2026-12-02",
      "fin": "2026-12-03",
      "echantillon": 2103,
@@ -6303,8 +6303,8 @@
      "b": 31.0
     },
     {
-     "id": "2026-11-30-ifop-1694",
-     "institut": "Ifop",
+     "id": "2026-11-30-ifop-pour-lci-le-figaro-et-sud-radio-1694",
+     "institut": "Ifop pour LCI, Le Figaro et Sud Radio",
      "debut": "2026-11-27",
      "fin": "2026-11-30",
      "echantillon": 1694,
@@ -6313,8 +6313,8 @@
      "b": 32.0
     },
     {
-     "id": "2026-11-26-opinonway-912",
-     "institut": "OpinonWay",
+     "id": "2026-11-26-opinonway-pour-cnews-912",
+     "institut": "OpinonWay pour CNews",
      "debut": "2026-11-25",
      "fin": "2026-11-26",
      "echantillon": 912,
@@ -6323,8 +6323,8 @@
      "b": 31.0
     },
     {
-     "id": "2026-11-19-harris-interactive-1208",
-     "institut": "Harris Interactive",
+     "id": "2026-11-19-harris-pour-m6-et-rtl-1208",
+     "institut": "Harris pour M6 et RTL",
      "debut": "2026-11-18",
      "fin": "2026-11-19",
      "echantillon": 1208,
@@ -6333,8 +6333,8 @@
      "b": 35.0
     },
     {
-     "id": "2026-11-17-yougov-952",
-     "institut": "YouGov",
+     "id": "2026-11-17-yougov-pour-le-huffpost-952",
+     "institut": "YouGov pour Le HuffPost",
      "debut": "2026-11-12",
      "fin": "2026-11-17",
      "echantillon": 952,
@@ -6343,8 +6343,8 @@
      "b": 37.0
     },
     {
-     "id": "2026-11-13-elabe-1500",
-     "institut": "Elabe",
+     "id": "2026-11-13-elabe-pour-bfm-tv-et-la-tribune-dimanche-1500",
+     "institut": "Elabe pour BFM TV et La Tribune Dimanche",
      "debut": "2026-11-12",
      "fin": "2026-11-13",
      "echantillon": 1500,
@@ -6353,8 +6353,8 @@
      "b": 31.5
     },
     {
-     "id": "2026-11-12-opinionway-964",
-     "institut": "OpinionWay",
+     "id": "2026-11-12-opinionway-pour-cnews-964",
+     "institut": "OpinionWay pour CNews",
      "debut": "2026-11-10",
      "fin": "2026-11-12",
      "echantillon": 964,
@@ -6363,8 +6363,8 @@
      "b": 32.0
     },
     {
-     "id": "2026-11-05-harris-interactive-2101",
-     "institut": "Harris Interactive",
+     "id": "2026-11-05-harris-pour-m6-et-rtl-2101",
+     "institut": "Harris pour M6 et RTL",
      "debut": "2026-11-03",
      "fin": "2026-11-05",
      "echantillon": 2101,
@@ -6373,8 +6373,8 @@
      "b": 32.0
     },
     {
-     "id": "2026-10-22-opinionway-973",
-     "institut": "OpinionWay",
+     "id": "2026-10-22-opinionway-pour-cnews-973",
+     "institut": "OpinionWay pour CNews",
      "debut": "2026-10-21",
      "fin": "2026-10-22",
      "echantillon": 973,
@@ -6383,8 +6383,8 @@
      "b": 31.0
     },
     {
-     "id": "2026-10-21-harris-interactive-2094",
-     "institut": "Harris Interactive",
+     "id": "2026-10-21-harris-pour-m6-et-rtl-2094",
+     "institut": "Harris pour M6 et RTL",
      "debut": "2026-10-19",
      "fin": "2026-10-21",
      "echantillon": 2094,
@@ -6393,8 +6393,8 @@
      "b": 30.0
     },
     {
-     "id": "2026-10-19-ifop-2081",
-     "institut": "Ifop",
+     "id": "2026-10-19-ifop-pour-lci-le-figaro-et-sud-radio-2081",
+     "institut": "Ifop pour LCI, Le Figaro et Sud Radio",
      "debut": "2026-10-17",
      "fin": "2026-10-19",
      "echantillon": 2081,
@@ -6403,8 +6403,8 @@
      "b": 32.0
     },
     {
-     "id": "2026-10-16-elabe-1701",
-     "institut": "Elabe",
+     "id": "2026-10-16-elabe-pour-bfm-tv-et-la-tribune-dimanche-1701",
+     "institut": "Elabe pour BFM TV et La Tribune Dimanche",
      "debut": "2026-10-14",
      "fin": "2026-10-16",
      "echantillon": 1701,
@@ -6413,8 +6413,8 @@
      "b": 31.0
     },
     {
-     "id": "2026-10-15-yougov-1094",
-     "institut": "YouGov",
+     "id": "2026-10-15-yougov-pour-le-huffpost-1094",
+     "institut": "YouGov pour Le HuffPost",
      "debut": "2026-10-12",
      "fin": "2026-10-15",
      "echantillon": 1094,
@@ -6423,8 +6423,8 @@
      "b": 32.0
     },
     {
-     "id": "2026-10-14-opinionway-1043",
-     "institut": "OpinionWay",
+     "id": "2026-10-14-opinionway-pour-cnews-1043",
+     "institut": "OpinionWay pour CNews",
      "debut": "2026-10-13",
      "fin": "2026-10-14",
      "echantillon": 1043,
@@ -6433,8 +6433,8 @@
      "b": 32.0
     },
     {
-     "id": "2026-10-08-harris-interactive-2004",
-     "institut": "Harris Interactive",
+     "id": "2026-10-08-harris-pour-m6-et-rtl-2004",
+     "institut": "Harris pour M6 et RTL",
      "debut": "2026-10-05",
      "fin": "2026-10-08",
      "echantillon": 2004,
@@ -6443,8 +6443,8 @@
      "b": 33.0
     },
     {
-     "id": "2026-10-07-odoxa-12005",
-     "institut": "Odoxa",
+     "id": "2026-10-07-odoxa-pour-la-presse-regionale-public-senat-et-le-nouvel-obs-12005",
+     "institut": "Odoxa pour la presse régionale, Public Sénat et Le Nouvel Obs",
      "debut": "2026-09-24",
      "fin": "2026-10-07",
      "echantillon": 12005,
@@ -6453,8 +6453,8 @@
      "b": 32.0
     },
     {
-     "id": "2026-09-24-harris-interactive-1974",
-     "institut": "Harris Interactive",
+     "id": "2026-09-24-harris-pour-m6-et-rtl-1974",
+     "institut": "Harris pour M6 et RTL",
      "debut": "2026-09-22",
      "fin": "2026-09-24",
      "echantillon": 1974,
@@ -6463,8 +6463,8 @@
      "b": 31.0
     },
     {
-     "id": "2026-09-21-yougov-1103",
-     "institut": "YouGov",
+     "id": "2026-09-21-yougov-pour-le-huffpost-1103",
+     "institut": "YouGov pour Le HuffPost",
      "debut": "2026-09-17",
      "fin": "2026-09-21",
      "echantillon": 1103,
@@ -6473,8 +6473,8 @@
      "b": 36.0
     },
     {
-     "id": "2026-09-10-opinionway-1001",
-     "institut": "OpinionWay",
+     "id": "2026-09-10-opinionway-pour-cnews-1001",
+     "institut": "OpinionWay pour CNews",
      "debut": "2026-09-09",
      "fin": "2026-09-10",
      "echantillon": 1001,
@@ -6483,8 +6483,8 @@
      "b": 33.0
     },
     {
-     "id": "2026-09-10-harris-interactive-2052",
-     "institut": "Harris Interactive",
+     "id": "2026-09-10-harris-pour-m6-et-rtl-2052",
+     "institut": "Harris pour M6 et RTL",
      "debut": "2026-09-08",
      "fin": "2026-09-10",
      "echantillon": 2052,
@@ -6493,8 +6493,8 @@
      "b": 33.0
     },
     {
-     "id": "2026-09-03-opinionway-1003",
-     "institut": "OpinionWay",
+     "id": "2026-09-03-opinionway-pour-le-journal-du-dimanche-1003",
+     "institut": "OpinionWay pour Le Journal du dimanche",
      "debut": "2026-09-02",
      "fin": "2026-09-03",
      "echantillon": 1003,
@@ -6503,8 +6503,8 @@
      "b": 34.0
     },
     {
-     "id": "2026-08-28-elabe-1503",
-     "institut": "Elabe",
+     "id": "2026-08-28-elabe-pour-bfm-tv-et-la-tribune-dimanche-1503",
+     "institut": "Elabe pour BFM TV et La Tribune Dimanche",
      "debut": "2026-08-26",
      "fin": "2026-08-28",
      "echantillon": 1503,
@@ -6513,8 +6513,8 @@
      "b": 30.5
     },
     {
-     "id": "2026-08-25-ifop-1598",
-     "institut": "Ifop",
+     "id": "2026-08-25-ifop-pour-lci-le-figaro-et-sud-radio-1598",
+     "institut": "Ifop pour LCI, Le Figaro et Sud Radio",
      "debut": "2026-08-24",
      "fin": "2026-08-25",
      "echantillon": 1598,
@@ -6523,8 +6523,8 @@
      "b": 33.0
     },
     {
-     "id": "2026-08-19-harris-interactive-1764",
-     "institut": "Harris Interactive",
+     "id": "2026-08-19-harris-pour-m6-et-rtl-1764",
+     "institut": "Harris pour M6 et RTL",
      "debut": "2026-08-18",
      "fin": "2026-08-19",
      "echantillon": 1764,
@@ -6533,8 +6533,8 @@
      "b": 32.0
     },
     {
-     "id": "2026-07-24-cluster17-1506",
-     "institut": "Cluster17",
+     "id": "2026-07-24-cluster17-pour-le-grand-continent-1506",
+     "institut": "Cluster17 pour Le Grand Continent",
      "debut": "2026-07-22",
      "fin": "2026-07-24",
      "echantillon": 1506,
@@ -6543,8 +6543,8 @@
      "b": 39.0
     },
     {
-     "id": "2026-07-10-elabe-1503",
-     "institut": "Elabe",
+     "id": "2026-07-10-elabe-pour-bfm-tv-et-la-tribune-dimanche-1503",
+     "institut": "Elabe pour BFM TV et La Tribune Dimanche",
      "debut": "2026-07-09",
      "fin": "2026-07-10",
      "echantillon": 1503,
@@ -6553,8 +6553,8 @@
      "b": 32.5
     },
     {
-     "id": "2026-07-08-ifop-984",
-     "institut": "Ifop",
+     "id": "2026-07-08-ifop-pour-lci-et-le-figaro-984",
+     "institut": "Ifop pour LCI et Le Figaro",
      "debut": "2026-07-07",
      "fin": "2026-07-08",
      "echantillon": 984,
@@ -6563,8 +6563,8 @@
      "b": 30.0
     },
     {
-     "id": "2026-07-08-harris-interactive-1592",
-     "institut": "Harris Interactive",
+     "id": "2026-07-08-harris-pour-m6-et-rtl-1592",
+     "institut": "Harris pour M6 et RTL",
      "debut": "2026-07-07",
      "fin": "2026-07-08",
      "echantillon": 1592,
@@ -6573,8 +6573,8 @@
      "b": 33.0
     },
     {
-     "id": "2026-05-27-harris-interactive-1744",
-     "institut": "Harris Interactive",
+     "id": "2026-05-27-harris-pour-m6-et-rtl-1744",
+     "institut": "Harris pour M6 et RTL",
      "debut": "2026-05-25",
      "fin": "2026-05-27",
      "echantillon": 1744,
@@ -6583,8 +6583,8 @@
      "b": 33.0
     },
     {
-     "id": "2024-04-05-cluster17-1713",
-     "institut": "Cluster17",
+     "id": "2024-04-05-cluster-17-pour-picardie-debout-1713",
+     "institut": "Cluster 17 pour Picardie Debout",
      "debut": "2024-04-02",
      "fin": "2024-04-05",
      "echantillon": 1713,
@@ -6593,8 +6593,8 @@
      "b": 35.0
     },
     {
-     "id": "2024-02-01-ifop-1081",
-     "institut": "Ifop",
+     "id": "2024-02-01-ifop-pour-valeurs-actuelles-1081",
+     "institut": "Ifop pour Valeurs actuelles",
      "debut": "2024-01-31",
      "fin": "2024-02-01",
      "echantillon": 1081,
@@ -6609,8 +6609,8 @@
    "b": "le-pen",
    "sondages": [
     {
-     "id": "2026-12-11-elabe-1420",
-     "institut": "Elabe",
+     "id": "2026-12-11-elabe-pour-bfm-tv-et-la-tribune-dimanche-1420",
+     "institut": "Elabe pour BFM TV et La Tribune Dimanche",
      "debut": "2026-12-10",
      "fin": "2026-12-11",
      "echantillon": 1420,
@@ -6619,8 +6619,8 @@
      "b": 56.0
     },
     {
-     "id": "2026-12-09-ifop-1884",
-     "institut": "Ifop",
+     "id": "2026-12-09-ifop-pour-lci-et-sud-radio-1884",
+     "institut": "Ifop pour LCI et Sud Radio",
      "debut": "2026-12-07",
      "fin": "2026-12-09",
      "echantillon": 1884,
@@ -6629,8 +6629,8 @@
      "b": 56.0
     },
     {
-     "id": "2026-12-03-odoxa-2103",
-     "institut": "Odoxa",
+     "id": "2026-12-03-odoxa-pour-la-presse-regionale-public-senat-et-le-nouvel-obs-2103",
+     "institut": "Odoxa pour la presse régionale, Public Sénat et Le Nouvel Obs",
      "debut": "2026-12-02",
      "fin": "2026-12-03",
      "echantillon": 2103,
@@ -6639,8 +6639,8 @@
      "b": 54.0
     },
     {
-     "id": "2026-11-30-ifop-1694",
-     "institut": "Ifop",
+     "id": "2026-11-30-ifop-pour-lci-le-figaro-et-sud-radio-1694",
+     "institut": "Ifop pour LCI, Le Figaro et Sud Radio",
      "debut": "2026-11-27",
      "fin": "2026-11-30",
      "echantillon": 1694,
@@ -6649,8 +6649,8 @@
      "b": 59.0
     },
     {
-     "id": "2026-11-26-opinonway-912",
-     "institut": "OpinonWay",
+     "id": "2026-11-26-opinonway-pour-cnews-912",
+     "institut": "OpinonWay pour CNews",
      "debut": "2026-11-25",
      "fin": "2026-11-26",
      "echantillon": 912,
@@ -6659,8 +6659,8 @@
      "b": 58.0
     },
     {
-     "id": "2026-11-17-yougov-952",
-     "institut": "YouGov",
+     "id": "2026-11-17-yougov-pour-le-huffpost-952",
+     "institut": "YouGov pour Le HuffPost",
      "debut": "2026-11-12",
      "fin": "2026-11-17",
      "echantillon": 952,
@@ -6669,8 +6669,8 @@
      "b": 58.0
     },
     {
-     "id": "2026-11-13-elabe-1500",
-     "institut": "Elabe",
+     "id": "2026-11-13-elabe-pour-bfm-tv-et-la-tribune-dimanche-1500",
+     "institut": "Elabe pour BFM TV et La Tribune Dimanche",
      "debut": "2026-11-12",
      "fin": "2026-11-13",
      "echantillon": 1500,
@@ -6679,8 +6679,8 @@
      "b": 55.0
     },
     {
-     "id": "2026-11-12-opinionway-964",
-     "institut": "OpinionWay",
+     "id": "2026-11-12-opinionway-pour-cnews-964",
+     "institut": "OpinionWay pour CNews",
      "debut": "2026-11-10",
      "fin": "2026-11-12",
      "echantillon": 964,
@@ -6689,8 +6689,8 @@
      "b": 58.0
     },
     {
-     "id": "2026-11-05-harris-interactive-2101",
-     "institut": "Harris Interactive",
+     "id": "2026-11-05-harris-pour-m6-et-rtl-2101",
+     "institut": "Harris pour M6 et RTL",
      "debut": "2026-11-03",
      "fin": "2026-11-05",
      "echantillon": 2101,
@@ -6699,8 +6699,8 @@
      "b": 60.0
     },
     {
-     "id": "2026-10-22-opinionway-973",
-     "institut": "OpinionWay",
+     "id": "2026-10-22-opinionway-pour-cnews-973",
+     "institut": "OpinionWay pour CNews",
      "debut": "2026-10-21",
      "fin": "2026-10-22",
      "echantillon": 973,
@@ -6709,8 +6709,8 @@
      "b": 56.0
     },
     {
-     "id": "2026-10-21-harris-interactive-2094",
-     "institut": "Harris Interactive",
+     "id": "2026-10-21-harris-pour-m6-et-rtl-2094",
+     "institut": "Harris pour M6 et RTL",
      "debut": "2026-10-19",
      "fin": "2026-10-21",
      "echantillon": 2094,
@@ -6719,8 +6719,8 @@
      "b": 59.0
     },
     {
-     "id": "2026-10-19-ifop-2081",
-     "institut": "Ifop",
+     "id": "2026-10-19-ifop-pour-lci-le-figaro-et-sud-radio-2081",
+     "institut": "Ifop pour LCI, Le Figaro et Sud Radio",
      "debut": "2026-10-17",
      "fin": "2026-10-19",
      "echantillon": 2081,
@@ -6729,8 +6729,8 @@
      "b": 57.0
     },
     {
-     "id": "2026-10-16-elabe-1701",
-     "institut": "Elabe",
+     "id": "2026-10-16-elabe-pour-bfm-tv-et-la-tribune-dimanche-1701",
+     "institut": "Elabe pour BFM TV et La Tribune Dimanche",
      "debut": "2026-10-14",
      "fin": "2026-10-16",
      "echantillon": 1701,
@@ -6739,8 +6739,8 @@
      "b": 53.5
     },
     {
-     "id": "2026-10-15-yougov-1094",
-     "institut": "YouGov",
+     "id": "2026-10-15-yougov-pour-le-huffpost-1094",
+     "institut": "YouGov pour Le HuffPost",
      "debut": "2026-10-12",
      "fin": "2026-10-15",
      "echantillon": 1094,
@@ -6749,8 +6749,8 @@
      "b": 55.0
     },
     {
-     "id": "2026-10-14-opinionway-1043",
-     "institut": "OpinionWay",
+     "id": "2026-10-14-opinionway-pour-cnews-1043",
+     "institut": "OpinionWay pour CNews",
      "debut": "2026-10-13",
      "fin": "2026-10-14",
      "echantillon": 1043,
@@ -6759,8 +6759,8 @@
      "b": 56.0
     },
     {
-     "id": "2026-09-21-yougov-1103",
-     "institut": "YouGov",
+     "id": "2026-09-21-yougov-pour-le-huffpost-1103",
+     "institut": "YouGov pour Le HuffPost",
      "debut": "2026-09-17",
      "fin": "2026-09-21",
      "echantillon": 1103,
@@ -6769,8 +6769,8 @@
      "b": 59.0
     },
     {
-     "id": "2026-08-28-elabe-1503",
-     "institut": "Elabe",
+     "id": "2026-08-28-elabe-pour-bfm-tv-et-la-tribune-dimanche-1503",
+     "institut": "Elabe pour BFM TV et La Tribune Dimanche",
      "debut": "2026-08-26",
      "fin": "2026-08-28",
      "echantillon": 1503,
@@ -6779,8 +6779,8 @@
      "b": 57.0
     },
     {
-     "id": "2026-08-25-ifop-1598",
-     "institut": "Ifop",
+     "id": "2026-08-25-ifop-pour-lci-le-figaro-et-sud-radio-1598",
+     "institut": "Ifop pour LCI, Le Figaro et Sud Radio",
      "debut": "2026-08-24",
      "fin": "2026-08-25",
      "echantillon": 1598,
@@ -6789,8 +6789,8 @@
      "b": 55.0
     },
     {
-     "id": "2026-07-24-cluster17-1506",
-     "institut": "Cluster17",
+     "id": "2026-07-24-cluster17-pour-le-grand-continent-1506",
+     "institut": "Cluster17 pour Le Grand Continent",
      "debut": "2026-07-22",
      "fin": "2026-07-24",
      "echantillon": 1506,
@@ -6799,8 +6799,8 @@
      "b": 56.0
     },
     {
-     "id": "2026-07-10-elabe-1503",
-     "institut": "Elabe",
+     "id": "2026-07-10-elabe-pour-bfm-tv-et-la-tribune-dimanche-1503",
+     "institut": "Elabe pour BFM TV et La Tribune Dimanche",
      "debut": "2026-07-09",
      "fin": "2026-07-10",
      "echantillon": 1503,
@@ -6815,8 +6815,8 @@
    "b": "le-pen",
    "sondages": [
     {
-     "id": "2026-11-30-ifop-1694",
-     "institut": "Ifop",
+     "id": "2026-11-30-ifop-pour-lci-le-figaro-et-sud-radio-1694",
+     "institut": "Ifop pour LCI, Le Figaro et Sud Radio",
      "debut": "2026-11-27",
      "fin": "2026-11-30",
      "echantillon": 1694,
@@ -6825,8 +6825,8 @@
      "b": 60.0
     },
     {
-     "id": "2026-11-17-yougov-952",
-     "institut": "YouGov",
+     "id": "2026-11-17-yougov-pour-le-huffpost-952",
+     "institut": "YouGov pour Le HuffPost",
      "debut": "2026-11-12",
      "fin": "2026-11-17",
      "echantillon": 952,
@@ -6835,8 +6835,8 @@
      "b": 55.0
     },
     {
-     "id": "2026-10-19-ifop-2081",
-     "institut": "Ifop",
+     "id": "2026-10-19-ifop-pour-lci-le-figaro-et-sud-radio-2081",
+     "institut": "Ifop pour LCI, Le Figaro et Sud Radio",
      "debut": "2026-10-17",
      "fin": "2026-10-19",
      "echantillon": 2081,
@@ -6845,8 +6845,8 @@
      "b": 58.0
     },
     {
-     "id": "2026-10-15-yougov-1094",
-     "institut": "YouGov",
+     "id": "2026-10-15-yougov-pour-le-huffpost-1094",
+     "institut": "YouGov pour Le HuffPost",
      "debut": "2026-10-12",
      "fin": "2026-10-15",
      "echantillon": 1094,
@@ -6855,8 +6855,8 @@
      "b": 55.0
     },
     {
-     "id": "2026-09-21-yougov-1103",
-     "institut": "YouGov",
+     "id": "2026-09-21-yougov-pour-le-huffpost-1103",
+     "institut": "YouGov pour Le HuffPost",
      "debut": "2026-09-17",
      "fin": "2026-09-21",
      "echantillon": 1103,
@@ -6865,8 +6865,8 @@
      "b": 57.0
     },
     {
-     "id": "2026-09-10-harris-interactive-2052",
-     "institut": "Harris Interactive",
+     "id": "2026-09-10-harris-pour-m6-et-rtl-2052",
+     "institut": "Harris pour M6 et RTL",
      "debut": "2026-09-08",
      "fin": "2026-09-10",
      "echantillon": 2052,
@@ -6875,8 +6875,8 @@
      "b": 56.0
     },
     {
-     "id": "2026-09-03-opinionway-1003",
-     "institut": "OpinionWay",
+     "id": "2026-09-03-opinionway-pour-le-journal-du-dimanche-1003",
+     "institut": "OpinionWay pour Le Journal du dimanche",
      "debut": "2026-09-02",
      "fin": "2026-09-03",
      "echantillon": 1003,
@@ -6885,8 +6885,8 @@
      "b": 55.0
     },
     {
-     "id": "2026-08-28-elabe-1503",
-     "institut": "Elabe",
+     "id": "2026-08-28-elabe-pour-bfm-tv-et-la-tribune-dimanche-1503",
+     "institut": "Elabe pour BFM TV et La Tribune Dimanche",
      "debut": "2026-08-26",
      "fin": "2026-08-28",
      "echantillon": 1503,
@@ -6895,8 +6895,8 @@
      "b": 57.0
     },
     {
-     "id": "2026-08-25-ifop-1598",
-     "institut": "Ifop",
+     "id": "2026-08-25-ifop-pour-lci-le-figaro-et-sud-radio-1598",
+     "institut": "Ifop pour LCI, Le Figaro et Sud Radio",
      "debut": "2026-08-24",
      "fin": "2026-08-25",
      "echantillon": 1598,
@@ -6905,8 +6905,8 @@
      "b": 54.0
     },
     {
-     "id": "2026-08-19-harris-interactive-1764",
-     "institut": "Harris Interactive",
+     "id": "2026-08-19-harris-pour-m6-et-rtl-1764",
+     "institut": "Harris pour M6 et RTL",
      "debut": "2026-08-18",
      "fin": "2026-08-19",
      "echantillon": 1764,
@@ -6915,8 +6915,8 @@
      "b": 57.0
     },
     {
-     "id": "2026-07-24-cluster17-1506",
-     "institut": "Cluster17",
+     "id": "2026-07-24-cluster17-pour-le-grand-continent-1506",
+     "institut": "Cluster17 pour Le Grand Continent",
      "debut": "2026-07-22",
      "fin": "2026-07-24",
      "echantillon": 1506,
@@ -6925,8 +6925,8 @@
      "b": 56.0
     },
     {
-     "id": "2026-07-10-elabe-1503",
-     "institut": "Elabe",
+     "id": "2026-07-10-elabe-pour-bfm-tv-et-la-tribune-dimanche-1503",
+     "institut": "Elabe pour BFM TV et La Tribune Dimanche",
      "debut": "2026-07-09",
      "fin": "2026-07-10",
      "echantillon": 1503,
@@ -6935,8 +6935,8 @@
      "b": 54.0
     },
     {
-     "id": "2026-07-08-ifop-984",
-     "institut": "Ifop",
+     "id": "2026-07-08-ifop-pour-lci-et-le-figaro-984",
+     "institut": "Ifop pour LCI et Le Figaro",
      "debut": "2026-07-07",
      "fin": "2026-07-08",
      "echantillon": 984,
@@ -6945,8 +6945,8 @@
      "b": 55.0
     },
     {
-     "id": "2026-07-08-harris-interactive-1592",
-     "institut": "Harris Interactive",
+     "id": "2026-07-08-harris-pour-m6-et-rtl-1592",
+     "institut": "Harris pour M6 et RTL",
      "debut": "2026-07-07",
      "fin": "2026-07-08",
      "echantillon": 1592,
@@ -6955,8 +6955,8 @@
      "b": 55.0
     },
     {
-     "id": "2026-05-27-harris-interactive-1744",
-     "institut": "Harris Interactive",
+     "id": "2026-05-27-harris-pour-m6-et-rtl-1744",
+     "institut": "Harris pour M6 et RTL",
      "debut": "2026-05-25",
      "fin": "2026-05-27",
      "echantillon": 1744,
@@ -6965,8 +6965,8 @@
      "b": 54.0
     },
     {
-     "id": "2026-03-27-elabe-1504",
-     "institut": "Elabe",
+     "id": "2026-03-27-elabe-pour-bfm-tv-et-la-tribune-dimanche-1504",
+     "institut": "Elabe pour BFM TV et La Tribune Dimanche",
      "debut": "2026-03-25",
      "fin": "2026-03-27",
      "echantillon": 1504,
@@ -6975,8 +6975,8 @@
      "b": 51.0
     },
     {
-     "id": "2024-04-18-ifop-1093",
-     "institut": "Ifop",
+     "id": "2024-04-18-ifop-pour-le-figaro-magazine-et-sud-radio-1093",
+     "institut": "Ifop pour Le Figaro Magazine et Sud Radio",
      "debut": "2024-04-16",
      "fin": "2024-04-18",
      "echantillon": 1093,
@@ -6985,8 +6985,8 @@
      "b": 53.0
     },
     {
-     "id": "2024-02-01-ifop-1081",
-     "institut": "Ifop",
+     "id": "2024-02-01-ifop-pour-valeurs-actuelles-1081",
+     "institut": "Ifop pour Valeurs actuelles",
      "debut": "2024-01-31",
      "fin": "2024-02-01",
      "echantillon": 1081,
@@ -7001,8 +7001,8 @@
    "b": "philippe",
    "sondages": [
     {
-     "id": "2026-05-27-harris-interactive-1744",
-     "institut": "Harris Interactive",
+     "id": "2026-05-27-harris-pour-m6-et-rtl-1744",
+     "institut": "Harris pour M6 et RTL",
      "debut": "2026-05-25",
      "fin": "2026-05-27",
      "echantillon": 1744,
@@ -7011,8 +7011,8 @@
      "b": 46.0
     },
     {
-     "id": "2026-05-21-odoxa-1005",
-     "institut": "Odoxa",
+     "id": "2026-05-21-odoxa-pour-public-senat-et-la-presse-regionale-1005",
+     "institut": "Odoxa pour Public Sénat et la presse régionale",
      "debut": "2026-05-20",
      "fin": "2026-05-21",
      "echantillon": 1005,
@@ -7021,8 +7021,8 @@
      "b": 48.0
     },
     {
-     "id": "2026-03-27-elabe-1504",
-     "institut": "Elabe",
+     "id": "2026-03-27-elabe-pour-bfm-tv-et-la-tribune-dimanche-1504",
+     "institut": "Elabe pour BFM TV et La Tribune Dimanche",
      "debut": "2026-03-25",
      "fin": "2026-03-27",
      "echantillon": 1504,
@@ -7031,8 +7031,8 @@
      "b": 51.5
     },
     {
-     "id": "2026-03-26-odoxa-812",
-     "institut": "Odoxa",
+     "id": "2026-03-26-odoxa-pour-public-senat-et-la-presse-regionale-812",
+     "institut": "Odoxa pour Public Sénat et la presse régionale",
      "debut": "2026-03-25",
      "fin": "2026-03-26",
      "echantillon": 812,
@@ -7041,8 +7041,8 @@
      "b": 52.0
     },
     {
-     "id": "2025-11-20-odoxa-803",
-     "institut": "Odoxa",
+     "id": "2025-11-20-odoxa-pour-public-senat-et-la-presse-regionale-803",
+     "institut": "Odoxa pour Public Sénat et la presse régionale",
      "debut": "2025-11-19",
      "fin": "2025-11-20",
      "echantillon": 803,
@@ -7051,8 +7051,8 @@
      "b": 47.0
     },
     {
-     "id": "2025-04-24-odoxa-1005",
-     "institut": "Odoxa",
+     "id": "2025-04-24-odoxa-pour-public-senat-et-la-presse-regionale-1005",
+     "institut": "Odoxa pour Public Sénat et la presse régionale",
      "debut": "2025-04-23",
      "fin": "2025-04-24",
      "echantillon": 1005,
@@ -7061,8 +7061,8 @@
      "b": 54.0
     },
     {
-     "id": "2025-04-18-ifop-9128",
-     "institut": "Ifop",
+     "id": "2025-04-18-ifop-pour-hexagone-9128",
+     "institut": "Ifop pour Hexagone",
      "debut": "2025-04-11",
      "fin": "2025-04-18",
      "echantillon": 9128,
@@ -7071,8 +7071,8 @@
      "b": 50.0
     },
     {
-     "id": "2024-04-18-ifop-1090",
-     "institut": "Ifop",
+     "id": "2024-04-18-ifop-pour-le-figaro-magazine-et-sud-radio-1090",
+     "institut": "Ifop pour Le Figaro Magazine et Sud Radio",
      "debut": "2024-04-16",
      "fin": "2024-04-18",
      "echantillon": 1090,
@@ -7087,8 +7087,8 @@
    "b": "lisnard",
    "sondages": [
     {
-     "id": "2026-12-11-elabe-1420",
-     "institut": "Elabe",
+     "id": "2026-12-11-elabe-pour-bfm-tv-et-la-tribune-dimanche-1420",
+     "institut": "Elabe pour BFM TV et La Tribune Dimanche",
      "debut": "2026-12-10",
      "fin": "2026-12-11",
      "echantillon": 1420,
@@ -7097,8 +7097,8 @@
      "b": 50.5
     },
     {
-     "id": "2026-12-09-ifop-1884",
-     "institut": "Ifop",
+     "id": "2026-12-09-ifop-pour-lci-et-sud-radio-1884",
+     "institut": "Ifop pour LCI et Sud Radio",
      "debut": "2026-12-07",
      "fin": "2026-12-09",
      "echantillon": 1884,
@@ -7107,8 +7107,8 @@
      "b": 50.0
     },
     {
-     "id": "2026-12-03-odoxa-1302",
-     "institut": "Odoxa",
+     "id": "2026-12-03-odoxa-pour-la-presse-regionale-public-senat-et-le-nouvel-obs-1302",
+     "institut": "Odoxa pour la presse régionale, Public Sénat et Le Nouvel Obs",
      "debut": "2026-12-02",
      "fin": "2026-12-03",
      "echantillon": 1302,
@@ -7117,8 +7117,8 @@
      "b": 53.0
     },
     {
-     "id": "2026-12-03-harris-interactive-2103",
-     "institut": "Harris Interactive",
+     "id": "2026-12-03-harris-pour-m6-rtl-et-l-express-2103",
+     "institut": "Harris pour M6, RTL et L'Express",
      "debut": "2026-12-02",
      "fin": "2026-12-03",
      "echantillon": 2103,
@@ -7127,8 +7127,8 @@
      "b": 50.0
     },
     {
-     "id": "2026-11-30-ifop-1694",
-     "institut": "Ifop",
+     "id": "2026-11-30-ifop-pour-lci-le-figaro-et-sud-radio-1694",
+     "institut": "Ifop pour LCI, Le Figaro et Sud Radio",
      "debut": "2026-11-27",
      "fin": "2026-11-30",
      "echantillon": 1694,
@@ -7137,8 +7137,8 @@
      "b": 47.0
     },
     {
-     "id": "2026-11-26-opinonway-912",
-     "institut": "OpinonWay",
+     "id": "2026-11-26-opinonway-pour-cnews-912",
+     "institut": "OpinonWay pour CNews",
      "debut": "2026-11-25",
      "fin": "2026-11-26",
      "echantillon": 912,
@@ -7153,8 +7153,8 @@
    "b": "le-pen",
    "sondages": [
     {
-     "id": "2026-10-19-ifop-2081",
-     "institut": "Ifop",
+     "id": "2026-10-19-ifop-pour-lci-le-figaro-et-sud-radio-2081",
+     "institut": "Ifop pour LCI, Le Figaro et Sud Radio",
      "debut": "2026-10-17",
      "fin": "2026-10-19",
      "echantillon": 2081,
@@ -7163,8 +7163,8 @@
      "b": 59.0
     },
     {
-     "id": "2026-10-15-yougov-1094",
-     "institut": "YouGov",
+     "id": "2026-10-15-yougov-pour-le-huffpost-1094",
+     "institut": "YouGov pour Le HuffPost",
      "debut": "2026-10-12",
      "fin": "2026-10-15",
      "echantillon": 1094,
@@ -7173,8 +7173,8 @@
      "b": 55.0
     },
     {
-     "id": "2026-09-21-yougov-1103",
-     "institut": "YouGov",
+     "id": "2026-09-21-yougov-pour-le-huffpost-1103",
+     "institut": "YouGov pour Le HuffPost",
      "debut": "2026-09-17",
      "fin": "2026-09-21",
      "echantillon": 1103,
@@ -7183,8 +7183,8 @@
      "b": 56.0
     },
     {
-     "id": "2026-08-25-ifop-1598",
-     "institut": "Ifop",
+     "id": "2026-08-25-ifop-pour-lci-le-figaro-et-sud-radio-1598",
+     "institut": "Ifop pour LCI, Le Figaro et Sud Radio",
      "debut": "2026-08-24",
      "fin": "2026-08-25",
      "echantillon": 1598,
@@ -7199,8 +7199,8 @@
    "b": "retailleau",
    "sondages": [
     {
-     "id": "2026-11-30-ifop-1694",
-     "institut": "Ifop",
+     "id": "2026-11-30-ifop-pour-lci-le-figaro-et-sud-radio-1694",
+     "institut": "Ifop pour LCI, Le Figaro et Sud Radio",
      "debut": "2026-11-27",
      "fin": "2026-11-30",
      "echantillon": 1694,
@@ -7209,8 +7209,8 @@
      "b": 39.0
     },
     {
-     "id": "2026-08-25-ifop-1598",
-     "institut": "Ifop",
+     "id": "2026-08-25-ifop-pour-lci-le-figaro-et-sud-radio-1598",
+     "institut": "Ifop pour LCI, Le Figaro et Sud Radio",
      "debut": "2026-08-24",
      "fin": "2026-08-25",
      "echantillon": 1598,
@@ -7219,8 +7219,8 @@
      "b": 42.0
     },
     {
-     "id": "2026-07-24-cluster17-1506",
-     "institut": "Cluster17",
+     "id": "2026-07-24-cluster17-pour-le-grand-continent-1506",
+     "institut": "Cluster17 pour Le Grand Continent",
      "debut": "2026-07-22",
      "fin": "2026-07-24",
      "echantillon": 1506,
@@ -7229,8 +7229,8 @@
      "b": 43.0
     },
     {
-     "id": "2026-07-10-elabe-1503",
-     "institut": "Elabe",
+     "id": "2026-07-10-elabe-pour-bfm-tv-et-la-tribune-dimanche-1503",
+     "institut": "Elabe pour BFM TV et La Tribune Dimanche",
      "debut": "2026-07-09",
      "fin": "2026-07-10",
      "echantillon": 1503,
@@ -7245,8 +7245,8 @@
    "b": "bardella",
    "sondages": [
     {
-     "id": "2026-05-27-harris-interactive-1744",
-     "institut": "Harris Interactive",
+     "id": "2026-05-27-harris-pour-m6-et-rtl-1744",
+     "institut": "Harris pour M6 et RTL",
      "debut": "2026-05-25",
      "fin": "2026-05-27",
      "echantillon": 1744,
@@ -7255,8 +7255,8 @@
      "b": 57.0
     },
     {
-     "id": "2025-11-20-odoxa-776",
-     "institut": "Odoxa",
+     "id": "2025-11-20-odoxa-pour-public-senat-et-la-presse-regionale-776",
+     "institut": "Odoxa pour Public Sénat et la presse régionale",
      "debut": "2025-11-19",
      "fin": "2025-11-20",
      "echantillon": 776,
@@ -7265,8 +7265,8 @@
      "b": 56.0
     },
     {
-     "id": "2025-04-18-ifop-9128",
-     "institut": "Ifop",
+     "id": "2025-04-18-ifop-pour-hexagone-9128",
+     "institut": "Ifop pour Hexagone",
      "debut": "2025-04-11",
      "fin": "2025-04-18",
      "echantillon": 9128,
@@ -7275,8 +7275,8 @@
      "b": 52.0
     },
     {
-     "id": "2024-04-18-ifop-1093",
-     "institut": "Ifop",
+     "id": "2024-04-18-ifop-pour-le-figaro-magazine-et-sud-radio-1093",
+     "institut": "Ifop pour Le Figaro Magazine et Sud Radio",
      "debut": "2024-04-16",
      "fin": "2024-04-18",
      "echantillon": 1093,
@@ -7291,8 +7291,8 @@
    "b": "melenchon",
    "sondages": [
     {
-     "id": "2026-05-27-harris-interactive-1744",
-     "institut": "Harris Interactive",
+     "id": "2026-05-27-harris-pour-m6-et-rtl-1744",
+     "institut": "Harris pour M6 et RTL",
      "debut": "2026-05-25",
      "fin": "2026-05-27",
      "echantillon": 1744,
@@ -7301,8 +7301,8 @@
      "b": 32.0
     },
     {
-     "id": "2026-03-27-elabe-1504",
-     "institut": "Elabe",
+     "id": "2026-03-27-elabe-pour-bfm-tv-et-la-tribune-dimanche-1504",
+     "institut": "Elabe pour BFM TV et La Tribune Dimanche",
      "debut": "2026-03-25",
      "fin": "2026-03-27",
      "echantillon": 1504,
@@ -7311,8 +7311,8 @@
      "b": 28.5
     },
     {
-     "id": "2025-11-20-odoxa-689",
-     "institut": "Odoxa",
+     "id": "2025-11-20-odoxa-pour-public-senat-et-la-presse-regionale-689",
+     "institut": "Odoxa pour Public Sénat et la presse régionale",
      "debut": "2025-11-19",
      "fin": "2025-11-20",
      "echantillon": 689,
@@ -7321,8 +7321,8 @@
      "b": 26.0
     },
     {
-     "id": "2025-04-18-ifop-9128",
-     "institut": "Ifop",
+     "id": "2025-04-18-ifop-pour-hexagone-9128",
+     "institut": "Ifop pour Hexagone",
      "debut": "2025-04-11",
      "fin": "2025-04-18",
      "echantillon": 9128,
@@ -7337,8 +7337,8 @@
    "b": "philippe",
    "sondages": [
     {
-     "id": "2026-11-17-yougov-952",
-     "institut": "YouGov",
+     "id": "2026-11-17-yougov-pour-le-huffpost-952",
+     "institut": "YouGov pour Le HuffPost",
      "debut": "2026-11-12",
      "fin": "2026-11-17",
      "echantillon": 952,
@@ -7347,8 +7347,8 @@
      "b": 61.0
     },
     {
-     "id": "2026-10-15-yougov-1094",
-     "institut": "YouGov",
+     "id": "2026-10-15-yougov-pour-le-huffpost-1094",
+     "institut": "YouGov pour Le HuffPost",
      "debut": "2026-10-12",
      "fin": "2026-10-15",
      "echantillon": 1094,
@@ -7357,8 +7357,8 @@
      "b": 66.0
     },
     {
-     "id": "2026-09-21-yougov-1103",
-     "institut": "YouGov",
+     "id": "2026-09-21-yougov-pour-le-huffpost-1103",
+     "institut": "YouGov pour Le HuffPost",
      "debut": "2026-09-17",
      "fin": "2026-09-21",
      "echantillon": 1103,
@@ -7373,8 +7373,8 @@
    "b": "glucksmann",
    "sondages": [
     {
-     "id": "2026-03-27-elabe-1504",
-     "institut": "Elabe",
+     "id": "2026-03-27-elabe-pour-bfm-tv-et-la-tribune-dimanche-1504",
+     "institut": "Elabe pour BFM TV et La Tribune Dimanche",
      "debut": "2026-03-25",
      "fin": "2026-03-27",
      "echantillon": 1504,
@@ -7383,8 +7383,8 @@
      "b": 41.5
     },
     {
-     "id": "2025-11-20-odoxa-795",
-     "institut": "Odoxa",
+     "id": "2025-11-20-odoxa-pour-public-senat-et-la-presse-regionale-795",
+     "institut": "Odoxa pour Public Sénat et la presse régionale",
      "debut": "2025-11-19",
      "fin": "2025-11-20",
      "echantillon": 795,
@@ -7399,8 +7399,8 @@
    "b": "retailleau",
    "sondages": [
     {
-     "id": "2026-03-27-elabe-1504",
-     "institut": "Elabe",
+     "id": "2026-03-27-elabe-pour-bfm-tv-et-la-tribune-dimanche-1504",
+     "institut": "Elabe pour BFM TV et La Tribune Dimanche",
      "debut": "2026-03-25",
      "fin": "2026-03-27",
      "echantillon": 1504,
@@ -7409,8 +7409,8 @@
      "b": 42.0
     },
     {
-     "id": "2025-04-18-ifop-9128",
-     "institut": "Ifop",
+     "id": "2025-04-18-ifop-pour-hexagone-9128",
+     "institut": "Ifop pour Hexagone",
      "debut": "2025-04-11",
      "fin": "2025-04-18",
      "echantillon": 9128,
@@ -7425,8 +7425,8 @@
    "b": "ruffin",
    "sondages": [
     {
-     "id": "2024-04-05-cluster17-1713",
-     "institut": "Cluster17",
+     "id": "2024-04-05-cluster-17-pour-picardie-debout-1713",
+     "institut": "Cluster 17 pour Picardie Debout",
      "debut": "2024-04-02",
      "fin": "2024-04-05",
      "echantillon": 1713,
