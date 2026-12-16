@@ -1,10 +1,10 @@
 {
- "mis_a_jour": "2026-12-14T22:29:48+00:00",
+ "mis_a_jour": "2026-12-16T08:01:27+00:00",
  "source": {
   "nom": "Wikipédia — Liste de sondages sur l'élection présidentielle française de 2027",
   "url": "https://fr.wikipedia.org/wiki/Liste_de_sondages_sur_l%27%C3%A9lection_pr%C3%A9sidentielle_fran%C3%A7aise_de_2027",
-  "revision": 242306329,
-  "revision_date": "2026-12-14T16:45:18Z",
+  "revision": 242342296,
+  "revision_date": "2026-12-15T20:15:53Z",
   "licence": "CC BY-SA 4.0"
  },
  "election": {
@@ -12,6 +12,30 @@
   "second_tour": "2027-05-02"
  },
  "sondages": [
+  {
+   "id": "2026-12-15-opinionway-pour-cnews-1032",
+   "institut": "OpinionWay pour CNews",
+   "debut": "2026-12-14",
+   "fin": "2026-12-15",
+   "echantillon": 1032,
+   "notice": "https://www.cnews.fr/france/2026-12-15/sondage-david-lisnard-donne-vainqueur-face-marine-le-pen-au-second-tour-de-la",
+   "hypotheses": [
+    {
+     "arthaud": 0.5,
+     "melenchon": 19.0,
+     "roussel": 1.0,
+     "glucksmann": 12.0,
+     "attal": 2.0,
+     "philippe": 7.0,
+     "villepin": 2.0,
+     "retailleau": 3.0,
+     "lisnard": 18.0,
+     "dupont-aignan": 1.0,
+     "le-pen": 32.0,
+     "zemmour": 2.0
+    }
+   ]
+  },
   {
    "id": "2026-12-11-elabe-pour-bfm-tv-et-la-tribune-dimanche-1420",
    "institut": "Elabe pour BFM TV et La Tribune Dimanche",
@@ -5904,6 +5928,362 @@
  "duels": [
   {
    "a": "le-pen",
+   "b": "melenchon",
+   "sondages": [
+    {
+     "id": "2026-12-15-opinonway-pour-cnews-1001",
+     "institut": "OpinonWay pour CNews",
+     "debut": "2026-12-14",
+     "fin": "2026-12-15",
+     "echantillon": 1001,
+     "notice": "https://www.cnews.fr/france/2026-12-15/sondage-david-lisnard-donne-vainqueur-face-marine-le-pen-au-second-tour-de-la",
+     "a": 68.0,
+     "b": 32.0
+    },
+    {
+     "id": "2026-12-11-elabe-pour-bfm-tv-et-la-tribune-dimanche-1420",
+     "institut": "Elabe pour BFM TV et La Tribune Dimanche",
+     "debut": "2026-12-10",
+     "fin": "2026-12-11",
+     "echantillon": 1420,
+     "notice": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10430-pres-les-francais-et-l-election-presidentielle-elabe-12-decembre.pdf",
+     "a": 67.5,
+     "b": 32.5
+    },
+    {
+     "id": "2026-12-09-ifop-pour-lci-et-sud-radio-1884",
+     "institut": "Ifop pour LCI et Sud Radio",
+     "debut": "2026-12-07",
+     "fin": "2026-12-09",
+     "echantillon": 1884,
+     "notice": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10423-pres-iv-ifop-lci-10-decembre.pdf",
+     "a": 67.0,
+     "b": 33.0
+    },
+    {
+     "id": "2026-12-03-odoxa-pour-la-presse-regionale-public-senat-et-le-nouvel-obs-1302",
+     "institut": "Odoxa pour la presse régionale, Public Sénat et Le Nouvel Obs",
+     "debut": "2026-12-02",
+     "fin": "2026-12-03",
+     "echantillon": 1302,
+     "notice": "https://www.odoxa.fr/sondage/aujourdhui-david-lisnard-battrait-marine-le-pen-au-second-tour/",
+     "a": 64.0,
+     "b": 36.0
+    },
+    {
+     "id": "2026-12-03-harris-pour-m6-et-rtl-2103",
+     "institut": "Harris pour M6 et RTL",
+     "debut": "2026-12-02",
+     "fin": "2026-12-03",
+     "echantillon": 2103,
+     "notice": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10414-pres-iv-toluna-harris-interactive-rtl-6-decembre.pdf",
+     "a": 69.0,
+     "b": 31.0
+    },
+    {
+     "id": "2026-11-30-ifop-pour-lci-le-figaro-et-sud-radio-1694",
+     "institut": "Ifop pour LCI, Le Figaro et Sud Radio",
+     "debut": "2026-11-27",
+     "fin": "2026-11-30",
+     "echantillon": 1694,
+     "notice": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10405-pres-iv-ifop-1er-decembre.pdf",
+     "a": 68.0,
+     "b": 32.0
+    },
+    {
+     "id": "2026-11-26-opinonway-pour-cnews-912",
+     "institut": "OpinonWay pour CNews",
+     "debut": "2026-11-25",
+     "fin": "2026-11-26",
+     "echantillon": 912,
+     "notice": "https://www.commission-des-sondages.fr/files/notices/2026/novembre/10400-pres-iv-vague-5-opinionway-26-novembre.pdf",
+     "a": 69.0,
+     "b": 31.0
+    },
+    {
+     "id": "2026-11-19-harris-pour-m6-et-rtl-1208",
+     "institut": "Harris pour M6 et RTL",
+     "debut": "2026-11-18",
+     "fin": "2026-11-19",
+     "echantillon": 1208,
+     "notice": "https://www.commission-des-sondages.fr/files/notices/2026/novembre/10393-pres-iv-vague-10-toluna-harris-interactive-23-novembre.pdf",
+     "a": 65.0,
+     "b": 35.0
+    },
+    {
+     "id": "2026-11-17-yougov-pour-le-huffpost-952",
+     "institut": "YouGov pour Le HuffPost",
+     "debut": "2026-11-12",
+     "fin": "2026-11-17",
+     "echantillon": 952,
+     "notice": "https://www.commission-des-sondages.fr/files/notices/2026/novembre/10382-pres-iv-yougov-le-huffpost-19-novembre.pdf",
+     "a": 63.0,
+     "b": 37.0
+    },
+    {
+     "id": "2026-11-13-elabe-pour-bfm-tv-et-la-tribune-dimanche-1500",
+     "institut": "Elabe pour BFM TV et La Tribune Dimanche",
+     "debut": "2026-11-12",
+     "fin": "2026-11-13",
+     "echantillon": 1500,
+     "notice": "https://www.commission-des-sondages.fr/files/notices/2026/novembre/10375-pres-iv-elabe-14-novembre.pdf",
+     "a": 68.5,
+     "b": 31.5
+    },
+    {
+     "id": "2026-11-12-opinionway-pour-cnews-964",
+     "institut": "OpinionWay pour CNews",
+     "debut": "2026-11-10",
+     "fin": "2026-11-12",
+     "echantillon": 964,
+     "notice": "https://www.commission-des-sondages.fr/files/notices/2026/novembre/10371-pres-iv-opinionway-cnews-12-novembre.pdf",
+     "a": 68.0,
+     "b": 32.0
+    },
+    {
+     "id": "2026-11-05-harris-pour-m6-et-rtl-2101",
+     "institut": "Harris pour M6 et RTL",
+     "debut": "2026-11-03",
+     "fin": "2026-11-05",
+     "echantillon": 2101,
+     "notice": "https://www.commission-des-sondages.fr/files/notices/2026/novembre/10362-pres-iv-toluna-harris-interactive-9-novembre.pdf",
+     "a": 68.0,
+     "b": 32.0
+    },
+    {
+     "id": "2026-10-22-opinionway-pour-cnews-973",
+     "institut": "OpinionWay pour CNews",
+     "debut": "2026-10-21",
+     "fin": "2026-10-22",
+     "echantillon": 973,
+     "notice": "https://www.commission-des-sondages.fr/files/notices/2026/octobre/10333-pres-iv-opinionway-cnews-22-octobre.pdf",
+     "a": 69.0,
+     "b": 31.0
+    },
+    {
+     "id": "2026-10-21-harris-pour-m6-et-rtl-2094",
+     "institut": "Harris pour M6 et RTL",
+     "debut": "2026-10-19",
+     "fin": "2026-10-21",
+     "echantillon": 2094,
+     "notice": "https://www.commission-des-sondages.fr/files/notices/2026/octobre/10332-pres-iv-toluna-harris-interactive-23-octobre.pdf",
+     "a": 70.0,
+     "b": 30.0
+    },
+    {
+     "id": "2026-10-19-ifop-pour-lci-le-figaro-et-sud-radio-2081",
+     "institut": "Ifop pour LCI, Le Figaro et Sud Radio",
+     "debut": "2026-10-17",
+     "fin": "2026-10-19",
+     "echantillon": 2081,
+     "notice": "https://www.commission-des-sondages.fr/files/notices/2026/octobre/10327-pres-barometre-election-v7-ifop-20-octobre.pdf",
+     "a": 68.0,
+     "b": 32.0
+    },
+    {
+     "id": "2026-10-16-elabe-pour-bfm-tv-et-la-tribune-dimanche-1701",
+     "institut": "Elabe pour BFM TV et La Tribune Dimanche",
+     "debut": "2026-10-14",
+     "fin": "2026-10-16",
+     "echantillon": 1701,
+     "notice": "https://www.commission-des-sondages.fr/files/notices/2026/octobre/10324-pres-iv-elabe-17-octobre.pdf",
+     "a": 69.0,
+     "b": 31.0
+    },
+    {
+     "id": "2026-10-15-yougov-pour-le-huffpost-1094",
+     "institut": "YouGov pour Le HuffPost",
+     "debut": "2026-10-12",
+     "fin": "2026-10-15",
+     "echantillon": 1094,
+     "notice": "https://www.commission-des-sondages.fr/files/notices/2026/octobre/10323-pres-iv-yougov-le-huffpost-18-octobre.pdf",
+     "a": 68.0,
+     "b": 32.0
+    },
+    {
+     "id": "2026-10-14-opinionway-pour-cnews-1043",
+     "institut": "OpinionWay pour CNews",
+     "debut": "2026-10-13",
+     "fin": "2026-10-14",
+     "echantillon": 1043,
+     "notice": "https://www.commission-des-sondages.fr/files/notices/2026/octobre/10319-pres-iv-opinionway-cnews-15-octobre.pdf",
+     "a": 68.0,
+     "b": 32.0
+    },
+    {
+     "id": "2026-10-08-harris-pour-m6-et-rtl-2004",
+     "institut": "Harris pour M6 et RTL",
+     "debut": "2026-10-05",
+     "fin": "2026-10-08",
+     "echantillon": 2004,
+     "notice": "https://www.commission-des-sondages.fr/files/notices/2026/octobre/10305-pres-iv-toluna-harris-interactive-12-octobre.pdf",
+     "a": 67.0,
+     "b": 33.0
+    },
+    {
+     "id": "2026-10-07-odoxa-pour-la-presse-regionale-public-senat-et-le-nouvel-obs-12005",
+     "institut": "Odoxa pour la presse régionale, Public Sénat et Le Nouvel Obs",
+     "debut": "2026-09-24",
+     "fin": "2026-10-07",
+     "echantillon": 12005,
+     "notice": "https://www.odoxa.fr/sondage/melenchon-est-passe-devant-philippe-au-premier-tour-marine-le-pen-est-plus-que-jamais-la-grande-favorite-pour-2027-a-la-fois-au-premier-et-au-second-tour/",
+     "a": 68.0,
+     "b": 32.0
+    },
+    {
+     "id": "2026-09-24-harris-pour-m6-et-rtl-1974",
+     "institut": "Harris pour M6 et RTL",
+     "debut": "2026-09-22",
+     "fin": "2026-09-24",
+     "echantillon": 1974,
+     "notice": "https://www.commission-des-sondages.fr/files/notices/2026/septembre/10277-pres-toluna-harris-interactive-rtl-28-septembre.pdf",
+     "a": 69.0,
+     "b": 31.0
+    },
+    {
+     "id": "2026-09-21-yougov-pour-le-huffpost-1103",
+     "institut": "YouGov pour Le HuffPost",
+     "debut": "2026-09-17",
+     "fin": "2026-09-21",
+     "echantillon": 1103,
+     "notice": "https://www.commission-des-sondages.fr/files/notices/2026/septembre/10270-pres-iv-yougov-huffpost-23-septembre.pdf",
+     "a": 64.0,
+     "b": 36.0
+    },
+    {
+     "id": "2026-09-10-opinionway-pour-cnews-1001",
+     "institut": "OpinionWay pour CNews",
+     "debut": "2026-09-09",
+     "fin": "2026-09-10",
+     "echantillon": 1001,
+     "notice": "https://www.commission-des-sondages.fr/files/notices/2026/septembre/10260-pres-iv-opinionway-cnews-11-septembre.pdf",
+     "a": 67.0,
+     "b": 33.0
+    },
+    {
+     "id": "2026-09-10-harris-pour-m6-et-rtl-2052",
+     "institut": "Harris pour M6 et RTL",
+     "debut": "2026-09-08",
+     "fin": "2026-09-10",
+     "echantillon": 2052,
+     "notice": "https://www.commission-des-sondages.fr/files/notices/2026/septembre/10263-pres-iv-toluna-harris-interactive-rtl-14-septembre.pdf",
+     "a": 67.0,
+     "b": 33.0
+    },
+    {
+     "id": "2026-09-03-opinionway-pour-le-journal-du-dimanche-1003",
+     "institut": "OpinionWay pour Le Journal du dimanche",
+     "debut": "2026-09-02",
+     "fin": "2026-09-03",
+     "echantillon": 1003,
+     "notice": "https://www.commission-des-sondages.fr/files/notices/2026/septembre/10252-pres-iv-opinionway-jdd-7-septembre.pdf",
+     "a": 66.0,
+     "b": 34.0
+    },
+    {
+     "id": "2026-08-28-elabe-pour-bfm-tv-et-la-tribune-dimanche-1503",
+     "institut": "Elabe pour BFM TV et La Tribune Dimanche",
+     "debut": "2026-08-26",
+     "fin": "2026-08-28",
+     "echantillon": 1503,
+     "notice": "https://www.commission-des-sondages.fr/files/notices/2026/aout/10245-pres-iv-elabe-29-aout.pdf",
+     "a": 69.5,
+     "b": 30.5
+    },
+    {
+     "id": "2026-08-25-ifop-pour-lci-le-figaro-et-sud-radio-1598",
+     "institut": "Ifop pour LCI, Le Figaro et Sud Radio",
+     "debut": "2026-08-24",
+     "fin": "2026-08-25",
+     "echantillon": 1598,
+     "notice": "https://www.commission-des-sondages.fr/files/notices/2026/aout/10242-pres-barometre-election-pres-iv-v5-ifop-26-aout.pdf",
+     "a": 67.0,
+     "b": 33.0
+    },
+    {
+     "id": "2026-08-19-harris-pour-m6-et-rtl-1764",
+     "institut": "Harris pour M6 et RTL",
+     "debut": "2026-08-18",
+     "fin": "2026-08-19",
+     "echantillon": 1764,
+     "notice": "https://www.commission-des-sondages.fr/files/notices/2026/aout/10239-pres-toluna-harris-interactive-rtl-24-aout.pdf",
+     "a": 68.0,
+     "b": 32.0
+    },
+    {
+     "id": "2026-07-24-cluster17-pour-le-grand-continent-1506",
+     "institut": "Cluster17 pour Le Grand Continent",
+     "debut": "2026-07-22",
+     "fin": "2026-07-24",
+     "echantillon": 1506,
+     "notice": "https://www.commission-des-sondages.fr/files/notices/2026/aout/10246-pres-cluster17-le-grand-continent-31-aout.pdf",
+     "a": 61.0,
+     "b": 39.0
+    },
+    {
+     "id": "2026-07-10-elabe-pour-bfm-tv-et-la-tribune-dimanche-1503",
+     "institut": "Elabe pour BFM TV et La Tribune Dimanche",
+     "debut": "2026-07-09",
+     "fin": "2026-07-10",
+     "echantillon": 1503,
+     "notice": "https://www.commission-des-sondages.fr/files/notices/2026/juillet/10226-pres-elabe-11-juillet.pdf",
+     "a": 67.5,
+     "b": 32.5
+    },
+    {
+     "id": "2026-07-08-ifop-pour-lci-et-le-figaro-984",
+     "institut": "Ifop pour LCI et Le Figaro",
+     "debut": "2026-07-07",
+     "fin": "2026-07-08",
+     "echantillon": 984,
+     "notice": "https://www.commission-des-sondages.fr/files/notices/2026/juillet/10222-pres-ifop-le-figaro-8-juillet.pdf",
+     "a": 70.0,
+     "b": 30.0
+    },
+    {
+     "id": "2026-07-08-harris-pour-m6-et-rtl-1592",
+     "institut": "Harris pour M6 et RTL",
+     "debut": "2026-07-07",
+     "fin": "2026-07-08",
+     "echantillon": 1592,
+     "notice": "https://www.commission-des-sondages.fr/files/notices/2026/juillet/10223-pres-iv-toluna-harris-interactive-rtl-8-juillet.pdf",
+     "a": 67.0,
+     "b": 33.0
+    },
+    {
+     "id": "2026-05-27-harris-pour-m6-et-rtl-1744",
+     "institut": "Harris pour M6 et RTL",
+     "debut": "2026-05-25",
+     "fin": "2026-05-27",
+     "echantillon": 1744,
+     "notice": "https://tolunacorporate.com/wp-content/uploads/2026/05/Rapport-Toluna-Barometre-Presidentielle-2027-Vague-2-M6-RTL-Mai-2026.pdf",
+     "a": 67.0,
+     "b": 33.0
+    },
+    {
+     "id": "2024-04-05-cluster-17-pour-picardie-debout-1713",
+     "institut": "Cluster 17 pour Picardie Debout",
+     "debut": "2024-04-02",
+     "fin": "2024-04-05",
+     "echantillon": 1713,
+     "notice": "https://www.commission-des-sondages.fr/files/notices/2024/avril/9753-pdt-ruffin-cluster-17-picardie-debout-21-avril-2024.pdf",
+     "a": 65.0,
+     "b": 35.0
+    },
+    {
+     "id": "2024-02-01-ifop-pour-valeurs-actuelles-1081",
+     "institut": "Ifop pour Valeurs actuelles",
+     "debut": "2024-01-31",
+     "fin": "2024-02-01",
+     "echantillon": 1081,
+     "notice": "https://www.commission-des-sondages.fr/files/notices/2024/fevrier/9715-pdtielle-ifop-valeurs-actuelles-7-fevrier.pdf",
+     "a": 64.0,
+     "b": 36.0
+    }
+   ]
+  },
+  {
+   "a": "le-pen",
    "b": "philippe",
    "sondages": [
     {
@@ -6259,355 +6639,19 @@
    ]
   },
   {
-   "a": "le-pen",
-   "b": "melenchon",
-   "sondages": [
-    {
-     "id": "2026-12-11-elabe-pour-bfm-tv-et-la-tribune-dimanche-1420",
-     "institut": "Elabe pour BFM TV et La Tribune Dimanche",
-     "debut": "2026-12-10",
-     "fin": "2026-12-11",
-     "echantillon": 1420,
-     "notice": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10430-pres-les-francais-et-l-election-presidentielle-elabe-12-decembre.pdf",
-     "a": 67.5,
-     "b": 32.5
-    },
-    {
-     "id": "2026-12-09-ifop-pour-lci-et-sud-radio-1884",
-     "institut": "Ifop pour LCI et Sud Radio",
-     "debut": "2026-12-07",
-     "fin": "2026-12-09",
-     "echantillon": 1884,
-     "notice": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10423-pres-iv-ifop-lci-10-decembre.pdf",
-     "a": 67.0,
-     "b": 33.0
-    },
-    {
-     "id": "2026-12-03-odoxa-pour-la-presse-regionale-public-senat-et-le-nouvel-obs-1302",
-     "institut": "Odoxa pour la presse régionale, Public Sénat et Le Nouvel Obs",
-     "debut": "2026-12-02",
-     "fin": "2026-12-03",
-     "echantillon": 1302,
-     "notice": "https://www.odoxa.fr/sondage/aujourdhui-david-lisnard-battrait-marine-le-pen-au-second-tour/",
-     "a": 64.0,
-     "b": 36.0
-    },
-    {
-     "id": "2026-12-03-harris-pour-m6-et-rtl-2103",
-     "institut": "Harris pour M6 et RTL",
-     "debut": "2026-12-02",
-     "fin": "2026-12-03",
-     "echantillon": 2103,
-     "notice": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10414-pres-iv-toluna-harris-interactive-rtl-6-decembre.pdf",
-     "a": 69.0,
-     "b": 31.0
-    },
-    {
-     "id": "2026-11-30-ifop-pour-lci-le-figaro-et-sud-radio-1694",
-     "institut": "Ifop pour LCI, Le Figaro et Sud Radio",
-     "debut": "2026-11-27",
-     "fin": "2026-11-30",
-     "echantillon": 1694,
-     "notice": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10405-pres-iv-ifop-1er-decembre.pdf",
-     "a": 68.0,
-     "b": 32.0
-    },
-    {
-     "id": "2026-11-26-opinonway-pour-cnews-912",
-     "institut": "OpinonWay pour CNews",
-     "debut": "2026-11-25",
-     "fin": "2026-11-26",
-     "echantillon": 912,
-     "notice": "https://www.commission-des-sondages.fr/files/notices/2026/novembre/10400-pres-iv-vague-5-opinionway-26-novembre.pdf",
-     "a": 69.0,
-     "b": 31.0
-    },
-    {
-     "id": "2026-11-19-harris-pour-m6-et-rtl-1208",
-     "institut": "Harris pour M6 et RTL",
-     "debut": "2026-11-18",
-     "fin": "2026-11-19",
-     "echantillon": 1208,
-     "notice": "https://www.commission-des-sondages.fr/files/notices/2026/novembre/10393-pres-iv-vague-10-toluna-harris-interactive-23-novembre.pdf",
-     "a": 65.0,
-     "b": 35.0
-    },
-    {
-     "id": "2026-11-17-yougov-pour-le-huffpost-952",
-     "institut": "YouGov pour Le HuffPost",
-     "debut": "2026-11-12",
-     "fin": "2026-11-17",
-     "echantillon": 952,
-     "notice": "https://www.commission-des-sondages.fr/files/notices/2026/novembre/10382-pres-iv-yougov-le-huffpost-19-novembre.pdf",
-     "a": 63.0,
-     "b": 37.0
-    },
-    {
-     "id": "2026-11-13-elabe-pour-bfm-tv-et-la-tribune-dimanche-1500",
-     "institut": "Elabe pour BFM TV et La Tribune Dimanche",
-     "debut": "2026-11-12",
-     "fin": "2026-11-13",
-     "echantillon": 1500,
-     "notice": "https://www.commission-des-sondages.fr/files/notices/2026/novembre/10375-pres-iv-elabe-14-novembre.pdf",
-     "a": 68.5,
-     "b": 31.5
-    },
-    {
-     "id": "2026-11-12-opinionway-pour-cnews-964",
-     "institut": "OpinionWay pour CNews",
-     "debut": "2026-11-10",
-     "fin": "2026-11-12",
-     "echantillon": 964,
-     "notice": "https://www.commission-des-sondages.fr/files/notices/2026/novembre/10371-pres-iv-opinionway-cnews-12-novembre.pdf",
-     "a": 68.0,
-     "b": 32.0
-    },
-    {
-     "id": "2026-11-05-harris-pour-m6-et-rtl-2101",
-     "institut": "Harris pour M6 et RTL",
-     "debut": "2026-11-03",
-     "fin": "2026-11-05",
-     "echantillon": 2101,
-     "notice": "https://www.commission-des-sondages.fr/files/notices/2026/novembre/10362-pres-iv-toluna-harris-interactive-9-novembre.pdf",
-     "a": 68.0,
-     "b": 32.0
-    },
-    {
-     "id": "2026-10-22-opinionway-pour-cnews-973",
-     "institut": "OpinionWay pour CNews",
-     "debut": "2026-10-21",
-     "fin": "2026-10-22",
-     "echantillon": 973,
-     "notice": "https://www.commission-des-sondages.fr/files/notices/2026/octobre/10333-pres-iv-opinionway-cnews-22-octobre.pdf",
-     "a": 69.0,
-     "b": 31.0
-    },
-    {
-     "id": "2026-10-21-harris-pour-m6-et-rtl-2094",
-     "institut": "Harris pour M6 et RTL",
-     "debut": "2026-10-19",
-     "fin": "2026-10-21",
-     "echantillon": 2094,
-     "notice": "https://www.commission-des-sondages.fr/files/notices/2026/octobre/10332-pres-iv-toluna-harris-interactive-23-octobre.pdf",
-     "a": 70.0,
-     "b": 30.0
-    },
-    {
-     "id": "2026-10-19-ifop-pour-lci-le-figaro-et-sud-radio-2081",
-     "institut": "Ifop pour LCI, Le Figaro et Sud Radio",
-     "debut": "2026-10-17",
-     "fin": "2026-10-19",
-     "echantillon": 2081,
-     "notice": "https://www.commission-des-sondages.fr/files/notices/2026/octobre/10327-pres-barometre-election-v7-ifop-20-octobre.pdf",
-     "a": 68.0,
-     "b": 32.0
-    },
-    {
-     "id": "2026-10-16-elabe-pour-bfm-tv-et-la-tribune-dimanche-1701",
-     "institut": "Elabe pour BFM TV et La Tribune Dimanche",
-     "debut": "2026-10-14",
-     "fin": "2026-10-16",
-     "echantillon": 1701,
-     "notice": "https://www.commission-des-sondages.fr/files/notices/2026/octobre/10324-pres-iv-elabe-17-octobre.pdf",
-     "a": 69.0,
-     "b": 31.0
-    },
-    {
-     "id": "2026-10-15-yougov-pour-le-huffpost-1094",
-     "institut": "YouGov pour Le HuffPost",
-     "debut": "2026-10-12",
-     "fin": "2026-10-15",
-     "echantillon": 1094,
-     "notice": "https://www.commission-des-sondages.fr/files/notices/2026/octobre/10323-pres-iv-yougov-le-huffpost-18-octobre.pdf",
-     "a": 68.0,
-     "b": 32.0
-    },
-    {
-     "id": "2026-10-14-opinionway-pour-cnews-1043",
-     "institut": "OpinionWay pour CNews",
-     "debut": "2026-10-13",
-     "fin": "2026-10-14",
-     "echantillon": 1043,
-     "notice": "https://www.commission-des-sondages.fr/files/notices/2026/octobre/10319-pres-iv-opinionway-cnews-15-octobre.pdf",
-     "a": 68.0,
-     "b": 32.0
-    },
-    {
-     "id": "2026-10-08-harris-pour-m6-et-rtl-2004",
-     "institut": "Harris pour M6 et RTL",
-     "debut": "2026-10-05",
-     "fin": "2026-10-08",
-     "echantillon": 2004,
-     "notice": "https://www.commission-des-sondages.fr/files/notices/2026/octobre/10305-pres-iv-toluna-harris-interactive-12-octobre.pdf",
-     "a": 67.0,
-     "b": 33.0
-    },
-    {
-     "id": "2026-10-07-odoxa-pour-la-presse-regionale-public-senat-et-le-nouvel-obs-12005",
-     "institut": "Odoxa pour la presse régionale, Public Sénat et Le Nouvel Obs",
-     "debut": "2026-09-24",
-     "fin": "2026-10-07",
-     "echantillon": 12005,
-     "notice": "https://www.odoxa.fr/sondage/melenchon-est-passe-devant-philippe-au-premier-tour-marine-le-pen-est-plus-que-jamais-la-grande-favorite-pour-2027-a-la-fois-au-premier-et-au-second-tour/",
-     "a": 68.0,
-     "b": 32.0
-    },
-    {
-     "id": "2026-09-24-harris-pour-m6-et-rtl-1974",
-     "institut": "Harris pour M6 et RTL",
-     "debut": "2026-09-22",
-     "fin": "2026-09-24",
-     "echantillon": 1974,
-     "notice": "https://www.commission-des-sondages.fr/files/notices/2026/septembre/10277-pres-toluna-harris-interactive-rtl-28-septembre.pdf",
-     "a": 69.0,
-     "b": 31.0
-    },
-    {
-     "id": "2026-09-21-yougov-pour-le-huffpost-1103",
-     "institut": "YouGov pour Le HuffPost",
-     "debut": "2026-09-17",
-     "fin": "2026-09-21",
-     "echantillon": 1103,
-     "notice": "https://www.commission-des-sondages.fr/files/notices/2026/septembre/10270-pres-iv-yougov-huffpost-23-septembre.pdf",
-     "a": 64.0,
-     "b": 36.0
-    },
-    {
-     "id": "2026-09-10-opinionway-pour-cnews-1001",
-     "institut": "OpinionWay pour CNews",
-     "debut": "2026-09-09",
-     "fin": "2026-09-10",
-     "echantillon": 1001,
-     "notice": "https://www.commission-des-sondages.fr/files/notices/2026/septembre/10260-pres-iv-opinionway-cnews-11-septembre.pdf",
-     "a": 67.0,
-     "b": 33.0
-    },
-    {
-     "id": "2026-09-10-harris-pour-m6-et-rtl-2052",
-     "institut": "Harris pour M6 et RTL",
-     "debut": "2026-09-08",
-     "fin": "2026-09-10",
-     "echantillon": 2052,
-     "notice": "https://www.commission-des-sondages.fr/files/notices/2026/septembre/10263-pres-iv-toluna-harris-interactive-rtl-14-septembre.pdf",
-     "a": 67.0,
-     "b": 33.0
-    },
-    {
-     "id": "2026-09-03-opinionway-pour-le-journal-du-dimanche-1003",
-     "institut": "OpinionWay pour Le Journal du dimanche",
-     "debut": "2026-09-02",
-     "fin": "2026-09-03",
-     "echantillon": 1003,
-     "notice": "https://www.commission-des-sondages.fr/files/notices/2026/septembre/10252-pres-iv-opinionway-jdd-7-septembre.pdf",
-     "a": 66.0,
-     "b": 34.0
-    },
-    {
-     "id": "2026-08-28-elabe-pour-bfm-tv-et-la-tribune-dimanche-1503",
-     "institut": "Elabe pour BFM TV et La Tribune Dimanche",
-     "debut": "2026-08-26",
-     "fin": "2026-08-28",
-     "echantillon": 1503,
-     "notice": "https://www.commission-des-sondages.fr/files/notices/2026/aout/10245-pres-iv-elabe-29-aout.pdf",
-     "a": 69.5,
-     "b": 30.5
-    },
-    {
-     "id": "2026-08-25-ifop-pour-lci-le-figaro-et-sud-radio-1598",
-     "institut": "Ifop pour LCI, Le Figaro et Sud Radio",
-     "debut": "2026-08-24",
-     "fin": "2026-08-25",
-     "echantillon": 1598,
-     "notice": "https://www.commission-des-sondages.fr/files/notices/2026/aout/10242-pres-barometre-election-pres-iv-v5-ifop-26-aout.pdf",
-     "a": 67.0,
-     "b": 33.0
-    },
-    {
-     "id": "2026-08-19-harris-pour-m6-et-rtl-1764",
-     "institut": "Harris pour M6 et RTL",
-     "debut": "2026-08-18",
-     "fin": "2026-08-19",
-     "echantillon": 1764,
-     "notice": "https://www.commission-des-sondages.fr/files/notices/2026/aout/10239-pres-toluna-harris-interactive-rtl-24-aout.pdf",
-     "a": 68.0,
-     "b": 32.0
-    },
-    {
-     "id": "2026-07-24-cluster17-pour-le-grand-continent-1506",
-     "institut": "Cluster17 pour Le Grand Continent",
-     "debut": "2026-07-22",
-     "fin": "2026-07-24",
-     "echantillon": 1506,
-     "notice": "https://www.commission-des-sondages.fr/files/notices/2026/aout/10246-pres-cluster17-le-grand-continent-31-aout.pdf",
-     "a": 61.0,
-     "b": 39.0
-    },
-    {
-     "id": "2026-07-10-elabe-pour-bfm-tv-et-la-tribune-dimanche-1503",
-     "institut": "Elabe pour BFM TV et La Tribune Dimanche",
-     "debut": "2026-07-09",
-     "fin": "2026-07-10",
-     "echantillon": 1503,
-     "notice": "https://www.commission-des-sondages.fr/files/notices/2026/juillet/10226-pres-elabe-11-juillet.pdf",
-     "a": 67.5,
-     "b": 32.5
-    },
-    {
-     "id": "2026-07-08-ifop-pour-lci-et-le-figaro-984",
-     "institut": "Ifop pour LCI et Le Figaro",
-     "debut": "2026-07-07",
-     "fin": "2026-07-08",
-     "echantillon": 984,
-     "notice": "https://www.commission-des-sondages.fr/files/notices/2026/juillet/10222-pres-ifop-le-figaro-8-juillet.pdf",
-     "a": 70.0,
-     "b": 30.0
-    },
-    {
-     "id": "2026-07-08-harris-pour-m6-et-rtl-1592",
-     "institut": "Harris pour M6 et RTL",
-     "debut": "2026-07-07",
-     "fin": "2026-07-08",
-     "echantillon": 1592,
-     "notice": "https://www.commission-des-sondages.fr/files/notices/2026/juillet/10223-pres-iv-toluna-harris-interactive-rtl-8-juillet.pdf",
-     "a": 67.0,
-     "b": 33.0
-    },
-    {
-     "id": "2026-05-27-harris-pour-m6-et-rtl-1744",
-     "institut": "Harris pour M6 et RTL",
-     "debut": "2026-05-25",
-     "fin": "2026-05-27",
-     "echantillon": 1744,
-     "notice": "https://tolunacorporate.com/wp-content/uploads/2026/05/Rapport-Toluna-Barometre-Presidentielle-2027-Vague-2-M6-RTL-Mai-2026.pdf",
-     "a": 67.0,
-     "b": 33.0
-    },
-    {
-     "id": "2024-04-05-cluster-17-pour-picardie-debout-1713",
-     "institut": "Cluster 17 pour Picardie Debout",
-     "debut": "2024-04-02",
-     "fin": "2024-04-05",
-     "echantillon": 1713,
-     "notice": "https://www.commission-des-sondages.fr/files/notices/2024/avril/9753-pdt-ruffin-cluster-17-picardie-debout-21-avril-2024.pdf",
-     "a": 65.0,
-     "b": 35.0
-    },
-    {
-     "id": "2024-02-01-ifop-pour-valeurs-actuelles-1081",
-     "institut": "Ifop pour Valeurs actuelles",
-     "debut": "2024-01-31",
-     "fin": "2024-02-01",
-     "echantillon": 1081,
-     "notice": "https://www.commission-des-sondages.fr/files/notices/2024/fevrier/9715-pdtielle-ifop-valeurs-actuelles-7-fevrier.pdf",
-     "a": 64.0,
-     "b": 36.0
-    }
-   ]
-  },
-  {
    "a": "glucksmann",
    "b": "le-pen",
    "sondages": [
+    {
+     "id": "2026-12-15-opinonway-pour-cnews-1001",
+     "institut": "OpinonWay pour CNews",
+     "debut": "2026-12-14",
+     "fin": "2026-12-15",
+     "echantillon": 1001,
+     "notice": "https://www.cnews.fr/france/2026-12-15/sondage-david-lisnard-donne-vainqueur-face-marine-le-pen-au-second-tour-de-la",
+     "a": 45.0,
+     "b": 55.0
+    },
     {
      "id": "2026-12-11-elabe-pour-bfm-tv-et-la-tribune-dimanche-1420",
      "institut": "Elabe pour BFM TV et La Tribune Dimanche",
@@ -7086,6 +7130,16 @@
    "a": "le-pen",
    "b": "lisnard",
    "sondages": [
+    {
+     "id": "2026-12-15-opinonway-pour-cnews-1001",
+     "institut": "OpinonWay pour CNews",
+     "debut": "2026-12-14",
+     "fin": "2026-12-15",
+     "echantillon": 1001,
+     "notice": "https://www.cnews.fr/france/2026-12-15/sondage-david-lisnard-donne-vainqueur-face-marine-le-pen-au-second-tour-de-la",
+     "a": 49.0,
+     "b": 51.0
+    },
     {
      "id": "2026-12-11-elabe-pour-bfm-tv-et-la-tribune-dimanche-1420",
      "institut": "Elabe pour BFM TV et La Tribune Dimanche",
