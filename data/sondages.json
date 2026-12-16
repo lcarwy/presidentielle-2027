@@ -1,10 +1,10 @@
 {
- "mis_a_jour": "2026-12-16T08:01:27+00:00",
+ "mis_a_jour": "2026-12-16T18:54:41+00:00",
  "source": {
   "nom": "Wikipédia — Liste de sondages sur l'élection présidentielle française de 2027",
   "url": "https://fr.wikipedia.org/wiki/Liste_de_sondages_sur_l%27%C3%A9lection_pr%C3%A9sidentielle_fran%C3%A7aise_de_2027",
-  "revision": 242342296,
-  "revision_date": "2026-12-15T20:15:53Z",
+  "revision": 242368892,
+  "revision_date": "2026-12-16T18:21:06Z",
   "licence": "CC BY-SA 4.0"
  },
  "election": {
@@ -13,12 +13,69 @@
  },
  "sondages": [
   {
+   "id": "2026-12-16-ifop-pour-lci-le-figaro-et-sud-radio-1605",
+   "institut": "Ifop pour LCI, Le Figaro et Sud Radio",
+   "debut": "2026-12-14",
+   "fin": "2026-12-16",
+   "echantillon": 1605,
+   "notice": "https://www.sudradio.fr/sud-radio/exclu-presidentielle-2027-david-lisnard-confirme-la-tendance",
+   "hypotheses": [
+    {
+     "arthaud": 0.5,
+     "melenchon": 19.0,
+     "roussel": 2.0,
+     "glucksmann": 11.5,
+     "attal": 3.0,
+     "philippe": 6.0,
+     "villepin": 1.5,
+     "retailleau": 2.5,
+     "lisnard": 17.0,
+     "dupont-aignan": 1.0,
+     "le-pen": 31.5,
+     "zemmour": 2.5,
+     "riner": 1.0
+    },
+    {
+     "arthaud": 0.0,
+     "melenchon": 20.0,
+     "roussel": 2.5,
+     "glucksmann": 12.0,
+     "philippe": 9.0,
+     "villepin": 2.0,
+     "lisnard": 18.5,
+     "dupont-aignan": 1.0,
+     "le-pen": 33.0,
+     "zemmour": 3.0
+    },
+    {
+     "arthaud": 0.5,
+     "melenchon": 21.5,
+     "roussel": 3.0,
+     "glucksmann": 15.5,
+     "philippe": 16.5,
+     "dupont-aignan": 2.5,
+     "le-pen": 35.5,
+     "zemmour": 5.0
+    },
+    {
+     "arthaud": 0.0,
+     "melenchon": 21.5,
+     "roussel": 3.0,
+     "glucksmann": 15.0,
+     "lisnard": 23.0,
+     "dupont-aignan": 2.0,
+     "le-pen": 33.0,
+     "zemmour": 2.5
+    }
+   ]
+  },
+  {
    "id": "2026-12-15-opinionway-pour-cnews-1032",
    "institut": "OpinionWay pour CNews",
    "debut": "2026-12-14",
    "fin": "2026-12-15",
    "echantillon": 1032,
-   "notice": "https://www.cnews.fr/france/2026-12-15/sondage-david-lisnard-donne-vainqueur-face-marine-le-pen-au-second-tour-de-la",
+   "notice": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10433-pres-iv-opinionway-cnews-15-decembre.pdf",
    "hypotheses": [
     {
      "arthaud": 0.5,
@@ -32,7 +89,8 @@
      "lisnard": 18.0,
      "dupont-aignan": 1.0,
      "le-pen": 32.0,
-     "zemmour": 2.0
+     "zemmour": 2.0,
+     "riner": 1.0
     }
    ]
   },
@@ -57,7 +115,8 @@
      "lisnard": 14.5,
      "dupont-aignan": 3.0,
      "le-pen": 30.0,
-     "zemmour": 3.0
+     "zemmour": 3.0,
+     "riner": 1.5
     },
     {
      "arthaud": 1.5,
@@ -124,7 +183,8 @@
      "lisnard": 16.0,
      "dupont-aignan": 1.0,
      "le-pen": 34.0,
-     "zemmour": 3.0
+     "zemmour": 3.0,
+     "riner": 0.5
     },
     {
      "arthaud": 1.0,
@@ -138,7 +198,8 @@
      "lisnard": 16.0,
      "dupont-aignan": 1.0,
      "le-pen": 34.0,
-     "zemmour": 3.0
+     "zemmour": 3.0,
+     "riner": 0.5
     },
     {
      "arthaud": 1.0,
@@ -150,7 +211,8 @@
      "lisnard": 18.0,
      "dupont-aignan": 1.0,
      "le-pen": 35.0,
-     "zemmour": 3.0
+     "zemmour": 3.0,
+     "riner": 0.5
     }
    ]
   },
@@ -175,7 +237,8 @@
      "lisnard": 17.0,
      "dupont-aignan": 1.5,
      "le-pen": 31.0,
-     "zemmour": 3.0
+     "zemmour": 3.0,
+     "riner": 1.5
     },
     {
      "arthaud": 0.5,
@@ -243,7 +306,8 @@
      "lisnard": 17.5,
      "dupont-aignan": 2.0,
      "le-pen": 30.5,
-     "zemmour": 3.5
+     "zemmour": 3.5,
+     "riner": 3.0
     },
     {
      "arthaud": 1.0,
@@ -254,7 +318,8 @@
      "philippe": 15.5,
      "dupont-aignan": 2.0,
      "le-pen": 37.0,
-     "zemmour": 5.0
+     "zemmour": 5.0,
+     "riner": 3.0
     },
     {
      "arthaud": 1.0,
@@ -265,7 +330,8 @@
      "lisnard": 20.0,
      "dupont-aignan": 2.0,
      "le-pen": 31.5,
-     "zemmour": 4.5
+     "zemmour": 4.5,
+     "riner": 3.5
     }
    ]
   },
@@ -290,7 +356,8 @@
      "lisnard": 13.5,
      "dupont-aignan": 2.0,
      "le-pen": 29.5,
-     "zemmour": 3.0
+     "zemmour": 3.0,
+     "riner": 1.5
     },
     {
      "arthaud": 0.5,
@@ -303,7 +370,8 @@
      "lisnard": 15.5,
      "dupont-aignan": 2.0,
      "le-pen": 30.0,
-     "zemmour": 3.0
+     "zemmour": 3.0,
+     "riner": 2.0
     },
     {
      "arthaud": 0.5,
@@ -316,7 +384,8 @@
      "lisnard": 17.0,
      "dupont-aignan": 2.0,
      "le-pen": 30.5,
-     "zemmour": 3.0
+     "zemmour": 3.0,
+     "riner": 2.0
     },
     {
      "arthaud": 0.5,
@@ -329,7 +398,8 @@
      "retailleau": 7.0,
      "dupont-aignan": 2.0,
      "le-pen": 33.5,
-     "zemmour": 3.5
+     "zemmour": 3.5,
+     "riner": 2.5
     },
     {
      "arthaud": 0.5,
@@ -342,7 +412,8 @@
      "retailleau": 9.0,
      "dupont-aignan": 2.0,
      "le-pen": 34.0,
-     "zemmour": 3.5
+     "zemmour": 3.5,
+     "riner": 3.0
     }
    ]
   },
@@ -367,7 +438,8 @@
      "lisnard": 16.0,
      "dupont-aignan": 1.0,
      "le-pen": 31.0,
-     "zemmour": 5.0
+     "zemmour": 5.0,
+     "riner": 1.0
     },
     {
      "arthaud": 1.0,
@@ -381,7 +453,8 @@
      "lisnard": 16.0,
      "dupont-aignan": 1.0,
      "le-pen": 31.0,
-     "zemmour": 5.0
+     "zemmour": 5.0,
+     "riner": 1.0
     },
     {
      "arthaud": 1.0,
@@ -395,7 +468,8 @@
      "lisnard": 18.0,
      "dupont-aignan": 1.0,
      "le-pen": 32.0,
-     "zemmour": 4.0
+     "zemmour": 4.0,
+     "riner": 1.0
     },
     {
      "arthaud": 1.0,
@@ -408,7 +482,8 @@
      "lisnard": 17.0,
      "dupont-aignan": 1.0,
      "le-pen": 32.0,
-     "zemmour": 4.0
+     "zemmour": 4.0,
+     "riner": 1.0
     },
     {
      "arthaud": 1.0,
@@ -422,7 +497,8 @@
      "lisnard": 16.0,
      "dupont-aignan": 1.0,
      "le-pen": 33.0,
-     "zemmour": 4.0
+     "zemmour": 4.0,
+     "riner": 1.0
     },
     {
      "arthaud": 1.0,
@@ -435,7 +511,8 @@
      "lisnard": 17.0,
      "dupont-aignan": 1.0,
      "le-pen": 33.0,
-     "zemmour": 4.0
+     "zemmour": 4.0,
+     "riner": 1.0
     }
    ]
   },
@@ -460,7 +537,8 @@
      "lisnard": 15.0,
      "dupont-aignan": 1.5,
      "le-pen": 34.0,
-     "zemmour": 2.0
+     "zemmour": 2.0,
+     "riner": 1.5
     },
     {
      "arthaud": 0.5,
@@ -553,7 +631,8 @@
      "lisnard": 11.0,
      "dupont-aignan": 1.0,
      "le-pen": 33.0,
-     "zemmour": 3.0
+     "zemmour": 3.0,
+     "riner": 2.0
     }
    ]
   },
@@ -578,7 +657,8 @@
      "lisnard": 12.0,
      "dupont-aignan": 2.0,
      "le-pen": 33.0,
-     "zemmour": 3.0
+     "zemmour": 3.0,
+     "riner": 2.0
     }
    ]
   },
@@ -652,7 +732,8 @@
      "lisnard": 10.0,
      "dupont-aignan": 2.0,
      "le-pen": 28.5,
-     "zemmour": 2.0
+     "zemmour": 2.0,
+     "riner": 2.0
     }
    ]
   },
@@ -677,7 +758,8 @@
      "lisnard": 11.0,
      "dupont-aignan": 1.0,
      "le-pen": 31.0,
-     "zemmour": 3.0
+     "zemmour": 3.0,
+     "riner": 4.0
     },
     {
      "arthaud": 1.0,
@@ -691,7 +773,8 @@
      "lisnard": 11.0,
      "dupont-aignan": 1.0,
      "le-pen": 31.0,
-     "zemmour": 4.0
+     "zemmour": 4.0,
+     "riner": 4.0
     },
     {
      "arthaud": 1.0,
@@ -705,7 +788,8 @@
      "lisnard": 12.0,
      "dupont-aignan": 1.0,
      "le-pen": 30.0,
-     "zemmour": 4.0
+     "zemmour": 4.0,
+     "riner": 5.0
     }
    ]
   },
@@ -780,7 +864,8 @@
      "lisnard": 9.0,
      "dupont-aignan": 2.0,
      "le-pen": 32.0,
-     "zemmour": 3.0
+     "zemmour": 3.0,
+     "riner": 3.0
     }
    ]
   },
@@ -805,7 +890,8 @@
      "lisnard": 8.0,
      "dupont-aignan": 1.5,
      "le-pen": 32.0,
-     "zemmour": 3.0
+     "zemmour": 3.0,
+     "riner": 4.0
     },
     {
      "arthaud": 0.5,
@@ -956,7 +1042,8 @@
      "lisnard": 8.0,
      "dupont-aignan": 2.0,
      "le-pen": 31.0,
-     "zemmour": 3.0
+     "zemmour": 3.0,
+     "riner": 4.5
     }
    ]
   },
@@ -980,7 +1067,8 @@
      "lisnard": 9.0,
      "dupont-aignan": 2.0,
      "le-pen": 31.0,
-     "zemmour": 3.0
+     "zemmour": 3.0,
+     "riner": 4.0
     },
     {
      "arthaud": 1.0,
@@ -1107,7 +1195,8 @@
      "lisnard": 8.0,
      "dupont-aignan": 2.0,
      "le-pen": 27.0,
-     "zemmour": 2.0
+     "zemmour": 2.0,
+     "riner": 2.0
     }
    ]
   },
@@ -5931,12 +6020,22 @@
    "b": "melenchon",
    "sondages": [
     {
+     "id": "2026-12-16-ifop-pour-lci-le-figaro-et-sud-radio-1605",
+     "institut": "Ifop pour LCI, Le Figaro et Sud Radio",
+     "debut": "2026-12-14",
+     "fin": "2026-12-16",
+     "echantillon": 1605,
+     "notice": "https://www.sudradio.fr/sud-radio/exclu-presidentielle-2027-david-lisnard-confirme-la-tendance",
+     "a": 66.0,
+     "b": 34.0
+    },
+    {
      "id": "2026-12-15-opinonway-pour-cnews-1001",
      "institut": "OpinonWay pour CNews",
      "debut": "2026-12-14",
      "fin": "2026-12-15",
      "echantillon": 1001,
-     "notice": "https://www.cnews.fr/france/2026-12-15/sondage-david-lisnard-donne-vainqueur-face-marine-le-pen-au-second-tour-de-la",
+     "notice": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10433-pres-iv-opinionway-cnews-15-decembre.pdf",
      "a": 68.0,
      "b": 32.0
     },
@@ -6286,6 +6385,16 @@
    "a": "le-pen",
    "b": "philippe",
    "sondages": [
+    {
+     "id": "2026-12-16-ifop-pour-lci-le-figaro-et-sud-radio-1605",
+     "institut": "Ifop pour LCI, Le Figaro et Sud Radio",
+     "debut": "2026-12-14",
+     "fin": "2026-12-16",
+     "echantillon": 1605,
+     "notice": "https://www.sudradio.fr/sud-radio/exclu-presidentielle-2027-david-lisnard-confirme-la-tendance",
+     "a": 57.0,
+     "b": 43.0
+    },
     {
      "id": "2026-12-11-elabe-pour-bfm-tv-et-la-tribune-dimanche-1420",
      "institut": "Elabe pour BFM TV et La Tribune Dimanche",
@@ -6643,12 +6752,22 @@
    "b": "le-pen",
    "sondages": [
     {
+     "id": "2026-12-16-ifop-pour-lci-le-figaro-et-sud-radio-1605",
+     "institut": "Ifop pour LCI, Le Figaro et Sud Radio",
+     "debut": "2026-12-14",
+     "fin": "2026-12-16",
+     "echantillon": 1605,
+     "notice": "https://www.sudradio.fr/sud-radio/exclu-presidentielle-2027-david-lisnard-confirme-la-tendance",
+     "a": 45.0,
+     "b": 55.0
+    },
+    {
      "id": "2026-12-15-opinonway-pour-cnews-1001",
      "institut": "OpinonWay pour CNews",
      "debut": "2026-12-14",
      "fin": "2026-12-15",
      "echantillon": 1001,
-     "notice": "https://www.cnews.fr/france/2026-12-15/sondage-david-lisnard-donne-vainqueur-face-marine-le-pen-au-second-tour-de-la",
+     "notice": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10433-pres-iv-opinionway-cnews-15-decembre.pdf",
      "a": 45.0,
      "b": 55.0
     },
@@ -7041,6 +7160,92 @@
    ]
   },
   {
+   "a": "le-pen",
+   "b": "lisnard",
+   "sondages": [
+    {
+     "id": "2026-12-16-ifop-pour-lci-le-figaro-et-sud-radio-1605",
+     "institut": "Ifop pour LCI, Le Figaro et Sud Radio",
+     "debut": "2026-12-14",
+     "fin": "2026-12-16",
+     "echantillon": 1605,
+     "notice": "https://www.sudradio.fr/sud-radio/exclu-presidentielle-2027-david-lisnard-confirme-la-tendance",
+     "a": 51.0,
+     "b": 49.0
+    },
+    {
+     "id": "2026-12-15-opinonway-pour-cnews-1001",
+     "institut": "OpinonWay pour CNews",
+     "debut": "2026-12-14",
+     "fin": "2026-12-15",
+     "echantillon": 1001,
+     "notice": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10433-pres-iv-opinionway-cnews-15-decembre.pdf",
+     "a": 49.0,
+     "b": 51.0
+    },
+    {
+     "id": "2026-12-11-elabe-pour-bfm-tv-et-la-tribune-dimanche-1420",
+     "institut": "Elabe pour BFM TV et La Tribune Dimanche",
+     "debut": "2026-12-10",
+     "fin": "2026-12-11",
+     "echantillon": 1420,
+     "notice": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10430-pres-les-francais-et-l-election-presidentielle-elabe-12-decembre.pdf",
+     "a": 49.5,
+     "b": 50.5
+    },
+    {
+     "id": "2026-12-09-ifop-pour-lci-et-sud-radio-1884",
+     "institut": "Ifop pour LCI et Sud Radio",
+     "debut": "2026-12-07",
+     "fin": "2026-12-09",
+     "echantillon": 1884,
+     "notice": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10423-pres-iv-ifop-lci-10-decembre.pdf",
+     "a": 50.0,
+     "b": 50.0
+    },
+    {
+     "id": "2026-12-03-odoxa-pour-la-presse-regionale-public-senat-et-le-nouvel-obs-1302",
+     "institut": "Odoxa pour la presse régionale, Public Sénat et Le Nouvel Obs",
+     "debut": "2026-12-02",
+     "fin": "2026-12-03",
+     "echantillon": 1302,
+     "notice": "https://www.odoxa.fr/sondage/aujourdhui-david-lisnard-battrait-marine-le-pen-au-second-tour/",
+     "a": 47.0,
+     "b": 53.0
+    },
+    {
+     "id": "2026-12-03-harris-pour-m6-rtl-et-l-express-2103",
+     "institut": "Harris pour M6, RTL et L'Express",
+     "debut": "2026-12-02",
+     "fin": "2026-12-03",
+     "echantillon": 2103,
+     "notice": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10414-pres-iv-toluna-harris-interactive-rtl-6-decembre.pdf",
+     "a": 50.0,
+     "b": 50.0
+    },
+    {
+     "id": "2026-11-30-ifop-pour-lci-le-figaro-et-sud-radio-1694",
+     "institut": "Ifop pour LCI, Le Figaro et Sud Radio",
+     "debut": "2026-11-27",
+     "fin": "2026-11-30",
+     "echantillon": 1694,
+     "notice": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10405-pres-iv-ifop-1er-decembre.pdf",
+     "a": 53.0,
+     "b": 47.0
+    },
+    {
+     "id": "2026-11-26-opinonway-pour-cnews-912",
+     "institut": "OpinonWay pour CNews",
+     "debut": "2026-11-25",
+     "fin": "2026-11-26",
+     "echantillon": 912,
+     "notice": "https://www.commission-des-sondages.fr/files/notices/2026/novembre/10400-pres-iv-vague-5-opinionway-26-novembre.pdf",
+     "a": 55.0,
+     "b": 45.0
+    }
+   ]
+  },
+  {
    "a": "bardella",
    "b": "philippe",
    "sondages": [
@@ -7123,82 +7328,6 @@
      "notice": "https://www.commission-des-sondages.fr/files/notices/2024/avril/9766-pdt-ifop-le-figaro-magazine-26-04.pdf",
      "a": 50.0,
      "b": 50.0
-    }
-   ]
-  },
-  {
-   "a": "le-pen",
-   "b": "lisnard",
-   "sondages": [
-    {
-     "id": "2026-12-15-opinonway-pour-cnews-1001",
-     "institut": "OpinonWay pour CNews",
-     "debut": "2026-12-14",
-     "fin": "2026-12-15",
-     "echantillon": 1001,
-     "notice": "https://www.cnews.fr/france/2026-12-15/sondage-david-lisnard-donne-vainqueur-face-marine-le-pen-au-second-tour-de-la",
-     "a": 49.0,
-     "b": 51.0
-    },
-    {
-     "id": "2026-12-11-elabe-pour-bfm-tv-et-la-tribune-dimanche-1420",
-     "institut": "Elabe pour BFM TV et La Tribune Dimanche",
-     "debut": "2026-12-10",
-     "fin": "2026-12-11",
-     "echantillon": 1420,
-     "notice": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10430-pres-les-francais-et-l-election-presidentielle-elabe-12-decembre.pdf",
-     "a": 49.5,
-     "b": 50.5
-    },
-    {
-     "id": "2026-12-09-ifop-pour-lci-et-sud-radio-1884",
-     "institut": "Ifop pour LCI et Sud Radio",
-     "debut": "2026-12-07",
-     "fin": "2026-12-09",
-     "echantillon": 1884,
-     "notice": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10423-pres-iv-ifop-lci-10-decembre.pdf",
-     "a": 50.0,
-     "b": 50.0
-    },
-    {
-     "id": "2026-12-03-odoxa-pour-la-presse-regionale-public-senat-et-le-nouvel-obs-1302",
-     "institut": "Odoxa pour la presse régionale, Public Sénat et Le Nouvel Obs",
-     "debut": "2026-12-02",
-     "fin": "2026-12-03",
-     "echantillon": 1302,
-     "notice": "https://www.odoxa.fr/sondage/aujourdhui-david-lisnard-battrait-marine-le-pen-au-second-tour/",
-     "a": 47.0,
-     "b": 53.0
-    },
-    {
-     "id": "2026-12-03-harris-pour-m6-rtl-et-l-express-2103",
-     "institut": "Harris pour M6, RTL et L'Express",
-     "debut": "2026-12-02",
-     "fin": "2026-12-03",
-     "echantillon": 2103,
-     "notice": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10414-pres-iv-toluna-harris-interactive-rtl-6-decembre.pdf",
-     "a": 50.0,
-     "b": 50.0
-    },
-    {
-     "id": "2026-11-30-ifop-pour-lci-le-figaro-et-sud-radio-1694",
-     "institut": "Ifop pour LCI, Le Figaro et Sud Radio",
-     "debut": "2026-11-27",
-     "fin": "2026-11-30",
-     "echantillon": 1694,
-     "notice": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10405-pres-iv-ifop-1er-decembre.pdf",
-     "a": 53.0,
-     "b": 47.0
-    },
-    {
-     "id": "2026-11-26-opinonway-pour-cnews-912",
-     "institut": "OpinonWay pour CNews",
-     "debut": "2026-11-25",
-     "fin": "2026-11-26",
-     "echantillon": 912,
-     "notice": "https://www.commission-des-sondages.fr/files/notices/2026/novembre/10400-pres-iv-vague-5-opinionway-26-novembre.pdf",
-     "a": 55.0,
-     "b": 45.0
     }
    ]
   },
@@ -7607,6 +7736,10 @@
   "retailleau": {
    "nom": "Bruno Retailleau",
    "parti": "LR"
+  },
+  "riner": {
+   "nom": "Teddy Riner",
+   "parti": "SE"
   },
   "rousseau": {
    "nom": "Sandrine Rousseau",
