@@ -1,10 +1,10 @@
 {
- "mis_a_jour": "2026-12-17T00:55:20+00:00",
+ "mis_a_jour": "2026-12-17T14:21:44+00:00",
  "source": {
   "nom": "Wikipédia — Liste de sondages sur l'élection présidentielle française de 2027",
   "url": "https://fr.wikipedia.org/wiki/Liste_de_sondages_sur_l%27%C3%A9lection_pr%C3%A9sidentielle_fran%C3%A7aise_de_2027",
-  "revision": 242377132,
-  "revision_date": "2026-12-16T23:47:04Z",
+  "revision": 242391289,
+  "revision_date": "2026-12-17T14:06:59Z",
   "licence": "CC BY-SA 4.0"
  },
  "election": {
@@ -66,6 +66,95 @@
      "dupont-aignan": 2.0,
      "le-pen": 33.0,
      "zemmour": 2.5
+    }
+   ]
+  },
+  {
+   "id": "2026-12-15-yougov-pour-le-huffpost-1045",
+   "institut": "YouGov pour Le HuffPost",
+   "debut": "2026-12-09",
+   "fin": "2026-12-15",
+   "echantillon": 1045,
+   "notice": "https://www.huffingtonpost.fr/politique/article/dans-notre-sondage-pour-la-presidentielle-le-match-est-toujours-aussi-serre-pour-la-deuxieme-place_375077.html",
+   "hypotheses": [
+    {
+     "arthaud": 1.0,
+     "melenchon": 13.0,
+     "roussel": 2.0,
+     "tondelier": 2.0,
+     "glucksmann": 12.0,
+     "attal": 3.0,
+     "philippe": 6.0,
+     "villepin": 2.0,
+     "retailleau": 4.0,
+     "lisnard": 14.0,
+     "dupont-aignan": 2.0,
+     "le-pen": 32.0,
+     "zemmour": 4.0,
+     "riner": 1.0
+    },
+    {
+     "arthaud": 2.0,
+     "melenchon": 14.0,
+     "roussel": 3.0,
+     "tondelier": 2.0,
+     "glucksmann": 12.0,
+     "philippe": 7.0,
+     "villepin": 4.0,
+     "lisnard": 17.0,
+     "dupont-aignan": 2.0,
+     "le-pen": 33.0,
+     "zemmour": 4.0
+    },
+    {
+     "arthaud": 1.0,
+     "melenchon": 16.0,
+     "roussel": 3.0,
+     "glucksmann": 14.0,
+     "villepin": 5.0,
+     "lisnard": 20.0,
+     "dupont-aignan": 3.0,
+     "le-pen": 35.0,
+     "zemmour": 4.0
+    },
+    {
+     "arthaud": 2.0,
+     "melenchon": 16.0,
+     "roussel": 3.0,
+     "glucksmann": 15.0,
+     "philippe": 12.0,
+     "villepin": 5.0,
+     "dupont-aignan": 4.0,
+     "le-pen": 39.0,
+     "zemmour": 5.0
+    },
+    {
+     "arthaud": 1.0,
+     "melenchon": 15.0,
+     "roussel": 3.0,
+     "tondelier": 3.0,
+     "glucksmann": 12.0,
+     "attal": 5.0,
+     "villepin": 3.0,
+     "lisnard": 18.0,
+     "dupont-aignan": 2.0,
+     "le-pen": 34.0,
+     "zemmour": 4.0
+    },
+    {
+     "arthaud": 2.0,
+     "melenchon": 15.0,
+     "roussel": 3.0,
+     "tondelier": 2.0,
+     "glucksmann": 12.0,
+     "attal": 4.0,
+     "philippe": 5.0,
+     "villepin": 2.0,
+     "retailleau": 4.0,
+     "lisnard": 15.0,
+     "dupont-aignan": 3.0,
+     "le-pen": 31.0,
+     "zemmour": 3.0
     }
    ]
   },
@@ -537,8 +626,7 @@
      "lisnard": 15.0,
      "dupont-aignan": 1.5,
      "le-pen": 34.0,
-     "zemmour": 2.0,
-     "riner": 1.5
+     "zemmour": 2.0
     },
     {
      "arthaud": 0.5,
@@ -631,8 +719,7 @@
      "lisnard": 11.0,
      "dupont-aignan": 1.0,
      "le-pen": 33.0,
-     "zemmour": 3.0,
-     "riner": 2.0
+     "zemmour": 3.0
     }
    ]
   },
@@ -657,8 +744,7 @@
      "lisnard": 12.0,
      "dupont-aignan": 2.0,
      "le-pen": 33.0,
-     "zemmour": 3.0,
-     "riner": 2.0
+     "zemmour": 3.0
     }
    ]
   },
@@ -732,8 +818,7 @@
      "lisnard": 10.0,
      "dupont-aignan": 2.0,
      "le-pen": 28.5,
-     "zemmour": 2.0,
-     "riner": 2.0
+     "zemmour": 2.0
     }
    ]
   },
@@ -758,8 +843,7 @@
      "lisnard": 11.0,
      "dupont-aignan": 1.0,
      "le-pen": 31.0,
-     "zemmour": 3.0,
-     "riner": 4.0
+     "zemmour": 3.0
     },
     {
      "arthaud": 1.0,
@@ -773,8 +857,7 @@
      "lisnard": 11.0,
      "dupont-aignan": 1.0,
      "le-pen": 31.0,
-     "zemmour": 4.0,
-     "riner": 4.0
+     "zemmour": 4.0
     },
     {
      "arthaud": 1.0,
@@ -788,8 +871,7 @@
      "lisnard": 12.0,
      "dupont-aignan": 1.0,
      "le-pen": 30.0,
-     "zemmour": 4.0,
-     "riner": 5.0
+     "zemmour": 4.0
     }
    ]
   },
@@ -864,8 +946,7 @@
      "lisnard": 9.0,
      "dupont-aignan": 2.0,
      "le-pen": 32.0,
-     "zemmour": 3.0,
-     "riner": 3.0
+     "zemmour": 3.0
     }
    ]
   },
@@ -890,8 +971,7 @@
      "lisnard": 8.0,
      "dupont-aignan": 1.5,
      "le-pen": 32.0,
-     "zemmour": 3.0,
-     "riner": 4.0
+     "zemmour": 3.0
     },
     {
      "arthaud": 0.5,
@@ -1042,8 +1122,7 @@
      "lisnard": 8.0,
      "dupont-aignan": 2.0,
      "le-pen": 31.0,
-     "zemmour": 3.0,
-     "riner": 4.5
+     "zemmour": 3.0
     }
    ]
   },
@@ -1067,8 +1146,7 @@
      "lisnard": 9.0,
      "dupont-aignan": 2.0,
      "le-pen": 31.0,
-     "zemmour": 3.0,
-     "riner": 4.0
+     "zemmour": 3.0
     },
     {
      "arthaud": 1.0,
@@ -1195,8 +1273,7 @@
      "lisnard": 8.0,
      "dupont-aignan": 2.0,
      "le-pen": 27.0,
-     "zemmour": 2.0,
-     "riner": 2.0
+     "zemmour": 2.0
     }
    ]
   },
@@ -6030,6 +6107,16 @@
      "b": 34.0
     },
     {
+     "id": "2026-12-15-yougov-pour-le-huffpost-1045",
+     "institut": "YouGov pour Le HuffPost",
+     "debut": "2026-12-09",
+     "fin": "2026-12-15",
+     "echantillon": 1045,
+     "notice": "https://www.huffingtonpost.fr/politique/article/dans-notre-sondage-pour-la-presidentielle-le-match-est-toujours-aussi-serre-pour-la-deuxieme-place_375077.html",
+     "a": 67.0,
+     "b": 33.0
+    },
+    {
      "id": "2026-12-15-opinonway-pour-cnews-1001",
      "institut": "OpinonWay pour CNews",
      "debut": "2026-12-14",
@@ -6394,6 +6481,16 @@
      "notice": "https://www.sudradio.fr/sud-radio/exclu-presidentielle-2027-david-lisnard-confirme-la-tendance",
      "a": 57.0,
      "b": 43.0
+    },
+    {
+     "id": "2026-12-15-yougov-pour-le-huffpost-1045",
+     "institut": "YouGov pour Le HuffPost",
+     "debut": "2026-12-09",
+     "fin": "2026-12-15",
+     "echantillon": 1045,
+     "notice": "https://www.huffingtonpost.fr/politique/article/dans-notre-sondage-pour-la-presidentielle-le-match-est-toujours-aussi-serre-pour-la-deuxieme-place_375077.html",
+     "a": 58.0,
+     "b": 42.0
     },
     {
      "id": "2026-12-11-elabe-pour-bfm-tv-et-la-tribune-dimanche-1420",
@@ -6762,6 +6859,16 @@
      "b": 55.0
     },
     {
+     "id": "2026-12-15-yougov-pour-le-huffpost-1045",
+     "institut": "YouGov pour Le HuffPost",
+     "debut": "2026-12-09",
+     "fin": "2026-12-15",
+     "echantillon": 1045,
+     "notice": "https://www.huffingtonpost.fr/politique/article/dans-notre-sondage-pour-la-presidentielle-le-match-est-toujours-aussi-serre-pour-la-deuxieme-place_375077.html",
+     "a": 44.0,
+     "b": 56.0
+    },
+    {
      "id": "2026-12-15-opinonway-pour-cnews-1001",
      "institut": "OpinonWay pour CNews",
      "debut": "2026-12-14",
@@ -6978,6 +7085,16 @@
    "b": "le-pen",
    "sondages": [
     {
+     "id": "2026-12-15-yougov-pour-le-huffpost-1045",
+     "institut": "YouGov pour Le HuffPost",
+     "debut": "2026-12-09",
+     "fin": "2026-12-15",
+     "echantillon": 1045,
+     "notice": "https://www.huffingtonpost.fr/politique/article/dans-notre-sondage-pour-la-presidentielle-le-match-est-toujours-aussi-serre-pour-la-deuxieme-place_375077.html",
+     "a": 40.0,
+     "b": 60.0
+    },
+    {
      "id": "2026-11-30-ifop-pour-lci-le-figaro-et-sud-radio-1694",
      "institut": "Ifop pour LCI, Le Figaro et Sud Radio",
      "debut": "2026-11-27",
@@ -7172,6 +7289,16 @@
      "notice": "https://www.sudradio.fr/sud-radio/exclu-presidentielle-2027-david-lisnard-confirme-la-tendance",
      "a": 51.0,
      "b": 49.0
+    },
+    {
+     "id": "2026-12-15-yougov-pour-le-huffpost-1045",
+     "institut": "YouGov pour Le HuffPost",
+     "debut": "2026-12-09",
+     "fin": "2026-12-15",
+     "echantillon": 1045,
+     "notice": "https://www.huffingtonpost.fr/politique/article/dans-notre-sondage-pour-la-presidentielle-le-match-est-toujours-aussi-serre-pour-la-deuxieme-place_375077.html",
+     "a": 53.0,
+     "b": 47.0
     },
     {
      "id": "2026-12-15-opinonway-pour-cnews-1001",
@@ -7424,6 +7551,52 @@
    ]
   },
   {
+   "a": "melenchon",
+   "b": "philippe",
+   "sondages": [
+    {
+     "id": "2026-12-15-yougov-pour-le-huffpost-1045",
+     "institut": "YouGov pour Le HuffPost",
+     "debut": "2026-12-09",
+     "fin": "2026-12-15",
+     "echantillon": 1045,
+     "notice": "https://www.huffingtonpost.fr/politique/article/dans-notre-sondage-pour-la-presidentielle-le-match-est-toujours-aussi-serre-pour-la-deuxieme-place_375077.html",
+     "a": 38.0,
+     "b": 62.0
+    },
+    {
+     "id": "2026-11-17-yougov-pour-le-huffpost-952",
+     "institut": "YouGov pour Le HuffPost",
+     "debut": "2026-11-12",
+     "fin": "2026-11-17",
+     "echantillon": 952,
+     "notice": "https://www.commission-des-sondages.fr/files/notices/2026/novembre/10382-pres-iv-yougov-le-huffpost-19-novembre.pdf",
+     "a": 39.0,
+     "b": 61.0
+    },
+    {
+     "id": "2026-10-15-yougov-pour-le-huffpost-1094",
+     "institut": "YouGov pour Le HuffPost",
+     "debut": "2026-10-12",
+     "fin": "2026-10-15",
+     "echantillon": 1094,
+     "notice": "https://www.commission-des-sondages.fr/files/notices/2026/octobre/10323-pres-iv-yougov-le-huffpost-18-octobre.pdf",
+     "a": 34.0,
+     "b": 66.0
+    },
+    {
+     "id": "2026-09-21-yougov-pour-le-huffpost-1103",
+     "institut": "YouGov pour Le HuffPost",
+     "debut": "2026-09-17",
+     "fin": "2026-09-21",
+     "echantillon": 1103,
+     "notice": "https://www.commission-des-sondages.fr/files/notices/2026/septembre/10270-pres-iv-yougov-huffpost-23-septembre.pdf",
+     "a": 39.0,
+     "b": 61.0
+    }
+   ]
+  },
+  {
    "a": "attal",
    "b": "bardella",
    "sondages": [
@@ -7512,42 +7685,6 @@
      "notice": "https://www.commission-des-sondages.fr/files/notices/2025/mai/9930-pres-ifop-hexagone-5-mai.pdf",
      "a": 67.0,
      "b": 33.0
-    }
-   ]
-  },
-  {
-   "a": "melenchon",
-   "b": "philippe",
-   "sondages": [
-    {
-     "id": "2026-11-17-yougov-pour-le-huffpost-952",
-     "institut": "YouGov pour Le HuffPost",
-     "debut": "2026-11-12",
-     "fin": "2026-11-17",
-     "echantillon": 952,
-     "notice": "https://www.commission-des-sondages.fr/files/notices/2026/novembre/10382-pres-iv-yougov-le-huffpost-19-novembre.pdf",
-     "a": 39.0,
-     "b": 61.0
-    },
-    {
-     "id": "2026-10-15-yougov-pour-le-huffpost-1094",
-     "institut": "YouGov pour Le HuffPost",
-     "debut": "2026-10-12",
-     "fin": "2026-10-15",
-     "echantillon": 1094,
-     "notice": "https://www.commission-des-sondages.fr/files/notices/2026/octobre/10323-pres-iv-yougov-le-huffpost-18-octobre.pdf",
-     "a": 34.0,
-     "b": 66.0
-    },
-    {
-     "id": "2026-09-21-yougov-pour-le-huffpost-1103",
-     "institut": "YouGov pour Le HuffPost",
-     "debut": "2026-09-17",
-     "fin": "2026-09-21",
-     "echantillon": 1103,
-     "notice": "https://www.commission-des-sondages.fr/files/notices/2026/septembre/10270-pres-iv-yougov-huffpost-23-septembre.pdf",
-     "a": 39.0,
-     "b": 61.0
     }
    ]
   },
